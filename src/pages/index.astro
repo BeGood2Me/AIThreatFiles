@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, substackUrl } from '../lib/site';
+
+const substack = substackUrl();
+---
+
+<BaseLayout title="Real AI attacks" description={SITE.description}>
+  <section class="site-wrap hero">
+    <p class="kicker">The case file</p>
+    <h1>Real AI attacks. Plain English.</h1>
+    <p class="sub">A daily file of cyberattacks and scams that use AI, and what they mean for you.</p>
+    <form class="hero-search" action="/incidents/" method="get" role="search">
+      <label for="home-search">Search the files</label>
+      <div class="hero-search-row">
+        <input id="home-search" type="search" name="q" placeholder="Search a bank, a scam, or a city" />
+        <button class="btn btn-signal" type="submit">Search</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="site-wrap next-step card">
+    <h2>The first files are next</h2>
+    <p>
+      This step sets up the look of the site: the case-file layout, colours, type, header, and footer.
+      Incident pages, hubs, and the daily pipeline come in the next steps.
+    </p>
+    <p>
+      <a class="btn btn-signal" href="/styleguide/">Review the style guide</a>
+      <a class="btn btn-ghost" href="/about/">Read how the site works</a>
+    </p>
+  </section>
+
+  <section class="site-wrap" id="subscribe">
+    <div class="card signup">
+      <h2>The week's AI threats, in plain English. Free, every Monday.</h2>
+      <p>No spam. Unsubscribe any time.</p>
+      {
+        substack ? (
+          <>
+            <iframe
+              src={`${substack}/embed`}
+              title="Subscribe on Substack"
+              width="480"
+              height="150"
+              loading="lazy"
+              style="border:0; background:transparent; max-width:100%;"
+            ></iframe>
+            <p><a class="btn btn-signal" href={substack}>Subscribe on Substack</a></p>
+          </>
+        ) : (
+          <p>
+            The Substack signup will appear here once the publication URL is added. For now, read <a href="/about/">how the site works</a>.
+          </p>
+        )
+      }
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding: 64px 0 32px;
+  }
+
+  .sub {
+    max-width: 38ch;
+    font-size: 22px;
+    color: var(--muted);
+  }
+
+  .hero-search {
+    margin-top: 32px;
+    max-width: 560px;
+  }
+
+  .hero-search label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .hero-search-row {
+    display: flex;
+    gap: 8px;
+  }
+
+  .hero-search input {
+    flex: 1;
+    min-height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font: inherit;
+    background: var(--card);
+    color: var(--ink);
+  }
+
+  .next-step,
+  .signup {
+    padding: 24px;
+    margin: 24px auto;
+  }
+
+  .next-step p:last-child,
+  .signup p:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+</style>

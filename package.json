@@ -1,0 +1,37 @@
+{
+  "name": "aithreatfiles-com",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/generate-brand-assets.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "brand": "node scripts/generate-brand-assets.mjs",
+    "sources:generate": "node scripts/generate-sources.mjs",
+    "pipeline": "tsx pipeline/run.ts",
+    "pipeline:dry": "tsx pipeline/run.ts --dry-run",
+    "pipeline:fetch": "tsx pipeline/run.ts --fetch-only"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.2",
+    "lucide": "^1.96.0",
+    "openai": "^7.82.1",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

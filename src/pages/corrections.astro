@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+---
+
+<BaseLayout title="Corrections" description="How AI Threat Files handles mistakes and updates.">
+  <PageIntro
+    title="Corrections"
+    dek="If a file is wrong, we fix it and say what changed."
+    crumbs={[{ label: 'Corrections' }]}
+  />
+  <article class="site-wrap prose-copy page-body">
+    <h2>How to report a mistake</h2>
+    <p>
+      Use the contact page, or the report link on a file once incident pages are live. Include the
+      page address and the fact that looks wrong.
+    </p>
+
+    <h2>What we do next</h2>
+    <p>
+      We check the listed sources. If the file is wrong, we update it. The file then shows
+      “Updated” with the date and a short note of what changed.
+    </p>
+
+    <h2>What we do not change</h2>
+    <p>
+      We do not delete a file just because a source link later breaks. We mark the dead link and
+      keep the file.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .page-body { padding-bottom: 48px; }
+</style>

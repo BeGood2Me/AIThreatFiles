@@ -1,0 +1,9 @@
+---
+import ComingNext from '../../components/ComingNext.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Glossary" description="Plain-English meanings for words used on AI Threat Files.">
+  <PageIntro title="Glossary" dek="Short meanings for words such as phishing, deepfake, and ransomware." crumbs={[{ label: 'Glossary' }]} />
+  <ComingNext title="Glossary terms come later" dek="Each term will get its own plain-English page." />
+</BaseLayout>

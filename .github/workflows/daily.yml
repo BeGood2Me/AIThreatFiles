@@ -1,0 +1,47 @@
+name: Daily ingest
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-ingest
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run pipeline
+        run: npm run pipeline
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_MODEL_FILTER: ${{ vars.LLM_MODEL_FILTER || 'gpt-4.1-mini' }}
+          LLM_MODEL_WRITE: ${{ vars.LLM_MODEL_WRITE || 'gpt-4.1' }}
+          MAX_ITEMS_PER_RUN: ${{ vars.MAX_ITEMS_PER_RUN || '150' }}
+
+      - name: Commit data updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          NEW=$(git diff --staged --name-only -- 'data/incidents/**' | wc -l)
+          git commit -m "Daily update: pipeline run $(date -u +%Y-%m-%d)"
+          git push

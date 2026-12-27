@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import TrustStamp from '../components/TrustStamp.astro';
+---
+
+<BaseLayout
+  title="About"
+  description="Who runs AI Threat Files, how the daily files are made, and how trust labels work."
+>
+  <PageIntro
+    title="About"
+    dek="AI Threat Files tracks real cyberattacks and scams that use AI, and explains each one in plain English."
+    crumbs={[{ label: 'About' }]}
+  />
+  <article class="site-wrap prose-copy page-body">
+    <h2>Who runs it</h2>
+    <p>
+      AI Threat Files is run as a small independent publication. It is not a government agency, a
+      bank, or a security company.
+    </p>
+
+    <h2>Mission</h2>
+    <p>
+      We collect public reports of AI attacks and scams, then explain what happened and what it
+      means for everyday life: banks and payments, power and water, hospitals, shops and food,
+      travel, phones, and family.
+    </p>
+    <p>We inform. We do not sell fear, kits, or security products.</p>
+
+    <h2>How it works</h2>
+    <p>
+      Every day, software reads public news feeds and official alerts. It keeps items about real
+      events, groups reports of the same event, and writes an original plain-English summary. Each
+      file links to the original sources. We store the headline, source name, link, and date. We do
+      not copy the source article or its pictures.
+    </p>
+    <p>
+      Read the full method on the <a href="/methodology/">how we work</a> page.
+    </p>
+
+    <h2>Editorial standards</h2>
+    <ul>
+      <li>Every claim in a summary must come from the listed sources.</li>
+      <li>If a number is not in the sources, we leave it blank. We do not guess.</li>
+      <li>If a source only suspects AI was used, we say so.</li>
+      <li>The tone stays calm. We report facts and next steps.</li>
+      <li>We never copy another site's article.</li>
+    </ul>
+
+    <h2>Trust labels</h2>
+    <p>Every file carries one label:</p>
+    <ul class="labels">
+      <li><TrustStamp label="Confirmed" /> The victim, a government body, or an investigator confirmed AI was involved.</li>
+      <li><TrustStamp label="Claimed" /> The victim says AI was used. This is not independently confirmed.</li>
+      <li><TrustStamp label="Reported" /> Researchers or news reports say AI was involved.</li>
+      <li><TrustStamp label="Unconfirmed" /> AI use is only suspected, or the source is anonymous.</li>
+      <li><TrustStamp label="Advisory" /> An official warning. No specific incident is confirmed yet.</li>
+    </ul>
+
+    <h2>Corrections</h2>
+    <p>
+      If we get a fact wrong, we fix the file and note what changed. See the <a href="/corrections/">corrections</a> page.
+    </p>
+
+    <h2>AI use</h2>
+    <p>
+      Summarised with AI from the sources listed. Checked automatically for accuracy; report a
+      mistake. A person can still review tips, drafts, and corrections.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .page-body {
+    padding-bottom: 48px;
+  }
+
+  .labels {
+    list-style: none;
+    padding: 0;
+  }
+
+  .labels li {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+</style>

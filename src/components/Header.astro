@@ -1,0 +1,293 @@
+---
+import { NAV } from '../lib/site';
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+
+const path = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="site-wrap header-inner">
+    <Logo />
+    <nav class="desktop-nav" aria-label="Main">
+      {
+        NAV.map((item) => (
+          <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search">
+        <Icon name="search" />
+      </button>
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Switch colour theme">
+        <span class="theme-light"><Icon name="moon" /></span>
+        <span class="theme-dark"><Icon name="sun" /></span>
+      </button>
+      <a class="btn btn-signal subscribe" href="/#subscribe">Subscribe</a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <Icon name="menu" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-menu-top">
+    <Logo />
+    <button class="icon-btn" type="button" data-menu-close aria-label="Close menu">
+      <Icon name="close" />
+    </button>
+  </div>
+  <nav aria-label="Mobile">
+    {
+      NAV.map((item) => (
+        <a href={item.href}>{item.label}</a>
+      ))
+    }
+    <a href="/about/">About</a>
+    <a class="btn btn-signal" href="/#subscribe">Subscribe</a>
+  </nav>
+</div>
+
+<dialog class="search-dialog" data-search-dialog aria-labelledby="search-title">
+  <form method="dialog" class="search-panel">
+    <div class="search-head">
+      <h2 id="search-title">Search the files</h2>
+      <button class="icon-btn" value="cancel" aria-label="Close search">
+        <Icon name="close" />
+      </button>
+    </div>
+    <p>Search will look through every published file. It turns on when the incident pages are live.</p>
+    <label class="search-label" for="site-search">Search</label>
+    <input id="site-search" type="search" name="q" placeholder="Try voice clone or bank" disabled />
+    <p class="search-hint">Press <kbd>/</kbd> to open this box, and Escape to close it.</p>
+  </form>
+</dialog>
+
+<script>
+  const menu = document.getElementById('mobile-menu');
+  const openBtn = document.querySelector('[data-menu-open]');
+  const closeBtn = document.querySelector('[data-menu-close]');
+  const searchDialog = document.querySelector('[data-search-dialog]');
+  const searchOpen = document.querySelector('[data-search-open]');
+  const themeToggle = document.querySelector('[data-theme-toggle]');
+
+  function setMenu(open: boolean) {
+    if (!(menu instanceof HTMLElement) || !(openBtn instanceof HTMLButtonElement)) return;
+    menu.hidden = !open;
+    openBtn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  openBtn?.addEventListener('click', () => setMenu(true));
+  closeBtn?.addEventListener('click', () => setMenu(false));
+
+  searchOpen?.addEventListener('click', () => {
+    if (searchDialog instanceof HTMLDialogElement) searchDialog.showModal();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === '/' && !(event.target instanceof HTMLInputElement) && !(event.target instanceof HTMLTextAreaElement)) {
+      event.preventDefault();
+      if (searchDialog instanceof HTMLDialogElement) searchDialog.showModal();
+    }
+  });
+
+  themeToggle?.addEventListener('click', () => {
+    const root = document.documentElement;
+    const current = root.getAttribute('data-theme');
+    const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const next = current === 'dark' || (!current && systemDark) ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+</script>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 64px;
+    background: var(--header-bg);
+    color: var(--header-text);
+  }
+
+  .header-inner {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .desktop-nav {
+    display: none;
+    gap: 8px;
+  }
+
+  .desktop-nav a {
+    color: inherit;
+    text-decoration: none;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 10px;
+    font-weight: 500;
+    font-size: 16px;
+  }
+
+  .desktop-nav a:hover,
+  .desktop-nav a[aria-current='page'] {
+    color: var(--signal);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .icon-btn {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .subscribe {
+    display: none;
+  }
+
+  .theme-dark {
+    display: none;
+  }
+
+  :global(:root[data-theme='dark']) .theme-light,
+  :global(:root:not([data-theme='light'])) .theme-light {
+    display: inline-flex;
+  }
+
+  :global(:root[data-theme='dark']) .theme-dark {
+    display: inline-flex;
+  }
+
+  :global(:root[data-theme='dark']) .theme-light {
+    display: none;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .theme-light {
+      display: none;
+    }
+
+    :global(:root:not([data-theme='light'])) .theme-dark {
+      display: inline-flex;
+    }
+  }
+
+  .mobile-menu {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding: 16px;
+  }
+
+  .mobile-menu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+
+  .mobile-menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .mobile-menu a {
+    color: inherit;
+    text-decoration: none;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 28px;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+  }
+
+  .search-dialog {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    width: min(560px, calc(100% - 32px));
+  }
+
+  .search-dialog::backdrop {
+    background: rgb(11 27 43 / 0.55);
+  }
+
+  .search-panel {
+    background: var(--card);
+    color: var(--ink);
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid var(--line);
+  }
+
+  .search-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .search-head h2 {
+    font-size: 22px;
+    margin: 0;
+  }
+
+  .search-label {
+    display: block;
+    margin: 16px 0 8px;
+    font-weight: 600;
+  }
+
+  input[type='search'] {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font: inherit;
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .search-hint {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  @media (min-width: 900px) {
+    .desktop-nav,
+    .subscribe {
+      display: flex;
+    }
+
+    .menu-btn {
+      display: none;
+    }
+  }
+</style>

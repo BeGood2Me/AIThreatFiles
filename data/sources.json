@@ -1,0 +1,814 @@
+{
+  "sources": [
+    {
+      "id": "google-us-ai-phishing",
+      "name": "Google News: AI phishing (US)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-phishing",
+      "name": "Google News: AI phishing (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-phishing",
+      "name": "Google News: AI phishing (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-phishing",
+      "name": "Google News: AI phishing (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-phishing",
+      "name": "Google News: AI phishing (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-phishing",
+      "name": "Google News: AI phishing (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-phishing",
+      "name": "Google News: AI phishing (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+phishing+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-deepfake-scam",
+      "name": "Google News: deepfake scam (US)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-deepfake-scam",
+      "name": "Google News: deepfake scam (GB)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-deepfake-scam",
+      "name": "Google News: deepfake scam (IE)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-deepfake-scam",
+      "name": "Google News: deepfake scam (CA)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-deepfake-scam",
+      "name": "Google News: deepfake scam (AU)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-deepfake-scam",
+      "name": "Google News: deepfake scam (IN)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-deepfake-scam",
+      "name": "Google News: deepfake scam (SG)",
+      "url": "https://news.google.com/rss/search?q=deepfake+scam+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-scam",
+      "name": "Google News: AI scam (US)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-scam",
+      "name": "Google News: AI scam (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-scam",
+      "name": "Google News: AI scam (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-scam",
+      "name": "Google News: AI scam (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-scam",
+      "name": "Google News: AI scam (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-scam",
+      "name": "Google News: AI scam (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-scam",
+      "name": "Google News: AI scam (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+scam+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (US)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (GB)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (IE)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (CA)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (AU)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (IN)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-voice-cloning-scam",
+      "name": "Google News: voice cloning scam (SG)",
+      "url": "https://news.google.com/rss/search?q=voice+cloning+scam+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-cyberattack",
+      "name": "Google News: AI cyberattack (US)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-cyberattack",
+      "name": "Google News: AI cyberattack (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-cyberattack",
+      "name": "Google News: AI cyberattack (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-cyberattack",
+      "name": "Google News: AI cyberattack (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-cyberattack",
+      "name": "Google News: AI cyberattack (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-cyberattack",
+      "name": "Google News: AI cyberattack (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-cyberattack",
+      "name": "Google News: AI cyberattack (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+cyberattack+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-powered-attack",
+      "name": "Google News: AI-powered attack (US)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-powered-attack",
+      "name": "Google News: AI-powered attack (GB)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-powered-attack",
+      "name": "Google News: AI-powered attack (IE)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-powered-attack",
+      "name": "Google News: AI-powered attack (CA)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-powered-attack",
+      "name": "Google News: AI-powered attack (AU)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-powered-attack",
+      "name": "Google News: AI-powered attack (IN)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-powered-attack",
+      "name": "Google News: AI-powered attack (SG)",
+      "url": "https://news.google.com/rss/search?q=AI-powered+attack+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (US)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-hackers-bank",
+      "name": "Google News: AI hackers bank (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+hackers+bank+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (US)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-attack-power-grid",
+      "name": "Google News: AI attack power grid (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+attack+power+grid+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-ransomware",
+      "name": "Google News: AI ransomware (US)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-ransomware",
+      "name": "Google News: AI ransomware (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-ransomware",
+      "name": "Google News: AI ransomware (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-ransomware",
+      "name": "Google News: AI ransomware (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-ransomware",
+      "name": "Google News: AI ransomware (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-ransomware",
+      "name": "Google News: AI ransomware (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-ransomware",
+      "name": "Google News: AI ransomware (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+ransomware+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-ai-agent-hack",
+      "name": "Google News: AI agent hack (US)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-ai-agent-hack",
+      "name": "Google News: AI agent hack (GB)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-ai-agent-hack",
+      "name": "Google News: AI agent hack (IE)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-ai-agent-hack",
+      "name": "Google News: AI agent hack (CA)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-ai-agent-hack",
+      "name": "Google News: AI agent hack (AU)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-ai-agent-hack",
+      "name": "Google News: AI agent hack (IN)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-ai-agent-hack",
+      "name": "Google News: AI agent hack (SG)",
+      "url": "https://news.google.com/rss/search?q=AI+agent+hack+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (US)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (GB)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (IE)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (CA)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (AU)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (IN)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-deepfake-fraud-company",
+      "name": "Google News: deepfake fraud company (SG)",
+      "url": "https://news.google.com/rss/search?q=deepfake+fraud+company+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-us-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (US)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "type": "google-news-rss",
+      "region": "us",
+      "weight": 0.85,
+      "enabled": true
+    },
+    {
+      "id": "google-gb-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (GB)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ie-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (IE)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-IE&gl=IE&ceid=IE:en",
+      "type": "google-news-rss",
+      "region": "europe",
+      "weight": 0.8,
+      "enabled": true
+    },
+    {
+      "id": "google-ca-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (CA)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-CA&gl=CA&ceid=CA:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-au-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (AU)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-in-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (IN)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "google-sg-cyberattack-outage-ai",
+      "name": "Google News: cyberattack outage AI (SG)",
+      "url": "https://news.google.com/rss/search?q=cyberattack+outage+AI+when:2d&hl=en-SG&gl=SG&ceid=SG:en",
+      "type": "google-news-rss",
+      "region": "world",
+      "weight": 0.75,
+      "enabled": true
+    },
+    {
+      "id": "fbi-ic3-psa",
+      "name": "FBI IC3 public service announcements",
+      "url": "https://www.ic3.gov/PSA/RSS",
+      "type": "rss",
+      "region": "us",
+      "weight": 0.95,
+      "enabled": true
+    },
+    {
+      "id": "fbi-national-press",
+      "name": "FBI national press releases",
+      "url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+      "type": "rss",
+      "region": "us",
+      "weight": 0.95,
+      "enabled": true
+    },
+    {
+      "id": "cisa-news",
+      "name": "CISA news",
+      "url": "https://www.cisa.gov/news.xml",
+      "type": "rss",
+      "region": "us",
+      "weight": 0.95,
+      "enabled": true
+    },
+    {
+      "id": "uk-ncsc",
+      "name": "UK NCSC news",
+      "url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+      "type": "rss",
+      "region": "europe",
+      "weight": 0.9,
+      "enabled": true
+    },
+    {
+      "id": "europol",
+      "name": "Europol news",
+      "url": "https://www.europol.europa.eu/cms/api/rss/news",
+      "type": "rss",
+      "region": "europe",
+      "weight": 0.9,
+      "enabled": true
+    },
+    {
+      "id": "which-uk",
+      "name": "Which? news",
+      "url": "https://www.which.co.uk/news/feed",
+      "type": "rss",
+      "region": "europe",
+      "weight": 0.7,
+      "enabled": true
+    }
+  ]
+}

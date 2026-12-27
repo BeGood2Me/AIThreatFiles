@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+import { SITE } from '../lib/site';
+---
+
+<BaseLayout title="Contact" description="How to contact AI Threat Files, send a tip, or report a mistake.">
+  <PageIntro
+    title="Contact"
+    dek="Send a tip, report a mistake, or ask a question about the site."
+    crumbs={[{ label: 'Contact' }]}
+  />
+  <article class="site-wrap prose-copy page-body">
+    <p>
+      Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+    </p>
+    <p>
+      This address is a placeholder until a live inbox is confirmed. Reader tips and corrections
+      will also go to GitHub Issues once the public repository is set up. Tips are never published
+      on their own.
+    </p>
+    <p>
+      For a mistake on a file, use the report link on that file once incident pages are live, or
+      email us with the page address and what looks wrong.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .page-body { padding-bottom: 48px; }
+</style>

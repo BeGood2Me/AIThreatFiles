@@ -1,0 +1,34 @@
+---
+import Breadcrumbs from './Breadcrumbs.astro';
+
+interface Crumb {
+  href?: string;
+  label: string;
+}
+
+interface Props {
+  title: string;
+  dek?: string;
+  crumbs: Crumb[];
+}
+
+const { title, dek, crumbs } = Astro.props;
+---
+
+<section class="site-wrap page-intro">
+  <Breadcrumbs items={crumbs} />
+  <h1>{title}</h1>
+  {dek && <p class="dek">{dek}</p>}
+</section>
+
+<style>
+  .page-intro {
+    padding: 40px 0 16px;
+  }
+
+  .dek {
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 18px;
+  }
+</style>

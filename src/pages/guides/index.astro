@@ -1,0 +1,9 @@
+---
+import ComingNext from '../../components/ComingNext.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Guides" description="Plain-English guides to AI attacks and scams.">
+  <PageIntro title="Guides" dek="Longer explainers for questions people search." crumbs={[{ label: 'Guides' }]} />
+  <ComingNext title="Guides come later" dek="Drafts stay hidden until they are approved." />
+</BaseLayout>

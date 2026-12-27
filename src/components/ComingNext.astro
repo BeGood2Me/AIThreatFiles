@@ -1,0 +1,26 @@
+---
+interface Props {
+  title: string;
+  dek: string;
+}
+
+const { title, dek } = Astro.props;
+---
+
+<section class="site-wrap coming">
+  <div class="card">
+    <h2>{title}</h2>
+    <p>{dek}</p>
+    <p><a class="btn btn-signal" href="/styleguide/">Review the style guide</a></p>
+  </div>
+</section>
+
+<style>
+  .coming {
+    padding-bottom: 48px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+</style>

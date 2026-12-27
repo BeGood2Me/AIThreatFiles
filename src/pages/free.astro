@@ -1,0 +1,9 @@
+---
+import ComingNext from '../components/ComingNext.astro';
+import PageIntro from '../components/PageIntro.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Free printables" description="Free checklists from AI Threat Files. Always free, never gated.">
+  <PageIntro title="Free printables" dek="Always free. Email is optional. Nothing is locked." crumbs={[{ label: 'Free' }]} />
+  <ComingNext title="Printables come later" dek="You will be able to print a one-page cheat sheet and a scam checklist." />
+</BaseLayout>

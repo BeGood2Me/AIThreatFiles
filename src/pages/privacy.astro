@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+---
+
+<BaseLayout title="Privacy" description="How AI Threat Files handles privacy, analytics, and the Substack signup.">
+  <PageIntro
+    title="Privacy"
+    dek="This site is built to work without tracking cookies."
+    crumbs={[{ label: 'Privacy' }]}
+  />
+  <article class="site-wrap prose-copy page-body">
+    <h2>Analytics</h2>
+    <p>
+      We plan to use Cloudflare Web Analytics. It is privacy friendly and does not need a cookie
+      banner. It helps us see which pages are read. It does not build an advertising profile of you.
+    </p>
+
+    <h2>Substack</h2>
+    <p>
+      The email signup is provided by Substack. If you subscribe, Substack handles your email
+      address under its own privacy policy. You can unsubscribe at any time from any email they send.
+    </p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not use advertising cookies.</li>
+      <li>We do not sell personal data.</li>
+      <li>We do not run a third-party comment or form service.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <p>See the <a href="/contact/">contact</a> page.</p>
+  </article>
+</BaseLayout>
+
+<style>
+  .page-body { padding-bottom: 48px; }
+</style>

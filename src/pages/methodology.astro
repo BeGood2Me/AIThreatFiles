@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+---
+
+<BaseLayout
+  title="How we work"
+  description="How AI Threat Files finds, filters, labels, and counts incidents."
+>
+  <PageIntro
+    title="How we work"
+    dek="How files are found, filtered, labelled, and counted."
+    crumbs={[{ label: 'How we work' }]}
+  />
+  <article class="site-wrap prose-copy page-body">
+    <h2>Where reports come from</h2>
+    <p>
+      We read public feeds: Google News searches, FBI alerts, CISA news, and official European
+      sources such as the UK NCSC and Europol. The full list lives in the site data. A source can
+      be added or turned off without rewriting the site.
+    </p>
+
+    <h2>What we keep</h2>
+    <p>
+      We keep real events, warnings, and official advisories where AI was used to attack, scam, or
+      disrupt, or where AI systems themselves were attacked. We also keep major cyberattacks on
+      essential services when AI use is reported or suspected.
+    </p>
+    <p>
+      We drop opinion pieces, product launches, vendor marketing, funding news, and general think
+      pieces.
+    </p>
+
+    <h2>How a file is written</h2>
+    <p>
+      Reports of the same event are grouped. A summary is written in original plain English from
+      those source notes only. If the quality check fails, the item is held for review and is not
+      published.
+    </p>
+
+    <h2>Trust labels</h2>
+    <p>
+      Each file is labelled Confirmed, Claimed, Reported, Unconfirmed, or Advisory. The label
+      describes how sure the sources are that AI was involved. It is not a danger rating.
+    </p>
+
+    <h2>How we count</h2>
+    <p>
+      Totals count published files. Money lost and people affected are counted only when a source
+      states the number. Empty means unknown, not zero.
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .page-body { padding-bottom: 48px; }
+</style>

@@ -1,0 +1,9 @@
+---
+import ComingNext from '../components/ComingNext.astro';
+import PageIntro from '../components/PageIntro.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Open data" description="Download AI Threat Files incident data under CC BY 4.0.">
+  <PageIntro title="Open data" dek="Download the files as JSON or CSV. Credit AI Threat Files." crumbs={[{ label: 'Data' }]} />
+  <ComingNext title="Downloads come later" dek="This page will offer the full dataset, a sample table, and how to cite us." />
+</BaseLayout>

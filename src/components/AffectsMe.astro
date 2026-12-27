@@ -1,0 +1,25 @@
+---
+interface Props {
+  rating: 'Wide' | 'Some' | 'Narrow' | 'Watch';
+}
+
+const { rating } = Astro.props;
+
+const styles: Record<Props['rating'], string> = {
+  Wide: 'color: var(--affects-wide-fg); background: var(--affects-wide-bg);',
+  Some: 'color: var(--affects-some-fg); background: var(--affects-some-bg);',
+  Narrow: 'color: var(--affects-narrow-fg); background: var(--affects-narrow-bg);',
+  Watch: 'color: var(--affects-watch-fg); background: var(--affects-watch-bg);',
+};
+
+const help: Record<Props['rating'], string> = {
+  Wide: 'This could affect millions of people, or a whole service.',
+  Some: 'This affects customers of one company, or people in one region.',
+  Narrow: 'This affects specific organisations.',
+  Watch: 'This is a warning. No victims have been reported yet.',
+};
+---
+
+<span class="affects-pill" style={styles[rating]} title={help[rating]}>
+  {rating}
+</span>

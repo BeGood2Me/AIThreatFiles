@@ -1,0 +1,156 @@
+/* Design tokens for AI Threat Files.
+   Restyle the site from this file. tailwind.config.mjs reads these values. */
+
+:root {
+  --paper: #f6f4ef;
+  --card: #ffffff;
+  --ink: #111827;
+  --muted: #5b6472;
+  --line: #e4e0d6;
+  --signal: #ff5a1f;
+  --signal-ink: #c2410c;
+  --navy: #0b1b2b;
+  --navy-text: #f6f4ef;
+  --focus: #c2410c;
+  --header-bg: #0b1b2b;
+  --header-text: #f6f4ef;
+  --shadow-lift: 0 10px 24px rgb(11 27 43 / 0.1);
+
+  --trust-confirmed: #1f7a4d;
+  --trust-claimed: #2a5db0;
+  --trust-reported: #4b5563;
+  --trust-unconfirmed: #8a5a10;
+  --trust-advisory: #6b46c1;
+
+  --affects-wide-fg: #c2410c;
+  --affects-wide-bg: #ffedd5;
+  --affects-some-fg: #b45309;
+  --affects-some-bg: #fef3c7;
+  --affects-narrow-fg: #1d4ed8;
+  --affects-narrow-bg: #dbeafe;
+  --affects-watch-fg: #475569;
+  --affects-watch-bg: #f1f5f9;
+
+  /* Proposed life-area tab colours. Review on /styleguide/. */
+  --life-money-and-banks: #1f4e79;
+  --life-power-and-water: #0f6e6b;
+  --life-health: #9b3d4a;
+  --life-shopping-and-food: #2f6b4f;
+  --life-travel-and-transport: #3a5f8a;
+  --life-phones-and-internet: #5c4d7a;
+  --life-work-and-business: #3f4a5a;
+  --life-government-and-public-services: #1e3a5f;
+  --life-schools: #7a5a24;
+  --life-family-and-personal: #6b4f3a;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+  --space-12: 96px;
+
+  --radius-card: 12px;
+  --radius-badge: 6px;
+  --header-height: 64px;
+  --content: 1200px;
+  --read: 720px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #0b1220;
+    --card: #111a2c;
+    --ink: #e8eaf0;
+    --muted: #9aa3b2;
+    --line: #1f2a40;
+    --signal: #ff5a1f;
+    --signal-ink: #ff5a1f;
+    --navy: #0b1b2b;
+    --navy-text: #e8eaf0;
+    --focus: #ff5a1f;
+    --header-bg: #0b1b2b;
+    --header-text: #e8eaf0;
+    --shadow-lift: 0 10px 24px rgb(0 0 0 / 0.35);
+
+    --trust-confirmed: #3ddc97;
+    --trust-claimed: #93c5fd;
+    --trust-reported: #cbd5e1;
+    --trust-unconfirmed: #fbbf24;
+    --trust-advisory: #c4b5fd;
+
+    --affects-wide-fg: #ffedd5;
+    --affects-wide-bg: #9a3412;
+    --affects-some-fg: #fef3c7;
+    --affects-some-bg: #92400e;
+    --affects-narrow-fg: #dbeafe;
+    --affects-narrow-bg: #1e3a8a;
+    --affects-watch-fg: #f1f5f9;
+    --affects-watch-bg: #334155;
+  }
+}
+
+:root[data-theme='dark'] {
+  --paper: #0b1220;
+  --card: #111a2c;
+  --ink: #e8eaf0;
+  --muted: #9aa3b2;
+  --line: #1f2a40;
+  --signal: #ff5a1f;
+  --signal-ink: #ff5a1f;
+  --navy: #0b1b2b;
+  --navy-text: #e8eaf0;
+  --focus: #ff5a1f;
+  --header-bg: #0b1b2b;
+  --header-text: #e8eaf0;
+  --shadow-lift: 0 10px 24px rgb(0 0 0 / 0.35);
+
+  --trust-confirmed: #3ddc97;
+  --trust-claimed: #93c5fd;
+  --trust-reported: #cbd5e1;
+  --trust-unconfirmed: #fbbf24;
+  --trust-advisory: #c4b5fd;
+
+  --affects-wide-fg: #ffedd5;
+  --affects-wide-bg: #9a3412;
+  --affects-some-fg: #fef3c7;
+  --affects-some-bg: #92400e;
+  --affects-narrow-fg: #dbeafe;
+  --affects-narrow-bg: #1e3a8a;
+  --affects-watch-fg: #f1f5f9;
+  --affects-watch-bg: #334155;
+}
+
+:root[data-theme='light'] {
+  --paper: #f6f4ef;
+  --card: #ffffff;
+  --ink: #111827;
+  --muted: #5b6472;
+  --line: #e4e0d6;
+  --signal: #ff5a1f;
+  --signal-ink: #c2410c;
+  --navy: #0b1b2b;
+  --navy-text: #f6f4ef;
+  --focus: #c2410c;
+  --header-bg: #0b1b2b;
+  --header-text: #f6f4ef;
+  --shadow-lift: 0 10px 24px rgb(11 27 43 / 0.1);
+
+  --trust-confirmed: #1f7a4d;
+  --trust-claimed: #2a5db0;
+  --trust-reported: #4b5563;
+  --trust-unconfirmed: #8a5a10;
+  --trust-advisory: #6b46c1;
+
+  --affects-wide-fg: #c2410c;
+  --affects-wide-bg: #ffedd5;
+  --affects-some-fg: #b45309;
+  --affects-some-bg: #fef3c7;
+  --affects-narrow-fg: #1d4ed8;
+  --affects-narrow-bg: #dbeafe;
+  --affects-watch-fg: #475569;
+  --affects-watch-bg: #f1f5f9;
+}

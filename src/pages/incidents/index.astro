@@ -1,0 +1,9 @@
+---
+import ComingNext from '../../components/ComingNext.astro';
+import PageIntro from '../../components/PageIntro.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Incidents" description="All AI Threat Files incident reports, in plain English.">
+  <PageIntro title="All files" dek="Every published incident will live here." crumbs={[{ label: 'Incidents' }]} />
+  <ComingNext title="Incident files come next" dek="This page will list every file, with filters and search." />
+</BaseLayout>

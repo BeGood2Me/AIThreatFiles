@@ -1,0 +1,41 @@
+---
+interface Props {
+  label: 'Confirmed' | 'Claimed' | 'Reported' | 'Unconfirmed' | 'Advisory';
+}
+
+const { label } = Astro.props;
+
+const help: Record<Props['label'], string> = {
+  Confirmed: 'The victim, a government body, or an investigator confirmed that AI was involved.',
+  Claimed: 'The victim says AI was used. This has not been independently confirmed.',
+  Reported: 'Researchers or news reports say AI was involved.',
+  Unconfirmed: 'AI use is only suspected, or the source is anonymous.',
+  Advisory: 'An official warning. No specific incident is confirmed yet.',
+};
+
+const colorVar: Record<Props['label'], string> = {
+  Confirmed: 'var(--trust-confirmed)',
+  Claimed: 'var(--trust-claimed)',
+  Reported: 'var(--trust-reported)',
+  Unconfirmed: 'var(--trust-unconfirmed)',
+  Advisory: 'var(--trust-advisory)',
+};
+---
+
+<span class="trust-stamp" style={`color: ${colorVar[label]}`} title={help[label]} tabindex="0">
+  {label}
+  <span class="sr-only">. {help[label]}</span>
+</span>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+</style>

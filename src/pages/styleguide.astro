@@ -1,0 +1,216 @@
+---
+import AffectsMe from '../components/AffectsMe.astro';
+import Icon from '../components/Icon.astro';
+import TrustStamp from '../components/TrustStamp.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
+
+const colours = [
+  ['Paper', 'var(--paper)'],
+  ['Card', 'var(--card)'],
+  ['Ink', 'var(--ink)'],
+  ['Muted', 'var(--muted)'],
+  ['Line', 'var(--line)'],
+  ['Signal', 'var(--signal)'],
+  ['Signal ink', 'var(--signal-ink)'],
+  ['Navy', 'var(--navy)'],
+];
+
+const life = [
+  ['Money and banks', 'landmark', 'var(--life-money-and-banks)'],
+  ['Power and water', 'zap', 'var(--life-power-and-water)'],
+  ['Health', 'heart-pulse', 'var(--life-health)'],
+  ['Shopping and food', 'shopping-basket', 'var(--life-shopping-and-food)'],
+  ['Travel', 'plane', 'var(--life-travel-and-transport)'],
+  ['Phones and internet', 'smartphone', 'var(--life-phones-and-internet)'],
+  ['Work', 'briefcase', 'var(--life-work-and-business)'],
+  ['Government', 'building', 'var(--life-government-and-public-services)'],
+  ['Schools', 'graduation-cap', 'var(--life-schools)'],
+  ['Family', 'users', 'var(--life-family-and-personal)'],
+] as const;
+---
+
+<BaseLayout
+  title="Style guide"
+  description="Colours, type, badges, and components for AI Threat Files."
+  noindex={true}
+>
+  <PageIntro
+    title="Style guide"
+    dek="Every colour, type size, badge, and card in one place. This page is not indexed."
+    crumbs={[{ label: 'Style guide' }]}
+  />
+
+  <section class="site-wrap block">
+    <h2>Logo</h2>
+    <div class="logo-row card">
+      <img src="/brand/logo.svg" alt="AI Threat Files logo" width="280" height="40" />
+      <img src="/brand/mark.svg" alt="AI Threat Files folder mark" width="40" height="40" />
+      <img class="mono" src="/brand/logo-mono.svg" alt="AI Threat Files monochrome logo" width="280" height="40" />
+    </div>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Colour</h2>
+    <p class="note">
+      Signal orange stays #FF5A1F for the logo, fills, and hover. Small text uses Signal ink so it
+      still meets WCAG AA on paper. Unconfirmed stamps use a darker amber for the same reason.
+    </p>
+    <div class="swatches">
+      {colours.map(([name, value]) => (
+        <div class="swatch card">
+          <div class="chip" style={`background:${value}`}></div>
+          <strong>{name}</strong>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Type</h2>
+    <p class="sample-64">64</p>
+    <p class="sample-48">48 Real AI attacks</p>
+    <p class="sample-36">36 Plain English</p>
+    <p class="sample-28">28 Case file heading</p>
+    <p class="sample-22">22 Incident card title</p>
+    <p>18 / 17 body text. Line height 1.6. Reading width about 68 characters.</p>
+    <p class="sample-16">16 UI text</p>
+    <p class="kicker">14 mono label · ATF-2026-0001</p>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Trust stamps</h2>
+    <div class="row">
+      <TrustStamp label="Confirmed" />
+      <TrustStamp label="Claimed" />
+      <TrustStamp label="Reported" />
+      <TrustStamp label="Unconfirmed" />
+      <TrustStamp label="Advisory" />
+    </div>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Does this affect me?</h2>
+    <div class="row">
+      <AffectsMe rating="Wide" />
+      <AffectsMe rating="Some" />
+      <AffectsMe rating="Narrow" />
+      <AffectsMe rating="Watch" />
+    </div>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Life area tabs</h2>
+    <p class="note">These 10 colours are a proposal. Tell me if you want a different set.</p>
+    <div class="life-grid">
+      {life.map(([name, icon, color]) => (
+        <article class="card life-tile">
+          <div class="folder-tab folder-tab-wide" style={`background:${color}`}></div>
+          <div class="life-body">
+            <Icon name={icon} />
+            <strong>{name}</strong>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="site-wrap block">
+    <h2>Buttons and cards</h2>
+    <div class="row">
+      <a class="btn btn-signal" href="/about/">See how it works</a>
+      <a class="btn btn-ghost" href="/">Back home</a>
+    </div>
+    <article class="card sample-card">
+      <div class="folder-tab folder-tab-wide" style="background: var(--life-money-and-banks)"></div>
+      <div class="sample-card-body">
+        <p class="kicker">ATF-2026-0001 · Sample</p>
+        <h3>Sample file card</h3>
+        <p>Incident cards arrive in the next step. This shows the folder tab, type, and stamps.</p>
+        <div class="row">
+          <TrustStamp label="Reported" />
+          <AffectsMe rating="Some" />
+        </div>
+      </div>
+    </article>
+  </section>
+</BaseLayout>
+
+<style>
+  .block {
+    padding: 24px 0 8px;
+  }
+
+  .note {
+    max-width: 68ch;
+    color: var(--muted);
+  }
+
+  .logo-row,
+  .row,
+  .swatches,
+  .life-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .logo-row {
+    padding: 24px;
+  }
+
+  .mono {
+    background: #0b1b2b;
+    color: #f6f4ef;
+    padding: 8px;
+    border-radius: 6px;
+  }
+
+  .swatch {
+    width: 140px;
+    padding: 12px;
+  }
+
+  .chip {
+    height: 56px;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    margin-bottom: 8px;
+  }
+
+  .sample-64 { font-family: "Space Grotesk", sans-serif; font-size: 64px; letter-spacing: -0.02em; margin: 0; }
+  .sample-48 { font-family: "Space Grotesk", sans-serif; font-size: 48px; letter-spacing: -0.02em; margin: 0; }
+  .sample-36 { font-family: "Space Grotesk", sans-serif; font-size: 36px; letter-spacing: -0.02em; margin: 0; }
+  .sample-28 { font-family: "Space Grotesk", sans-serif; font-size: 28px; letter-spacing: -0.02em; margin: 0; }
+  .sample-22 { font-family: "Space Grotesk", sans-serif; font-size: 22px; letter-spacing: -0.02em; margin: 0; }
+  .sample-16 { font-size: 16px; }
+
+  .life-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .life-tile,
+  .sample-card {
+    overflow: hidden;
+  }
+
+  .life-body,
+  .sample-card-body {
+    padding: 16px;
+    display: grid;
+    gap: 8px;
+  }
+
+  .sample-card {
+    width: min(420px, 100%);
+    margin-top: 16px;
+  }
+
+  @media (min-width: 900px) {
+    .life-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+</style>

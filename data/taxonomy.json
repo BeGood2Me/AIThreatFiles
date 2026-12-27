@@ -1,0 +1,46 @@
+{
+  "lifeAreas": [
+    { "id": "money-and-banks", "label": "Money and banks" },
+    { "id": "power-and-water", "label": "Power and water" },
+    { "id": "health", "label": "Health" },
+    { "id": "shopping-and-food", "label": "Shopping and food" },
+    { "id": "travel-and-transport", "label": "Travel and transport" },
+    { "id": "phones-and-internet", "label": "Phones and internet" },
+    { "id": "work-and-business", "label": "Work and business" },
+    { "id": "government-and-public-services", "label": "Government and public services" },
+    { "id": "schools", "label": "Schools" },
+    { "id": "family-and-personal", "label": "Family and personal" }
+  ],
+  "attackTypes": [
+    { "id": "voice-cloning", "label": "Voice cloning" },
+    { "id": "deepfake-video", "label": "Deepfake video" },
+    { "id": "ai-phishing", "label": "AI phishing" },
+    { "id": "ai-malware", "label": "AI malware" },
+    { "id": "ransomware", "label": "Ransomware" },
+    { "id": "agent-attack", "label": "Agent attack" },
+    { "id": "data-theft", "label": "Data theft" },
+    { "id": "supply-chain", "label": "Supply chain" },
+    { "id": "fraud-and-scam", "label": "Fraud and scam" },
+    { "id": "disinformation", "label": "Disinformation" },
+    { "id": "attack-on-ai-system", "label": "Attack on AI system" },
+    { "id": "outage", "label": "Outage" }
+  ],
+  "sectors": [
+    "banking",
+    "payments",
+    "energy",
+    "water",
+    "healthcare",
+    "retail",
+    "food",
+    "transport",
+    "telecoms",
+    "government",
+    "education",
+    "tech",
+    "consumers",
+    "other"
+  ],
+  "trustLabels": ["Confirmed", "Claimed", "Reported", "Unconfirmed", "Advisory"],
+  "affectsMe": ["Wide", "Some", "Narrow", "Watch"]
+}
