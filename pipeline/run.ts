@@ -63,7 +63,7 @@ async function main() {
   report.fetched = items.length;
   report.failedSources = failed;
 
-  const { kept: prefiltered, seen: newSeen } = await prefilterItems(items, seen);
+  const { kept: prefiltered, seen: newSeen } = prefilterItems(items, seen);
   seen = newSeen;
   report.prefiltered = prefiltered.length;
   console.log(`Prefilter kept ${prefiltered.length} items`);

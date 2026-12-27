@@ -1,5 +1,5 @@
 import { ITEM_MAX_AGE_HOURS, SEEN_PRUNE_DAYS } from './config.js';
-import { resolvePublisherUrl, type NormalisedItem } from './fetch.js';
+import type { NormalisedItem } from './fetch.js';
 import { hashUrl } from './fs-utils.js';
 import type { SeenFileSchema } from './schema.js';
 import type { z } from 'zod';
@@ -21,10 +21,10 @@ export function isRecent(publishedAt: string): boolean {
   return age <= ITEM_MAX_AGE_HOURS * 60 * 60 * 1000;
 }
 
-export async function prefilterItems(items: NormalisedItem[], seen: SeenFile): Promise<{
+export function prefilterItems(items: NormalisedItem[], seen: SeenFile): {
   kept: NormalisedItem[];
   seen: SeenFile;
-}> {
+} {
   const seenSet = new Set(seen.entries.map((e) => e.hash));
   const kept: NormalisedItem[] = [];
   const now = new Date().toISOString();
@@ -35,8 +35,7 @@ export async function prefilterItems(items: NormalisedItem[], seen: SeenFile): P
     if (seenSet.has(hash)) continue;
     const text = `${item.title} ${item.snippet}`;
     if (!KEYWORDS.test(text)) continue;
-    const resolved = { ...item, url: await resolvePublisherUrl(item.url) };
-    kept.push(resolved);
+    kept.push(item);
     seenSet.add(hash);
     seen.entries.push({ hash, seenAt: now });
   }

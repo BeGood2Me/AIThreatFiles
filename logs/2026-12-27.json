@@ -1,0 +1,15 @@
+{
+  "startedAt": "2026-12-27T17:12:44.553Z",
+  "dryRun": false,
+  "fetched": 3444,
+  "prefiltered": 340,
+  "aiKept": 0,
+  "published": 0,
+  "updated": 0,
+  "rejected": 0,
+  "failedSources": [
+    "FBI national press releases: HTTP 403"
+  ],
+  "rejectedItems": [],
+  "estimatedCostUsd": 0
+}

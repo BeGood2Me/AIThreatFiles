@@ -1,7 +1,7 @@
 import { AiFilterResultSchema } from './schema.js';
 import { llmJson, roughTokens } from './llm.js';
 import { pipelineConfig } from './config.js';
-import type { NormalisedItem } from './fetch.js';
+import { resolvePublisherUrl, type NormalisedItem } from './fetch.js';
 
 const SYSTEM = `You filter news for AI Threat Files. Return JSON: {"relevant": boolean, "reason": string}.
 Relevant: a real event, warning, or official advisory where AI was used to attack, scam, or disrupt; AI systems were attacked; or a major cyberattack on essential services (banks, payments, power, water, health, food, transport, telecoms) where AI use is reported or suspected.
@@ -31,9 +31,10 @@ export async function aiFilterBatch(items: NormalisedItem[]): Promise<Normalised
 
   for (const item of slice) {
     try {
-      const { relevant, reason } = await aiFilterItem(item);
+      const resolved = { ...item, url: await resolvePublisherUrl(item.url) };
+      const { relevant, reason } = await aiFilterItem(resolved);
       if (relevant) {
-        kept.push(item);
+        kept.push(resolved);
         console.log(`Keep: ${item.title.slice(0, 60)}… (${reason.slice(0, 80)})`);
       }
     } catch (error) {
