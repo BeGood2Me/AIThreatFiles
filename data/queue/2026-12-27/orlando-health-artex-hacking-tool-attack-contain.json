@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-27T17:21:31.550Z",
+  "eventKey": "orlando-health-artex-hacking-tool-attack-contained-shiftdelete-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health says ARTEX AI hacking tool attack is contained - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UYi1qU2p1YUVRdk9GV2NZTHA5bWYxNG5va0tjbVJOWHBiS01KMEdRNDFwYm5laHVOLWFjMFk4b1RmSUhqM2pSQmZTSzFPN2tsRm5jbEtsSkxHelpLMmFFZ1M3WU5FZG1INWttd0tnZVNBMDFiejlRWmpZbHY?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-27T06:01:33.000Z",
+      "snippet": "Orlando Health says ARTEX AI hacking tool attack is contained &nbsp;&nbsp; ShiftDelete.Net",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

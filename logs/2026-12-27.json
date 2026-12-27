@@ -1,15 +1,18 @@
 {
-  "startedAt": "2026-12-27T17:19:44.484Z",
-  "dryRun": true,
+  "startedAt": "2026-12-27T17:21:31.550Z",
+  "dryRun": false,
   "mode": "rules",
-  "fetched": 3423,
-  "prefiltered": 5,
-  "ruleKept": 0,
-  "queued": 0,
+  "fetched": 3422,
+  "prefiltered": 15,
+  "ruleKept": 4,
+  "queued": 4,
   "failedSources": [
-    "Google News: deepfake fraud company (GB): HTTP 429",
-    "Google News: deepfake fraud company (IE): HTTP 429",
     "FBI national press releases: HTTP 403"
   ],
-  "queuePaths": []
+  "queuePaths": [
+    "data/queue/2026-12-27/orlando-health-artex-hacking-tool-attack-contain.json",
+    "data/queue/2026-12-27/cyberattack-hits-nexi-hackers-steal-payment-data.json",
+    "data/queue/2026-12-27/korea-customs-service-announced-hit-powered-cybe.json",
+    "data/queue/2026-12-27/ransomware-group-akira-targeted-global-operation.json"
+  ]
 }

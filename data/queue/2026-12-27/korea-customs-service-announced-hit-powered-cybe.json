@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-27T17:21:31.550Z",
+  "eventKey": "korea-customs-service-announced-hit-powered-cyberattack-resulting-2026-12-26",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "The Korea Customs Service announced that it was hit by an AI-powered cyberattack, resulting in the leak of personal information of an estimated 860,000 people. - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUm9vMWdMUDlBdUgxNHN3R1RpR3VkeUpGNWNoVHo2U0RRd2dQVENjZExRVlE0ZVRITEx6Y2RGT2QwRDJZRmJZTU5zanVOQ2E3UG5uZ05yX1Y3a0MzTzJLTHgwNEtheXJTdlprdG4zUlExLWRKZUJVQ2hkNEJkT3F2ZVItU0Nldw?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "snippet": "The Korea Customs Service announced that it was hit by an AI-powered cyberattack, resulting in the leak of personal information of an estimated 860,000 people. &nbsp;&nbsp; GIGAZINE",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
