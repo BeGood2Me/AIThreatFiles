@@ -16,9 +16,6 @@ export function env(name: string, fallback = ''): string {
 }
 
 export const pipelineConfig = {
-  openaiApiKey: env('OPENAI_API_KEY'),
-  modelFilter: env('LLM_MODEL_FILTER', 'gpt-4.1-mini'),
-  modelWrite: env('LLM_MODEL_WRITE', 'gpt-4.1'),
   maxItemsPerRun: Number(env('MAX_ITEMS_PER_RUN', '150')),
   dryRun: process.argv.includes('--dry-run'),
   fetchOnly: process.argv.includes('--fetch-only'),

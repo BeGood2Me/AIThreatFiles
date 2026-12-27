@@ -1,41 +1,9 @@
 import { pipelineConfig } from './config.js';
 import { fetchAllSources } from './fetch.js';
 import { prefilterItems } from './prefilter.js';
-import { aiFilterBatch } from './filter.js';
+import { ruleFilterBatch } from './filter.js';
 import { buildClusters } from './cluster.js';
-import { writeIncidentFromSources } from './write.js';
-import { qualityGate } from './quality.js';
-import {
-  hashUrl,
-  incidentPath,
-  listIncidents,
-  loadSeen,
-  loadSources,
-  loadStats,
-  slugify,
-  writeJson,
-} from './fs-utils.js';
-import { IncidentSchema, type Incident } from './schema.js';
-import type { NormalisedItem } from './fetch.js';
-
-function sourceRefs(items: NormalisedItem[]): Incident['sources'] {
-  return items.map((i) => ({
-    title: i.title,
-    publisher: i.source,
-    url: i.url,
-    date: i.publishedAt.slice(0, 10),
-  }));
-}
-
-function allocateFileNumber(stats: Awaited<ReturnType<typeof loadStats>>, year: number): string {
-  if (stats.year !== year) {
-    stats.year = year;
-    stats.nextFileNumber = 1;
-  }
-  const num = String(stats.nextFileNumber).padStart(4, '0');
-  stats.nextFileNumber += 1;
-  return `ATF-${year}-${num}`;
-}
+import { hashUrl, listIncidents, loadSeen, loadSources, loadStats, slugify, writeJson } from './fs-utils.js';
 
 async function main() {
   const started = new Date().toISOString();
@@ -43,21 +11,19 @@ async function main() {
   const report = {
     startedAt: started,
     dryRun: pipelineConfig.dryRun,
+    mode: 'rules' as const,
     fetched: 0,
     prefiltered: 0,
-    aiKept: 0,
-    published: 0,
-    updated: 0,
-    rejected: 0,
+    ruleKept: 0,
+    queued: 0,
     failedSources: [] as string[],
-    rejectedItems: [] as { title: string; reason: string }[],
-    estimatedCostUsd: 0,
+    queuePaths: [] as string[],
   };
 
   const sources = await loadSources();
   let seen = await loadSeen();
   const stats = await loadStats();
-  let incidents = await listIncidents();
+  const incidents = await listIncidents();
 
   const { items, failed } = await fetchAllSources(sources);
   report.fetched = items.length;
@@ -69,105 +35,46 @@ async function main() {
   console.log(`Prefilter kept ${prefiltered.length} items`);
 
   if (pipelineConfig.fetchOnly) {
-    console.log('Fetch-only mode. Stopping before AI steps.');
+    console.log('Fetch-only mode. Stopping before rule filter.');
     if (!pipelineConfig.dryRun) {
       await writeJson('data/seen.json', seen);
+    }
+    stats.lastRunAt = started;
+    if (!pipelineConfig.dryRun) {
+      await writeJson('data/stats.json', stats);
     }
     await writeJson(`logs/${logDate}.json`, report);
     return;
   }
 
-  if (!pipelineConfig.openaiApiKey) {
-    console.error('OPENAI_API_KEY is not set. Add it to .env locally or GitHub Actions secrets.');
-    process.exit(1);
-  }
+  const filtered = await ruleFilterBatch(prefiltered);
+  report.ruleKept = filtered.length;
+  console.log(`Rule filter kept ${filtered.length} items`);
 
-  const filtered = await aiFilterBatch(prefiltered);
-  report.aiKept = filtered.length;
-
-  const clusters = await buildClusters(filtered, incidents);
-  const now = new Date().toISOString();
-  const year = new Date().getUTCFullYear();
+  const clusters = buildClusters(filtered, incidents);
 
   for (const cluster of clusters) {
-    const refs = sourceRefs(cluster.items);
-    try {
-      const draft = await writeIncidentFromSources(cluster.items);
-      const gate = qualityGate(draft, refs);
-      if (!gate.ok) {
-        report.rejected += 1;
-        report.rejectedItems.push({ title: cluster.items[0]?.title ?? cluster.eventKey, reason: gate.reason });
-        const reviewId = slugify(cluster.eventKey).slice(0, 40) || hashUrl(cluster.items[0]?.url ?? cluster.eventKey);
-        if (!pipelineConfig.dryRun) {
-          await writeJson(`data/review/${logDate}-${reviewId}.json`, {
-            reason: gate.reason,
-            items: cluster.items,
-            draft,
-          });
-        }
-        continue;
-      }
+    const id =
+      slugify(cluster.eventKey).slice(0, 48) || hashUrl(cluster.items[0]?.url ?? cluster.eventKey);
+    const path = `data/queue/${logDate}/${id}.json`;
+    const payload = {
+      status: 'pending-review',
+      queuedAt: started,
+      eventKey: cluster.eventKey,
+      existingIncidentSlug: cluster.existingSlug,
+      items: cluster.items,
+      note: 'Not published. Write or approve an incident file manually before it appears on the site.',
+    };
 
-      let incident: Incident;
-      const existing = cluster.existingSlug
-        ? incidents.find((i) => i.slug === cluster.existingSlug)
-        : undefined;
-
-      if (existing) {
-        const mergedSources = [...existing.sources];
-        for (const ref of refs) {
-          if (!mergedSources.some((s) => hashUrl(s.url) === hashUrl(ref.url))) mergedSources.push(ref);
-        }
-        incident = {
-          ...existing,
-          ...gate.incident,
-          sources: mergedSources,
-          dateUpdated: now,
-        };
-        report.updated += 1;
-      } else {
-        const slugBase = draft.slugHint || slugify(draft.title);
-        const slug = `${slugBase}-${year}`.slice(0, 90);
-        incident = {
-          id: slug,
-          fileNumber: allocateFileNumber(stats, year),
-          slug,
-          ...gate.incident,
-          sources: refs,
-          datePublished: now,
-          dateUpdated: now,
-        };
-        report.published += 1;
-      }
-
-      IncidentSchema.parse(incident);
-      incidents = incidents.filter((i) => i.slug !== incident.slug);
-      incidents.push(incident);
-
-      if (!pipelineConfig.dryRun) {
-        await writeJson(incidentPath(incident), incident);
-      }
-      console.log(`${existing ? 'Updated' : 'Published'}: ${incident.slug}`);
-    } catch (error) {
-      report.rejected += 1;
-      const reason = error instanceof Error ? error.message : String(error);
-      report.rejectedItems.push({ title: cluster.items[0]?.title ?? cluster.eventKey, reason });
-      console.warn(`Cluster failed: ${reason}`);
+    if (!pipelineConfig.dryRun) {
+      await writeJson(path, payload);
     }
+    report.queuePaths.push(path);
+    report.queued += 1;
+    console.log(`Queued: ${path} (${cluster.items.length} source items)`);
   }
 
-  stats.totalIncidents = incidents.length;
-  stats.lastRunAt = now;
-  const countries = new Set<string>();
-  let money = 0;
-  for (const inc of incidents) {
-    for (const c of inc.countries) countries.add(c);
-    const usd = inc.moneyLostUSD?.amountUSD;
-    if (typeof usd === 'number') money += usd;
-  }
-  stats.countriesAffected = [...countries].sort();
-  stats.totalMoneyLostUSD = money;
-
+  stats.lastRunAt = started;
   if (!pipelineConfig.dryRun) {
     await writeJson('data/seen.json', seen);
     await writeJson('data/stats.json', stats);
@@ -175,7 +82,7 @@ async function main() {
 
   await writeJson(`logs/${logDate}.json`, report);
   console.log(
-    `Done. New ${report.published}, updated ${report.updated}, rejected ${report.rejected}. Dry run: ${pipelineConfig.dryRun}`,
+    `Done. Queued ${report.queued} clusters for review. Nothing published automatically. Dry run: ${pipelineConfig.dryRun}`,
   );
 }
 

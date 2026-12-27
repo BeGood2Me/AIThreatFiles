@@ -1,15 +1,15 @@
 {
-  "startedAt": "2026-12-27T17:12:44.553Z",
-  "dryRun": false,
-  "fetched": 3444,
-  "prefiltered": 340,
-  "aiKept": 0,
-  "published": 0,
-  "updated": 0,
-  "rejected": 0,
+  "startedAt": "2026-12-27T17:19:44.484Z",
+  "dryRun": true,
+  "mode": "rules",
+  "fetched": 3423,
+  "prefiltered": 5,
+  "ruleKept": 0,
+  "queued": 0,
   "failedSources": [
+    "Google News: deepfake fraud company (GB): HTTP 429",
+    "Google News: deepfake fraud company (IE): HTTP 429",
     "FBI national press releases: HTTP 403"
   ],
-  "rejectedItems": [],
-  "estimatedCostUsd": 0
+  "queuePaths": []
 }

@@ -11,17 +11,25 @@ npm install
 npm run dev
 ```
 
-## Ingest pipeline
+## Ingest pipeline (no AI)
 
-Requires `OPENAI_API_KEY` in `.env` (see `.env.example`).
+The daily job **does not use OpenAI or any LLM**. It:
+
+1. Fetches RSS feeds  
+2. Pre-filters by age, keywords, and seen URLs  
+3. Applies rule-based relevance checks  
+4. Groups likely duplicates  
+5. Writes **`data/queue/YYYY-MM-DD/`** files for review (nothing is published automatically)
 
 ```bash
 npm run pipeline:fetch    # fetch + pre-filter only
 npm run pipeline:dry      # full run, no writes
-npm run pipeline          # full run, writes data + logs
+npm run pipeline          # full run, updates seen + queue + logs
 ```
 
-On GitHub, add repository secret `OPENAI_API_KEY`, then run **Daily ingest** under Actions (or wait for the 06:00 UTC schedule).
+Published incidents under `data/incidents/` are added manually (or via a future editorial step), not by the workflow.
+
+On GitHub: **Actions → Daily ingest → Run workflow** (also runs at 06:00 UTC).
 
 ## Sources
 
