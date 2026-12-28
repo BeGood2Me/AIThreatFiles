@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "orlando-health-wrestles-cyberattack-chief-healthcare-executive-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health wrestles with cyberattack - Chief Healthcare Executive",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXR1MHU3QjdieXYxc0hBenB3ZGM3QXZvRnJRZUNWRGxkLTJZX0c4X2hUWGN4Rm5GYl90V3NBek1PazFoM0hnQ0FWUjliLUJrRUtlX0dzRE12TWtWcHpseHZIcFVuSmMxMWlkbngtQVBnMEE5NmdBVkZZQUhWRDRGOF9zcEYyZVJVUDVjd0gtYw?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-27T22:54:23.000Z",
+      "snippet": "Orlando Health wrestles with cyberattack &nbsp;&nbsp; Chief Healthcare Executive",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

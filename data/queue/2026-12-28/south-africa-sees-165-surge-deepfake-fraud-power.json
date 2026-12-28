@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "south-africa-sees-165-surge-deepfake-fraud-powered-2026-12-26",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread - DailyNews.co.za",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTNlSFNINzZ3NEtFVnZSRWVocTE5eXZNS3IxWjVqUC1vY0l1dnFOQ29iS1Z3cjRzaUJfb3c3cWFlOUJSeTV3MWc4aGFOTDF0NjN6ejNULXVWZ3FoVVd5RnhVOHVlZzlGeVdRNHFyMDRqWFZVeEdGWE5nV2NYLUMtTGRjSXFtMUI2Slp0QzF6QmxHU01mb3ppNUVORzB3OVRva2thaUM0emJEMnJ1aDFSazF6WQ?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-26T20:21:17.000Z",
+      "snippet": "South Africa sees 165% surge in deepfake fraud as AI-powered scams spread &nbsp;&nbsp; DailyNews.co.za",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "bank-cyprus-suspends-web-banking-suspected-cyberattack-mlq-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Bank of Cyprus suspends web banking after suspected cyberattack - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS3NSSU9GN3NPVzYwMmxRTVVmLXNXN3dlMXA5amdENTZPc1hQSENZN2ZOQkphVEVFT1FNczlLSFV0QlZrQXNvSUFGd3R3NDd0VkU2M3ZFRVhOUG9UNG85UTU4emdFNnRTa3p1YldaMWh4THFJUGFFS2h2WlhfeHRSRXhxNjQ2THJYVml3bg?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-27T17:25:02.000Z",
+      "snippet": "Bank of Cyprus suspends web banking after suspected cyberattack &nbsp;&nbsp; MLQ.ai",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

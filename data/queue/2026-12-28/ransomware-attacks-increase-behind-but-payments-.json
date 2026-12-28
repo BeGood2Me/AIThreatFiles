@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "ransomware-attacks-increase-behind-but-payments-decline-halcyon-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Ransomware Attacks Increase Behind AI, but Payments Decline - Halcyon.AI",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUJqSnh1VVRxX3o3R1R3bkdIN1hUNlJINGZrRFRsRl9JNmc3TEtqY2Z4TDk2MXc1MHF2SlRHU0xHdjZBVEVBNGdGU3RUeHpVYnU4Z25yd1kzN1V2OHJtN1R3eEExdnRaelZ4dlhSWXdKM1g5RmpZZ0xua0dUdlZKTVhuNFJjN05waXNLNEtSaE94b1VV?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-27T21:17:45.000Z",
+      "snippet": "Ransomware Attacks Increase Behind AI, but Payments Decline &nbsp;&nbsp; Halcyon.AI",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

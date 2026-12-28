@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "orlando-health-cyberattack-artex-tool-mychart-status-explainx-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health Cyberattack: ARTEX AI Tool, MyChart Status - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3NHX3JHajNKN0VFVHJ2WDNWTnFZR1dNR0NFalNITFNXdjlQSk9uZm0xT1YtdkNKT2UyWGNIZ3JqRDB0WUxibkhCSlVQRWp2Zmk4NmlLZG1Ed1RkQXYxRGV3NXByQ2dEZDA3OGZieWFxYnppQ1lIbjhtY1ZqWVZXT0RzNW40OUVBeTBXRUhST0x4TU5yeTdvWHFuYm1ucnZsSEJsMGpRNEVTSnZk?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "snippet": "Orlando Health Cyberattack: ARTEX AI Tool, MyChart Status &nbsp;&nbsp; explainx.ai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

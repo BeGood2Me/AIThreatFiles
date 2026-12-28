@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "attacks-bank-enterprise-direct-connect-systems-coinbase-breach-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "From attacks on over 50 bank-enterprise direct connect systems to the Coinbase breach, how are AI hackers bypassing aut… - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnNNWTQtcnY2MFNnX0M4RVFxdGtaOXdLY0RwaDA5VWxJd3hPekU1ZDBJN2l0bVNoSDNjczdHclpKYl9BREU4RXByNVJidWRKMXdvMEl3akNHSEt5Vi1ORWFGYUNfWFBRWGdtVGJ3OUI1YlhYeVdRYzBocVJsQlF0em5zMERGNzdyOWgtWU9hMVZob1RnekN3MXcwTVZwbDhRakRiOE5lcw?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-28T03:58:32.000Z",
+      "snippet": "From attacks on over 50 bank-enterprise direct connect systems to the Coinbase breach, how are AI hackers bypassing aut… &nbsp;&nbsp; 深潮TechFlow",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

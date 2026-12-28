@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "agents-helping-hackers-attack-banks-microsoft-reveals-how-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI agents are helping hackers attack banks: Microsoft reveals how hackers use agent teams - WION",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0loOHEzQUlEdGpyM3c1aXRCMWtCR0IxYy1WdUtuQlhvM0pmc0F5ajdYaXlxdDkwVy1KMXl3SXE5TkRvQWMyU1hjRGUtN0s1N0Vad1dVNTV2Z0lDZkxEZGZIZXlxY0FNR0lMeGtIcTMycXVPSm00LVJmaF9xeVNSTmsxTTM4QnJhMzIySnVPam9nNGd4cDN2SWRhT2Z2SFBtbnRLNlRoTWZwM2tUMzlacDZWUW9mc2t2a2hnQUNFalloYVYzOXRta3dWc0s5TjdCSERV0gHYAUFVX3lxTFBWcmZxNDBZVzMyOFBsbkU1MFY3SDFnODcyZ1c1UmhQSDNzZWZPM25FMmtfd2ZnT2FvRTdlNGgwWFlyNzdsWmxFMEZCdWkzQVpSNWhDaDU4NnVCSU5NdTUxMS04NkxqQTlfcTFqRW85aHhVcm9OS1NYakM4c3k4NXVMYVE5UlRHb3JBcWNvWW5PelhSLWtZS0luQmdNU1VkdmVVRURwRkhXOEs4T2hvcDVaenNlZVFGMWZtazMwQW53WDF2djl4YTFBYWluS0tVbGx5WmotazZHYQ?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-28T02:11:00.000Z",
+      "snippet": "AI agents are helping hackers attack banks: Microsoft reveals how hackers use agent teams &nbsp;&nbsp; WION",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

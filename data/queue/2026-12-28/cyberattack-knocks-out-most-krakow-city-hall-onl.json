@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cyberattack-knocks-out-most-krakow-city-hall-online-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack knocks out most of Krakow city hall's online services - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVdNVUJwclZWY2lVczdXLXdxS2xnQkVJXzRlWTF0NWJHZmJlS29wNTYyU0wxdW85dWxLa3owb01jSG1uVndTTmhRWW8tdjRaNTAyT2lfXzQzcENWRGFzUTRCeG5TME03bHRuVUVCbEF3MTAzNVhuQldLSS14NkRFYlAzdFM0ZElwazUwcm9R?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T13:52:30.000Z",
+      "snippet": "Cyberattack knocks out most of Krakow city hall's online services &nbsp;&nbsp; MLQ.ai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

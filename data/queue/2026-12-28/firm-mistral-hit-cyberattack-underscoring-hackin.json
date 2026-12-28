@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "firm-mistral-hit-cyberattack-underscoring-hacking-threats-semafor-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats - Semafor",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHdYSmo5c21PeFYzdVRsSFZuc05lZU5FSWIwLS1ub1ZyQjQ1dHF4cmNZeVZlbE82dWdxZHJrMnFBaGZ2R0hjWmpiVWstTE5GOFdfNHNUU3lzTnp6THAxTGRFMkNRY1NWbjRlTmVXbjZoLWFOd2JaaTZ3VHJxRWo4UVhDQ3NuaTRKVDNmckU3Q2pIOXM4bUtZVldrMm1BM1FxbFhCMWswRHd4dw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T11:17:00.000Z",
+      "snippet": "AI firm Mistral hit by cyberattack, underscoring hacking threats &nbsp;&nbsp; Semafor",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cert-warns-indians-powered-phishing-scams-peradaban-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CERT-In Warns Indians About AI-Powered Phishing Scams - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bXV6bW9oc2RIN0d3b0lqcTVFamtybnNLdGVFaWd2TTFiRkdhSVV2NlptSXNMOGJWbVJabnZWYnhjd2VaeVJfWWwtRHU3SEpacm5GMjUyZUtqdm5NY0xmbQ?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T14:35:38.000Z",
+      "snippet": "CERT-In Warns Indians About AI-Powered Phishing Scams &nbsp;&nbsp; Peradaban.id",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "CERT-In Warns Users About AI-Powered Phishing in India - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XZFJfUEprSFA5clIyME1IUW1QUXhNVURoZzhkY0ptMjZWcUk0aXdmSGV6U055Qng2R0FEX0N2NnQ4R05CdWdwc0c5VkNIejJ0emlHeUVTSy1IZHgtdXIw?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T14:32:29.000Z",
+      "snippet": "CERT-In Warns Users About AI-Powered Phishing in India &nbsp;&nbsp; cwibc.co.id",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "CERT-In Warns of AI-Powered Phishing in India - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNmNLTGtlLXVWd1pmQVhKdVdzRUlaT0dSLTNXQTZyREU4ZTVGcEpQdUtJNEI3RllzM2dxWF91YzMySzJDd1RLV2RCMzF1ekVpcHp4al9aTVVoWndkdk5WX0h5TTNfMm5iVDBv?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T14:32:53.000Z",
+      "snippet": "CERT-In Warns of AI-Powered Phishing in India &nbsp;&nbsp; BeritaJejaring.co.id",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

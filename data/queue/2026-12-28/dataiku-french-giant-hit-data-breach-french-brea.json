@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "dataiku-french-giant-hit-data-breach-french-breaches-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Dataiku: French AI giant hit by data breach - French Breaches",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUZIeDk5OVN5dFZtT0RIbHRQb0x1NF90NDVYY05qQkJOVURXbDFJbWZWQWp2RmUwazNyakdjNGwzRVFlRmJkbHdZbEtqM2RHU0hEYV9XRkMyRkFiWDVwd0hWcTZ6ZElCVVZJeTZvcjBhSDl0cXoyaHpUT25Xc0hOQTlR?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-27T23:31:00.000Z",
+      "snippet": "Dataiku: French AI giant hit by data breach &nbsp;&nbsp; French Breaches",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

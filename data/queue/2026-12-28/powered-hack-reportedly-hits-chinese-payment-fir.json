@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "powered-hack-reportedly-hits-chinese-payment-firms-asharq-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-powered Hack Reportedly Hits Over 50 Chinese Payment Firms - ASHARQ AL-AWSAT English",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDdPZm03WkdGZ0RhcTM4cmJMNERtT0tPNzE2bzJGamd4djA3ZWVOeHBGZ01YOWNlSWgtNXBkTW1VWm5IZVpmUVB5N28xTGFIUXZPM2xMcmdzUEpxUjZNb3FpNE0welpiQTU2UzhzX2l1YWRIWFBKbThUSnhwbkJBczNYQ1VfSEo0MnBTUzc2LWdQa1lTTWNlQV9aNWx5SmZWNE5NWnR6MW4?oc=5",
+      "source": "Google News: AI-powered attack (IE)",
+      "publishedAt": "2026-12-27T16:41:05.000Z",
+      "snippet": "AI-powered Hack Reportedly Hits Over 50 Chinese Payment Firms &nbsp;&nbsp; ASHARQ AL-AWSAT English",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

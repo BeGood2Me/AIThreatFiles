@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "west-african-development-bank-confirms-ransomware-attack-data-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "West African Development Bank confirms ransomware attack and data leak - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3lhWFBGajJiTTM4Z0Q1aGF6aXZQN2RGbjlibWl0UnVsUmRBRG90d25Wcmh1Q2hsLUROTVJtU3d4blc2MXBHR1EydUo5QzRUaTBaZGdNekR3d3cyNUVFd1FhSmY5LWpLT3pFLUhTZ2pIRXpibkh5QVRFNm9QbUo3SVZYTEtyUXpkd3hreUNBbi1DaVJnNkE?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-27T16:25:01.000Z",
+      "snippet": "West African Development Bank confirms ransomware attack and data leak &nbsp;&nbsp; MLQ.ai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

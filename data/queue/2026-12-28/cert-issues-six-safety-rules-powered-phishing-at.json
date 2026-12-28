@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cert-issues-six-safety-rules-powered-phishing-attacks-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CERT-In Issues Six Safety Rules as AI-Powered Phishing Attacks Grow - The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HT0lJc3AzODllZ3VyeXo5TUxtdTZ4QThFSFA4OUs5aUdVS3d3R2tmTXZGM1IyYUROUy1vUkh3Tlc1WTN2bDIwOTJ1NEV2S2VkbjdjcE5RbmpyNWNRRDE1emZlUjI?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T04:39:27.000Z",
+      "snippet": "CERT-In Issues Six Safety Rules as AI-Powered Phishing Attacks Grow &nbsp;&nbsp; The 420.in",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

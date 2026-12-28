@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cyberattack-maybank-singapore-using-million-stolen-138-customer-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack on Maybank Singapore using AI; 26 million stolen from 138 customer accounts. - TechPana",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qSzdYNUZXOUdKcXJkdVVxZWdMQUMtVjZmTlVJREFRSEwxTEN6bXVWOG5KZDVqQ1pYdG5zTlM3R1ZRY1hkbjRvYkFSc1h4ajFIdzdrTkREYzBGbjJJY3VQOC02U0t1M1J2WWtNQ2tnejN5dUNhdjg5MG9oMUI2dw?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-28T06:56:25.000Z",
+      "snippet": "Cyberattack on Maybank Singapore using AI; 26 million stolen from 138 customer accounts. &nbsp;&nbsp; TechPana",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

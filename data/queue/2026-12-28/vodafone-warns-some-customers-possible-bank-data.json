@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "vodafone-warns-some-customers-possible-bank-data-exposure-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Vodafone UK warns some customers of possible bank data exposure after cyberattack - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xMjdHZWlTVUI5VU0weVhYV0hranBQejJtWDhHZGdObGJjS2RSQ0hpVTRhY0NvSkRTcnFn?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-27T23:13:22.000Z",
+      "snippet": "Vodafone UK warns some customers of possible bank data exposure after cyberattack &nbsp;&nbsp; Howl.link",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

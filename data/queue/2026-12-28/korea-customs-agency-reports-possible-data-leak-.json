@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "korea-customs-agency-reports-possible-data-leak-aided-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Korea's Customs Agency Reports Possible Data Leak From AI-Aided Cyberattack - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTZkR3cyOG1kbHZxZ3NvVTFrRUxkOFVFbTZyNUJyeGFqN2tzSjJkYXh3YzBMTHBJMmlsc3ptazlEdTVCNXFLMDg3cUJReGxLc1FHMHFwZldWLW0xalV0TUI3bjNXVWhpVHFkajc0WDFneG1jVnZwRHBLU0RQRl9BQ3ZtZWFDSHlpM3ZJNmJYSmo4VFVicEZzTGROVG1NNFBWaFBnYVhwWWNjNGdUZUtfblF4dkx2anNJWVB1NExrenozVURvWHln?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T04:20:20.000Z",
+      "snippet": "Korea's Customs Agency Reports Possible Data Leak From AI-Aided Cyberattack &nbsp;&nbsp; www.marketscreener.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

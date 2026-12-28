@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cyberattack-hit-mistral-assistant-what-means-users-files-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "A Cyberattack Hit Mistral AI’s Assistant. What It Means for Users’ Files and Chats - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzYydE14VDdNZUZObnV5R19LcDRPSk1qamtDUkJya2RPQ1oxRGNObGR0Uk5yZXZHc0diMGlraVlBMXdMUE1WaXRTN3E1M05ORU12a1VNVGZ5RFY5X29KQ3NxOVp5b1BLaE1mb2M5WTh2S2xFRTlodEJIRUI1NmdJcEJ5Q1kwbWlteGZBYWdrbXNNNWhzTS1fODMxckphbVBTVHNUMEs0YVJlVGV6UG8yRXMzazdxaWYxWEtiaHRhdw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-27T18:50:05.000Z",
+      "snippet": "A Cyberattack Hit Mistral AI’s Assistant. What It Means for Users’ Files and Chats &nbsp;&nbsp; Around Prague",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

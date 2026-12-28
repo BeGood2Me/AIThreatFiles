@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "powered-cyberattack-hits-china-payment-industry-www-techbarrista-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-Powered Cyberattack Hits China’s Payment Industry - www.techbarrista.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VbVpEenZJcDlFd2FVck9OTU5aeG0tOFo1MGZNUGotMWNGbXNObnh5elZ5b2E4WTdJcGJHakdVb2xaNXNTWFJ5NjFBM2pDYnNYd3VkN2MzN2hDTXZjVjJFTzRmRllkcUkydFNNdkxSWDJqYzN1aUE?oc=5",
+      "source": "Google News: AI cyberattack (IE)",
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "snippet": "AI-Powered Cyberattack Hits China’s Payment Industry &nbsp;&nbsp; www.techbarrista.com",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "not-deepfake-centre-demerit-points-racket-abc-news-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "'This is not me': The deepfake at the centre of a demerit points racket - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXotUXF3NDJJSl9aOENKSFdfcmhUNk5wSXRock52SHl4R0hUbDUwQzNWeFVSMFBvUDdReHRySzZTNlhhMFFfNTVYcDdBS1B6N2xXdHBHQzZWTm93NThnR1drazFwRkRKOHRQVHZ3eVlFakhWRlZ6M1VQSXRMbGdDREtzVkViQldyX1QxVGw0ZE55RkdsVEVwdEZOaWdiQkZzSV9CMHNR?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-27T18:52:41.000Z",
+      "snippet": "'This is not me': The deepfake at the centre of a demerit points racket &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

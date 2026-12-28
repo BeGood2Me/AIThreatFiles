@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "france-mistral-hit-cyberattack-some-access-credentials-stolen-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "France's Mistral AI Hit by Cyberattack, Some Access Credentials Stolen - 联合日报",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdW1pZHpyQXFmLTlndkNaTTZRdl9EcVN3dnRQUWdvUFZkY0txNTBPMFpxR3BtWGtXZ2lqSnItTnRkZGhFRi1OWmlzU21DQjdXNkpDbThjaVJLZlMyMy1ybnJDeDhSTnB2Wmw4eGtjR00ybVg2eXJNa1I2cklPYzZnYWJVWFl1VWRSZ29pbFZtemt5dnpIR3diSXNrY0pSZG0wS3hZbFE0MzVuQk03b1JzWWxOdFRpZVR4c1lIblRKWG5JVXdtM3g3OXctejVPaktBZG5NNnVCNVBoTmgwUzktd2pDRC0zbFpOTXBQa2tOeVRGOF9rV1BSNUlSbDI5WXNFNVo2RU00dlJ5eFJ2LUJaU1BoMmRLS25I?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T02:21:27.000Z",
+      "snippet": "France's Mistral AI Hit by Cyberattack, Some Access Credentials Stolen &nbsp;&nbsp; 联合日报",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Access credentials stolen in cyberattack on France’s Mistral AI - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGpLdS0yX2taeHFNMHkzcnhwWG52WHRtWjI0SGJ0MGpMUWREX1pNd0dFNVlaVGFVYVo4TDFfbkxhdC00MUJZcGMyYmY4d2w3SEJTR21jdk4wXzZyNG5heUFjSi1XSlFleXVJMEFwX2MtbjkxdlhtZEk4alExWS1ZT2xyRjUxVHYyUkYyX2FMX3hNWkxuUF9aZ1Y4R2w?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T02:17:54.000Z",
+      "snippet": "Access credentials stolen in cyberattack on France’s Mistral AI &nbsp;&nbsp; 联合早报",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cyberattack-wave-spreads-asia-laodong-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI cyberattack wave spreads in Asia - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmgzYU9pYnVVclFUU1Y5ZFhTRFhnbEtibDVfRTJLeGpmbGFlVVJlYzkyal9wWFdnUnplNUNHYXNXUll4Y3Ezbll3ZEhwQVpEa0N4cWpXM25sOWxhR3FTdmlBS0Y2WGNWdU5OTDA0SVZ5Q1lKM2IxWW9lQlEwa2pFMDhjcDlMd2FiWUdEMEt0NUY1S2w5aG5lUHZBdXA?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-28T04:15:34.000Z",
+      "snippet": "AI cyberattack wave spreads in Asia &nbsp;&nbsp; Laodong.vn",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

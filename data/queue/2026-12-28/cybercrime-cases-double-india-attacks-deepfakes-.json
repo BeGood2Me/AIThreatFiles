@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cybercrime-cases-double-india-attacks-deepfakes-ransomware-pose-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-27T18:22:14.000Z",
+      "snippet": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027 &nbsp;&nbsp; The Economic Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ialRINHRna0tJb2tOZDN6c3lzeWlqSnNyX2FhUVRjQWo5dUNMQ04xSDNwUW51d3kxYXZnTDNrVnRvNXNWbFNyOEI2SlRfOTRReUJxUTNaSjJXbTAwTkpTSHZB?oc=5",
+      "source": "Google News: AI ransomware (SG)",
+      "publishedAt": "2026-12-28T10:50:28.000Z",
+      "snippet": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027 &nbsp;&nbsp; The Economic Times",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

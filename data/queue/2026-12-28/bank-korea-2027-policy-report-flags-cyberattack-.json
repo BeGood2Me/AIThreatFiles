@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "bank-korea-2027-policy-report-flags-cyberattack-risks-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Bank of Korea’s 2027 policy report flags AI cyberattack risks for the first time, shifts focus to deposit tokens - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOc0RmNkdMMEFabjF2WmstQldibDVIS1FPT01pcmUzLWNHaGRqbnNhWkE1YlFwNVRYaVZGQmJCaC1yUlk0TVd2WEhHVHZWMExsUFpibHAtWUR3Q0ZCaFB2S0pncG9nazZ2YjVZY1lhdnpuTGhJU1R3OGxaZklQSjdUelRYVmpHWnpRUUFya1Yxam1KTi1UOGF2SWpncHlUdW1LU1U1NHRQLVhRRWtzY0dWRTdfX19VTWpkcHUtSzB6RXVkUkl6VmJkT1ppbGVzRU1MUXYxdmdlUDdtWHVJTXdEUk5KSDVBMGhsd01iX09KeWt4Z2s3dnJYOW94T1I?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-27T10:02:33.000Z",
+      "snippet": "Bank of Korea’s 2027 policy report flags AI cyberattack risks for the first time, shifts focus to deposit tokens &nbsp;&nbsp; WEEX",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

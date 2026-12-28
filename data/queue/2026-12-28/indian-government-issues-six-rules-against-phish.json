@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "indian-government-issues-six-rules-against-phishing-demokratis-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Indian Government Issues Six Rules Against AI Phishing - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zeUtfZ3lDcVJKSWRyOWFFcnh0cy1WMnA1RzBCbDYwZENVbVNUT19LSV9heExtNl9NNXA1VEhCZEtBcFZ1cTZBQkFRdy00UVFFdl9pWG5fb0kxakdXYWNDNFlJMER2QklLdEE?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T14:31:25.000Z",
+      "snippet": "Indian Government Issues Six Rules Against AI Phishing &nbsp;&nbsp; Demokratis.co.id",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

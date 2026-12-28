@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "hackers-used-breach-accounts-chinese-payment-firms-caixin-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Hackers used AI to breach accounts at over 50 Chinese payment firms, Caixin says - PRESS Insider",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWU80V2ljdXlBUXpTZ0ZhRjljRncwR0RuMVJIUHhMOXZtc0Q5YThNd1NWXzJ1Yy1FSVFuY2UwcFByR0dmOXNyTW92a1E2SzRwUF9HY25qLXIxelZ0Rkx6ZE80M0xOdS1XMUtvM0RWUVFqUzNvQjlVSXBGRVk0MmpZRkRn?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "snippet": "Hackers used AI to breach accounts at over 50 Chinese payment firms, Caixin says &nbsp;&nbsp; PRESS Insider",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

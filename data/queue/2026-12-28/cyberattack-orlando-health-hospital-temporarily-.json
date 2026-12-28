@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "cyberattack-orlando-health-hospital-temporarily-switches-paper-records-2026-12-2",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack on Orlando Health: hospital temporarily switches to paper records - HiTech.Expert",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBValJwb2ctU21Hdm8xdHpjR3A4ckk0LUlBeV9kUjJ1QXV2dWJ3ZEJoQUIwaDY0bnJCX0NqbHZoNW5JbHFodTZIam5qUXA2SDJBYmRMbVFSZlo0RzNyVWs1YktHeV9sRExpU20xTm04ZG1YMTQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-27T21:08:26.000Z",
+      "snippet": "Cyberattack on Orlando Health: hospital temporarily switches to paper records &nbsp;&nbsp; HiTech.Expert",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

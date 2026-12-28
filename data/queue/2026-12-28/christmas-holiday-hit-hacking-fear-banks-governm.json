@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "christmas-holiday-hit-hacking-fear-banks-governments-breached-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Christmas Holiday Hit by AI Hacking Fear... Banks and Governments Breached Across Asia - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FcTl0VEg0N1BrWkxwTDNEZUtrQVQ2bDJGenF3MVEwUFZlWE5XWTktVm5oNjBFR1pVSndKVGFTY0hLR3hQRjRlYzRFU0dJbkdybWVTVVJOTGl5N3ZianNYWXVaaDJPUdIBZkFVX3lxTE1FcTl0VEg0N1BrWkxwTDNEZUtrQVQ2bDJGenF3MVEwUFZlWE5XWTktVm5oNjBFR1pVSndKVGFTY0hLR3hQRjRlYzRFU0dJbkdybWVTVVJOTGl5N3ZianNYWXVaaDJPUQ?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-28T06:07:00.000Z",
+      "snippet": "Christmas Holiday Hit by AI Hacking Fear... Banks and Governments Breached Across Asia &nbsp;&nbsp; SBS 뉴스",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Christmas Holiday Hit by AI Hacking Fear... Banks and Governments Breached Across Asia - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GZmt2UkxreVptblhmX3d1al9iWTg5aGJ0VVBGVnctS1AwTmVNMUNJU2RScHFXUUxBTlhRNDB5WUpZOENYQmxCU2dXblVRNE1hM3dnOEg1RzRZRmpibFRVdWxfOGM5QTFjclp2LU5n?oc=5",
+      "source": "Google News: AI hackers bank (GB)",
+      "publishedAt": "2026-12-28T06:07:40.000Z",
+      "snippet": "Christmas Holiday Hit by AI Hacking Fear... Banks and Governments Breached Across Asia &nbsp;&nbsp; news.sbs.co.kr",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

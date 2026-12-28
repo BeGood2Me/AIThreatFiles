@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "hackers-breach-bank-enterprise-direct-link-ports-chinese-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Hackers Breach Bank-Enterprise Direct-Link Ports at Over 50 Chinese Third-Party Payment Firms; Some Companies Lose Millions of Yuan - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mdXM4V2dPQ3FMR3JrYTUydVYxWWlnMjZXbmdvaGFMVDRjRE1BbWJSdDZkYk1qTldTQTBKTmptZEE2MXdEWVhXZi1ydmZPU0xRX0VjdmNZOFJNQ0dXTERIaEhoc0NmM2RtSzJzY3F4Z05WTUVJd0E?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-28T08:25:00.000Z",
+      "snippet": "AI Hackers Breach Bank-Enterprise Direct-Link Ports at Over 50 Chinese Third-Party Payment Firms; Some Companies Lose Millions of Yuan &nbsp;&nbsp; BigGo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

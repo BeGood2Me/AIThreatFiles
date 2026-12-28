@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-28T14:54:10.127Z",
+  "eventKey": "how-north-korean-hackers-allegedly-tricked-top-chatbots-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "How North Korean hackers allegedly tricked top US AI chatbots into powering a massive social engineering scam - Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjJ3VDNGVFB2NUFBQUJYdzJuNFZMYXFVMXY1S0hOdmY2NlJfa29kQnV4amg1cVprM1E1RlBnSlVsclhLUUJ6WXJYRE9XaTU4UnkzaHN3dmplWC0yUm02bXhNMldxWWFVdTdYUFVzazRScWJxZkVwR3U3SWdpLU54UFMtWG44cE1FMjJ4WmpPLWR0TFNNT0gwOEJBTTFnZkhHMTdBd0FSSlhGaVpjcDY1Z2pDNk1oMUdUUGxhUzZqNFVyOHY3ZnJCVkF6UktXdE1PTk1pag?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-27T18:24:26.000Z",
+      "snippet": "How North Korean hackers allegedly tricked top US AI chatbots into powering a massive social engineering scam &nbsp;&nbsp; Tom's Guide",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
