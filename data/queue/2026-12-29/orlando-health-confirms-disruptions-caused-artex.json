@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "orlando-health-confirms-disruptions-caused-artex-powered-cyberattack-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health confirms IT disruptions caused by ARTEX AI-powered cyberattack - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd3ZQbGl1UkdobGpfdmtBVnJKN0xYTFZvUm5DRWdFVlpteUcySWRiSWpadWpJa3VDLU9scFl4blhYdnJjTjNLQUgyY0UxNVhzcE42dVNnb2ZPWFF4N2h2TDZjdXVDZEJNbzFyWWVnTzVfdUxLcVc5TG5jMU5UbThFcG1IeUlxZzdaOTd5UmVrTGx4b1dxck1MdXJjNm9TWUR1U1JFNjhxRFg5em55UGp1dW1PQWNyRFlyaVNBaG14Wnh2aXE00gHKAUFVX3lxTE5DYjlZQzJGMUdqa1BrdlJpMm9ZdVZzM25TVGluUEpxOFh0TS1OWmw3d0x4Ml96VV9vakRMOGV4UjdmMFZyczJhZllmb0JtZ1VFMmQ5aXJvQmw3blhVS093YzVIaVdtYVEyb24wQXVsS28wTEVoRHBvNjBGZzFWTjNSNF9ib2ozTDlKekI3bnlyb29ZM2RtRU1KMHlsQ1lneDBtcnJaTWg0Y2RVZnc2YVV3Y2xEbVd1cUdxeVhsdU9PRkNPTl9BMnlZNUE?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T15:04:02.000Z",
+      "snippet": "Orlando Health confirms IT disruptions caused by ARTEX AI-powered cyberattack &nbsp;&nbsp; TechGig",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

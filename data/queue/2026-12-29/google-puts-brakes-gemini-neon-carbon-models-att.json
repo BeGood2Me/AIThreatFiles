@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "google-puts-brakes-gemini-neon-carbon-models-attack-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Puts Brakes On Gemini Neon And Carbon Models Amid AI Attack Risks - Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWNBRHk5UjFFcUdXa1VERE4zWGl4MmxKcHBETGRXM1U1ZDFIb0s4MmdiVnpQZFNyMkdoYmltNkRnR2J2YXB1UGNDM2VNWjM4TWNsN0tpZG5VbTZ2T2MxMk0xN0NYZjN3MGZjYkRMR0tDUGJHMndTdDdsRkx1a0RPM3hqeFpJWW5hV2NaWG5mSlhGUGpkamszWGwzbnJmMTVfYWNtU292WHE1eDM5VzllVW1hUmk0YjVlOFJUMTN4dUg5S0hMeVNMLXNhb3QyeC0wQ3E3SNIB2gFBVV95cUxPNnRvOTc3cVhLWGI1RDlOdWl3TjBuUUJCMFRRSktydHo1ZE8wQUNsNHVuSGhQNjBrSnctR1duYTFPYUtaYlIxZnQzS2ctVVdWNWZoLXJkQmc1aFMzczRBS2h1U3NSbm90MUlNVkpFQTZlck9iQXpfMGNPUzhnQ2NLbW5wM3hTT1Izbi1jM0lRYmNuTGR0YlVCWmQ1RVdiUGNtbjd6dGo0am5nWTM4N3hOb0lvZThMQVZFREZvTHZ5MU00a0laMGVGVGtiOERqVVowWDhmd1J6UEQ5dw?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-28T04:22:17.000Z",
+      "snippet": "Google Puts Brakes On Gemini Neon And Carbon Models Amid AI Attack Risks &nbsp;&nbsp; Times Now",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

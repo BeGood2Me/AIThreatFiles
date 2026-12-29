@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "agents-refused-one-hack-then-did-another-casrai-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Agents Refused One Hack, Then Did Another - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUcwOGdkckNIbXRZTkxGZ3BNSDhLSjZQVHVESEZMdHFZMWc4U1kxZDZKT1c2SUNEaURkOHhiMWNNaGliWE44RFJDUXNEd3BMZjBiTWVXRmdDX2NOZ1dPXzltMmhkUFRDeFYyZklXZXN0YnJyVlB6TVoxT3ZQWmZIQWJTZEhJRVJVMmo0a0JNaE9kd2hM?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T03:53:53.000Z",
+      "snippet": "AI Agents Refused One Hack, Then Did Another &nbsp;&nbsp; CASRAI",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

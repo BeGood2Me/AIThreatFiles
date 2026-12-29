@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "orlando-health-confirms-artex-cyberattack-disrupted-hospital-patient-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1bUJtQ25iM1lMNjQ2TUpwTDdyS0RPeWc3UExsWndQTmMyT1hqY1VjRTdWcjJ5V2JGSDRRQXRKUk5ScGY4Mi1VUTZUQ1VyRjlRa2ppLU9ZcTJXdE8tQzlwbFpQMUkwLUUzcWFrNHcxUkzSAXZBVV95cUxPb0Q3Zkx1ZkJoSVlsOGYwX3dueDNYS2dnU01qVHpsOEtaRnlsWGk5TzdQZTI0bGY5dEJEdzgwT2NBRWlQVGhPV2hUNlhGaWpiNnJsbmgwdkJlYXdzaGxPdHRuLTRPSTljbXdfRHZHOFlPaks3cEtn?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T03:36:43.000Z",
+      "snippet": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records &nbsp;&nbsp; CyberSecurityNews",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

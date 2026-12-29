@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "hunt-hack-130-orcarouter-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Hunt.io: Các tác nhân AI đã chạy vòng lặp hack phòng thủ nhắm tới 130 mục tiêu - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk5wOW8zeHktTUZPQUVqYXI0MnNFcU9YLXRMb25zMGU5NXZLWjVseU9ZNElnYmxVcVpaTWpnUm9SMDBBMHRERDhZZ0R4Z2ZUcVE3TEhyalNFZV9xdjlZRzZxTjdJZFU4ZlZYRjBIT0FDTktWUGtnZTF2ZlpYb1lTcllSVlczRFR4Qkd5YWtySG1YZk5F?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T08:34:26.000Z",
+      "snippet": "Hunt.io: Các tác nhân AI đã chạy vòng lặp hack phòng thủ nhắm tới 130 mục tiêu &nbsp;&nbsp; OrcaRouter",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "baptist-health-still-recovering-following-enabled-cyberattack-1819-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Baptist Health still recovering following ‘AI-enabled’ cyberattack |… - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXI0bTlhcGllUVZVY0R6b1RaeHpnZUEwbmVjZ0ZMdDlCTHV2TDZXOEs4QzRzamFtWVZ5S3RQSzlrQ0tLNUZIOXY3QURNRjZlTEVSM3hKQmFCUFpqc0VXVWZlZFMyS3E1bms4bWxrZ2NmM3ItdkkxQm1Yd19pSzFMNGREQU9EbjgzTlZZbkx2SFN0TEZqcWg1MWV6MA?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T11:07:09.000Z",
+      "snippet": "Baptist Health still recovering following ‘AI-enabled’ cyberattack |… &nbsp;&nbsp; 1819 News",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

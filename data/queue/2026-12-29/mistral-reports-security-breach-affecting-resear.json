@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "mistral-reports-security-breach-affecting-research-sandboxes-cyberattacks-2026-1",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Mistral AI Reports Security Breach Affecting Research Sandboxes as Cyberattacks Target Tech Companies - Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWVXS1p0THFKSEJNeTlZMWt5ZHFNcHhPUTc4RHA0c3EtSFBGNUNUdm5FVFdUdThKcGhRWC00Z0ZkQW9RMGFubWd6MVJScnFVdDRkckppWjVhMl9KYms2SktnaDR2VDBNcWtQa0cwWkJRUW5fNWtSSFlRenhkY2NqTEp0ZzJoV0ktT0I1QzZ4LWdxVTRHU0tYSV9IR1h3aUFMZHdMMDk3VmNZNXhleWViLWpCb2IwcWVDMUhtQ3dHNUhzN0Nw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T08:42:34.000Z",
+      "snippet": "Mistral AI Reports Security Breach Affecting Research Sandboxes as Cyberattacks Target Tech Companies &nbsp;&nbsp; Tekedia",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

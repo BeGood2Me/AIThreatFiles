@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "nis-will-hack-own-next-year-worms-spread-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "NIS: \"AI Will Hack on Its Own Next Year\"... AI Worms to Spread - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56amw2MVJoZ0p2WnZTX1Y2T0RfTlREQnRTVXNYNkhPc0l6WWstU21KMFFtOGFVRHBfOWZpbDQ0UTlBSzdTR3pqQUpzTGlsU3M5VWdpazhWQzdWalhxdmUybjJB?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T08:55:06.000Z",
+      "snippet": "NIS: \"AI Will Hack on Its Own Next Year\"... AI Worms to Spread &nbsp;&nbsp; 재경일보",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

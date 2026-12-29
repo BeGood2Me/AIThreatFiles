@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "naver-cloud-hack-puts-defense-plans-focus-remio-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Naver Cloud Hack Puts Defense AI Plans in Focus - remio",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOelBtVzM3MXQtVnRxWHZCV2ZWTHVHNlNIVnhUcE1zS3JWT2Z0ZkJRaVE2R3RyWXNzRkx3UjNvQWJqRTdtaFI0OVc4NEJfRDZoeFVOSUU1Y0UzT0QxMVFUa1pwUXBSTmt3dWljVUNpa2JBTUM4anRMMXpTVTA0OW5wYUhFUQ?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-28T16:35:57.000Z",
+      "snippet": "Naver Cloud Hack Puts Defense AI Plans in Focus &nbsp;&nbsp; remio",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

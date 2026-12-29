@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "kansas-unemployment-services-return-stages-cyberattack-wibw-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Kansas unemployment services return in stages after AI-cyberattack - WIBW",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWY2R0t2NVNOMlMwWE1SUFcta0NDREJqV2c3S1RFTHkzeFdTOEwzRW1aeTZjaEV2TmM1ZDhKcnpBOUpJbGxNUHdTNDRDQ3RYMmpUOEpLSnE0RUt5SWR0WTVhSXZtTzhfMjJJQ195TTB1dEtKTmZ6OFpNVjkwVTZFQy1tbE5kNUt2Rklnc0lOcnNoWms1SXh0VGUtYXU2RldPcnItMA?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T23:54:00.000Z",
+      "snippet": "Kansas unemployment services return in stages after AI-cyberattack &nbsp;&nbsp; WIBW",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

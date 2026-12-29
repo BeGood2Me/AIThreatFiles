@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "cert-warns-indians-against-powered-phishing-attacks-limapagi-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CERT In Warns Indians Against AI Powered Phishing Attacks - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IWUR2bGtYX3BmNzcwRGRuWkdWdGJmcVpaQ2lSWHVsR3laTWgtcWMzRzNydEZfdjVrTjYtNHg2RzFVOWg5VHhNdlFzU1FNM1BVamtfaDM2bHJNWW5teHcyQ0pRRmY?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T14:38:26.000Z",
+      "snippet": "CERT In Warns Indians Against AI Powered Phishing Attacks &nbsp;&nbsp; Limapagi",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

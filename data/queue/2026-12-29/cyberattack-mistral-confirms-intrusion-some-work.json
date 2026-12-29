@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "cyberattack-mistral-confirms-intrusion-some-workspaces-entrevue-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack: Mistral AI Confirms Intrusion in Some of Its Workspaces - Entrevue.fr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclJOaThsd2tDclROcFhPWTVmSzVURnJaT1d0R2QwRjRfQ2xja21OMzFyUlJRc25TQnpNbFpVQ0xhQ2JBblRtdFVJNlZTdGhIZHRRWGthSk4zMFNvUl9tQjZ0MFhHM09Jb3Z2LXRIZVh6SFpvUmIzWTZPMG5ENkZQLTdmZTUyZjhWc0Q2bURzSmR5MWNBUmlSN3d3R2p1dnVKaXNRN1M0T0c0ZGVtcklvMlkxUQ?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-28T10:58:00.000Z",
+      "snippet": "Cyberattack: Mistral AI Confirms Intrusion in Some of Its Workspaces &nbsp;&nbsp; Entrevue.fr",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

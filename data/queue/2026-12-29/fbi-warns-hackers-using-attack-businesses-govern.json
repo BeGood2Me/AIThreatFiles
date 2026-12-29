@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "fbi-warns-hackers-using-attack-businesses-government-systems-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "FBI warns of hackers using AI to attack businesses, government systems - 9News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXVwZ3Y0bXZLSzBldkEyMzFzYlUyM0pZb0ROazVEWjFDMnZlYWJFOW9zeTNtU01FYURIV2g3MVhwZzNuY3hraHlGMUE5d0hqRk9GR2FfbzdKVjV4eFJoaS10YXBPV1BHOFJBODY0UzdDMnlESHJIM1p0NXdCdWdJanZ4TG9YZHRZaXdhMG1NcmZmeGlTT2hUbkVGMThQMjlGMmlkNkNKYmpVVGY4Nm1DMUw4RkJLWkdndGpxV2FYbTlVMTlXMFV2cUtqOWFJeVdTNXNPdw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T05:58:00.000Z",
+      "snippet": "FBI warns of hackers using AI to attack businesses, government systems &nbsp;&nbsp; 9News",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "harvard-takes-down-site-exposes-fake-data-nobel-2026-12-27",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Harvard takes down site after AI exposes fake data in Nobel winner's research | Harvard cited 'maintenance' for site take down | Inshorts - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejBWRzkxQlZzREJTV2dpa2dVSmNfWUlMR3pTeFFhbW5kQnZyY2dyRC1DVy0xVTI0LS1NRXVkZERSclFWcUE5b05yS0R6T0lEUEszd3NnM044NHlJYjZXS05oMVZIWlh5REEwcXVfanNYZ0RfUWprbTJzYXJuT0hlUFJFTDdMenZyMkVZNTl6RFlncElkem9LYVoyQkc0ZEV4WVJWQ08xRlBSREVhVVctajFjeXRQVUF6dWhXZdIBwgFBVV95cUxOdnFsNnNFY0UwS1VUbjNWbDUxZDhBU2tXS29MVzVpRnlfb0NoSzVLSmRBZzJybmo2b2QwUWN3bldtOGdIMFRXREVlajA4T1NZYWJaTHlLRUJQaDkyb2oydkhtbGhac3pXLTR0LWxpNFY0TUhFNm9GS3E3c3dRNTBDd1A5S1lRMDhKdTVJcENwUmlWa29fMXFzOUpCREJ6Uzhuc1hvdmxORWhITEdCeTNqaWJHY1o1RFkzbG5EbFQxRk9VUQ?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-27T15:15:43.000Z",
+      "snippet": "Harvard takes down site after AI exposes fake data in Nobel winner's research | Harvard cited 'maintenance' for site take down | Inshorts &nbsp;&nbsp; Inshorts",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

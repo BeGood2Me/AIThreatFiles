@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "just-few-words-were-enough-breach-even-amazon-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "‘Just a Few Words’ Were Enough to Breach Even Amazon’s AI... Are the Floodgates to Hacking About to Open? - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjRTJDVUFoVHBLeW9pMHhURVpUZTZnTlhGaDlkOEJlOVJSa2tab096YVpJQlRGUUpNdzBIUEVvVmNOUDZjT0dZUS1YelpKdkZYZW42Y0ZBNGc?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-28T21:03:25.000Z",
+      "snippet": "‘Just a Few Words’ Were Enough to Breach Even Amazon’s AI... Are the Floodgates to Hacking About to Open? &nbsp;&nbsp; 파이낸셜뉴스",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

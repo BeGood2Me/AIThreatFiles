@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "kaspersky-flags-rising-crime-tools-hacktivist-extortion-vendor-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Kaspersky flags rising AI crime tools, hacktivist extortion and vendor leaks for 2027 - SoyaCincau",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmFPVzJQek9PRHZSLUJMT3VQYUl6T2E1WlhYZVowSVhhU2hYTmpRMGZHalVHTVZRYWU2ME4yaTFwajduSGY2VzV1X0R1WkFiVXpqdkc2djc0YTV5S0xTcHlFY3pyclJTUENXbm5tamJQUmszN04xX2hscGs3NUlMcHhJZUVvQkdEREZMT0Y3MW1PTDFRd0RDa2RxQ1l2SVRDUmZGSUxkb2pqTnRyZ3dRdXZoaUQtZ2RpSWNv?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-28T08:39:35.000Z",
+      "snippet": "Kaspersky flags rising AI crime tools, hacktivist extortion and vendor leaks for 2027 &nbsp;&nbsp; SoyaCincau",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

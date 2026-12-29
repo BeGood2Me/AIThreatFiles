@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "korea-customs-hack-860-000-travellers-stated-basis-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Korea Customs AI hack: 860,000 travellers, no stated basis - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHN6TGZ3RzFlcmtrb3Q5VWp4NFVueHpSb3ZzeTg3RDdIeWdHejk1TjY1YzlhTEp0NHl1bU1PY2E3RUNBRENBV1NmdU1BRDZrYWJJMTY5SktrQ3VaMTRNMFI2cHJYUjR0SXZvZDQ5bE41b0dUWENWM0pSZS1MQ2p3ZDFNV0p3eWM?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T09:04:49.000Z",
+      "snippet": "Korea Customs AI hack: 860,000 travellers, no stated basis &nbsp;&nbsp; OrcaRouter",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

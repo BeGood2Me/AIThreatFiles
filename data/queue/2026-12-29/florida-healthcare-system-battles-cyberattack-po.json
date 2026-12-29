@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "florida-healthcare-system-battles-cyberattack-powered-china-artex-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool - Breitbart",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb21zN3pDalVHMUlGWFk4VDNlTjZYZEY0ZlRCdTlWcjZiUTBmTFNJQkhfZS1IVkxacnBtQi1QeXgySzl5bXZodmI3TnNoeXNUMHFtMkNQYm1oc0J3X095RUMzM1ctM3lzbUpYZFZRal9jZEYwWmhITlBjRE02Z1cxTE9uVTBLVFB4MTVCbDFRVXFmdldZTVEwYXE1WTd6NGhUY2FNcGRVT0xGTk9BZDFwR2RSX29VLWFVS0NLdjZGcEVyT2pfQnNz?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-29T01:50:52.000Z",
+      "snippet": "Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool &nbsp;&nbsp; Breitbart",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

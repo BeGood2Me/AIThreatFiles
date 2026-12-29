@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "assisted-cyber-attack-sparks-regional-conversations-around-cybersecurity-2026-12",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-assisted cyber attack sparks regional conversations around cybersecurity - North Penn Now",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN09wVFducmhtRG5OWUVBNTI1cFFtNHhlTFJaMlp5czRlbkVIQlZsb1R6bHhDSXNWNFNGN09SMUlsU29rRXBnNW0tTGRPXzRyT3lyOU0ySFZNTXptS2lLNU1Sa0JfU3UzTzRpdTF4aTE3V2dzdWh0M3hVQ1dSZXJ3aTU3UGN4UlpoRU5qX2NGemh3ZjBJeGZuTGQwWG0yM2NFN3JLWUdXejR5cGpURTNvM3BR?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T19:09:00.000Z",
+      "snippet": "AI-assisted cyber attack sparks regional conversations around cybersecurity &nbsp;&nbsp; North Penn Now",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "AI-assisted cyber attack sparks regional conversations around cybersecurity - The Black Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU29wMVR3RTgwTUl2RnYybXNtQjFFR3J4Qm4wNWVYRDdlQnVrN3ZlQVFMT0swVXFYZTY3NzctMVVTSVFILUR4WDJmbjNucnNSbzRnLVZLclFNelBxV21xRlZUdkNwUmVhZWltLTVQZ0kzY092TGxJc28xOGVKRW44SHZ1alZxX3lvM1dMeFhqNzJoOXpiaW4zVGtGV3V6UENuZGR6bzBtSXRNbVdM?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T20:45:47.000Z",
+      "snippet": "AI-assisted cyber attack sparks regional conversations around cybersecurity &nbsp;&nbsp; The Black Chronicle",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "AI-assisted cyber attack sparks regional conversations around cybersecurity - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXJRQkxTOXpFTDU3TGlNd2RmWDBwSkV1ZkVLd0c5VlJrUW4zMTE2Wk8ycFl1ZjIyNlAzd1U4cXR6UUIweFNqYW5oTHZmX19SeWMyWUhPRC1TM1Q3NGl3SlYxR05pSnlqZ2paSVdtMTBZenRtZXRaczRGVHI1T1NyYg?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-28T19:30:14.000Z",
+      "snippet": "AI-assisted cyber attack sparks regional conversations around cybersecurity &nbsp;&nbsp; AOL.com",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

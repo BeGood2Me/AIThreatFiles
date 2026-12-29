@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "now-helping-spot-fraud-created-including-research-lab-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbzdPNUFBanBoSmxDUU5GSUJibVJFck1ERTZoRENVd2VQR1ZwMHpnRzh1UnI1SmJCOF94WnpiQnZmQUhZTUpyQ01hSWF1OW93VlU3aFB1Mnp4dWttUk02dXFsU3QxbGtmMnZQeDBDdHIyUjZ4MGpFUGRuNkFkcjYtakxQNXNBYzg?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-29T02:05:00.000Z",
+      "snippet": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner &nbsp;&nbsp; Yahoo Tech",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

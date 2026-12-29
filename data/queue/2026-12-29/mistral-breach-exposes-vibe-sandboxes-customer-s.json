@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "mistral-breach-exposes-vibe-sandboxes-customer-secrets-howl-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Mistral AI Breach Exposes Vibe Sandboxes and Customer Secrets - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBodTFmOUpfQXNUZ3NGZ1FHblpDckdOeC0wUzl1SVhjY2JpTkdkX1ZiVEhyd2ZzMkxVX3Bn?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-28T22:50:08.000Z",
+      "snippet": "Mistral AI Breach Exposes Vibe Sandboxes and Customer Secrets &nbsp;&nbsp; Howl.Link",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

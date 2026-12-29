@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "autonomous-cyberattacks-moving-warning-operational-reality-digital-journal-2026-",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Autonomous AI cyberattacks are moving from warning to operational reality - Digital Journal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHlGZlZEVWVQcUNKcU0xWVgtckplSkpSMzA1aFo5UmgyOEFzb0V4SU4wSHlHY2IxZmdSeWoweW5FRFZxLWNMSzlka254YXNjYUtJWkwxWjZXd0tkV2tUXy1sV2ltLWJMTExBZC1DaklEOUtvekgzZ29jUEQ3TFdhRGItZzZOWElQRVZZMW9TV0RudjMxSTVaaWZKZjNDUDVRU1pBTHBVcS1zNnVnUk5VYlhqdw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T20:01:21.000Z",
+      "snippet": "Autonomous AI cyberattacks are moving from warning to operational reality &nbsp;&nbsp; Digital Journal",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

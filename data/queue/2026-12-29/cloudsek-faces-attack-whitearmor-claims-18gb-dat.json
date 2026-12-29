@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "cloudsek-faces-attack-whitearmor-claims-18gb-data-theft-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CloudSEK Faces AI Attack as WhiteArmor Claims 18GB Data Theft - varindia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGZsVEVEclFFOHg3a3ZNelRDRFEzUENWUzJ5WjA3dllkbFlmbEVPblppSkNhd1ZmcU9Dejc3YTk1WlFLamNnTGtMb0M5cFFyUjZpREwwbjdvNHRtck5EUHJjU1NGMFRyRzFCTGhjbk1GSlN1N1BSbUM0Zld2MjlJMnR4cmlDeXUybXBTOThZY3g4TXRGMGc?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-29T05:52:15.000Z",
+      "snippet": "CloudSEK Faces AI Attack as WhiteArmor Claims 18GB Data Theft &nbsp;&nbsp; varindia",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

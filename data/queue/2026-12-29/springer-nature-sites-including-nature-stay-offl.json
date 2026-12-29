@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "springer-nature-sites-including-nature-stay-offline-cyberattack-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Springer Nature sites including Nature stay offline after cyberattack - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGltLVE1RTBlQjBKRjh1VVl1bUQ1eWl4UHBEbG9GMXNyVUJrbjMzVHNuSUxWbGNucEZ5c3hDa2lnbWR0OWRrYUJEZGptUkZpMktOVFVqRTdjNVhfU2NfR3NmaFFPRFZIdGhtUTMxbEY3SXRGeXowellXal9SSFBScnJGdEk4QzloMVVwc1hUM0lmYVFyblA2aDExVTBDajBNSkdXTU16WFdTdDVPZVlwYU4xQVR3YmVaYS1CUG42YkRrOWt0?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-28T16:20:36.000Z",
+      "snippet": "Springer Nature sites including Nature stay offline after cyberattack &nbsp;&nbsp; MLQ.ai",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

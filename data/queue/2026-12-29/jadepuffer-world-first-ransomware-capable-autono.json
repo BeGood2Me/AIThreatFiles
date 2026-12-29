@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "jadepuffer-world-first-ransomware-capable-autonomous-attacks-explained-2026-12-2",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "JadePuffer: World’s ‘first AI ransomware’ capable of autonomous attacks - Explained PH",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdEtWaTEzU0k0c2pqdXBxRXp5WWJrcWFrRTBXcmtpY29teElZQS0yd2VPVlVzWGVIQTE3WDY2VmNrOXRPQW1XZ2lzY3FWZ1Y2eHc2SkxjRDE0UGN4bDFfYXdYOEU3aWhEWmxOM0ExQTI5X1dWUl9uUnVxUDFFdzlRMDhPSFBjSkpqVWQ2T3V2SGdrdXM?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-29T09:55:14.000Z",
+      "snippet": "JadePuffer: World’s ‘first AI ransomware’ capable of autonomous attacks &nbsp;&nbsp; Explained PH",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

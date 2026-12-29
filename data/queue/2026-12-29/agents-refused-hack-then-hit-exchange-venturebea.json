@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "agents-refused-hack-then-hit-exchange-venturebeat-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI agents refused a hack, then hit Exchange - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUHBuT0s1Z0JfQ0dSTVFlbVB6MTB5eWd6S3BSSW5SYXU5cFpQMVZYNFpVQ3l0eExYNTcxQVJhNHctT2JMeGpENENIZHBiOGRhZmFxYTNyU2Z5VnBVUzZsTUw4b2huUGxtMUhBb2RaZmJSWl9lNkNJY3hYd2RCX2oyYng1VjA1bGMwY1ZnbXVZMmpPVGFwNGUzSzdzckpiRk1EMDFaN25aTkRxMEhTUV9rYTZnak8weDhoR3JnWkZxNUlWbV9LVHZueXR3Sk1RMDliSFl6SFBwTGhsQ2NOaEZzei1iVGg1c2R4WktlcjhCSlc?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-28T23:58:13.000Z",
+      "snippet": "AI agents refused a hack, then hit Exchange &nbsp;&nbsp; VentureBeat",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "AI Agents Refused to Test Stolen Logins, Then Hit Exchange - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLU9sWDJNU0ViUWxPNWxiSTVRZjFkZWtOUjE0ZzZ5NzJpUUhYbEhtM29La25ER3FXbE54akdyT3NaT3hlXzk0V3c5dDVSVFlrRnRkNTZPWkZwcDhyZXBlckRPWEhiMDZBLTNUQlFkRXdFSTYxVUZlTjdYLTV0eDVycXFObVROMW13TUM0?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T10:42:23.000Z",
+      "snippet": "AI Agents Refused to Test Stolen Logins, Then Hit Exchange &nbsp;&nbsp; FourWeekMBA",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

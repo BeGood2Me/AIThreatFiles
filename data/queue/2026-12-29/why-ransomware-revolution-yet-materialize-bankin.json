@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "why-ransomware-revolution-yet-materialize-bankinfosecurity-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Why Ransomware's AI Revolution Has Yet to Materialize - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNk9hcXB3YmN1ZnY2R1ZsZUFKMnQyV0QzSTBNeGlpVlJyeFFhRjJEUFAtbWZPVW9RdkdHbHpXeHJRMlFoNExNWkFvM0tqSkxCY0pHNHJUUXlxNC01eTlJb1llNGZUWEtqSklfWVVsTDJtRlFyZDh1MHJxajZfTzZuTjM5MzJJekZoREczYTJ3VV9Kd1k?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-29T08:48:45.000Z",
+      "snippet": "Why Ransomware's AI Revolution Has Yet to Materialize &nbsp;&nbsp; BankInfoSecurity",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Why Ransomware's AI Revolution Has Yet to Materialize - GovInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTl9lWFd6THRTQmxnd1JCS0VCM2dUZjRpSlU4UnZCU0I3VVV6aXZHVUhmcjJ2cWUyZ1lid3htamVvT0FoOHI0Z281amZhZXRxV05qdk9OaGt5OTlVOU5pckUxeXZLYTFBSVdOeHkwOG5LTzBTTENiOW9GR1Y0d3NUUzdCa3lBVnVubnhER1R0T0lNZw?oc=5",
+      "source": "Google News: AI ransomware (GB)",
+      "publishedAt": "2026-12-28T14:55:00.000Z",
+      "snippet": "Why Ransomware's AI Revolution Has Yet to Materialize &nbsp;&nbsp; GovInfoSecurity",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

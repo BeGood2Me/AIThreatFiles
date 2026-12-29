@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-29T14:02:11.753Z",
+  "eventKey": "cyberattack-targets-mistral-threatens-expose-customer-code-data-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack targets Mistral AI and threatens to expose customer code and data via Vibe - jawlah.co",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9WTDBuZ1lTSmRGTG1qaGxScDZnN0NUQThTUlhvamUtdlJNTnN6VmZvWWxlYURYYnRWZ096d2l2SQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-28T17:34:51.000Z",
+      "snippet": "Cyberattack targets Mistral AI and threatens to expose customer code and data via Vibe &nbsp;&nbsp; jawlah.co",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
