@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "six-taiwanese-arrested-philippines-deepfake-scam-taipei-times-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Six Taiwanese arrested in Philippines over AI deepfake scam - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rQmRXbm0xU0NjQ3ZseHdMaGlkeVlHMlVCUktmYndmTnFveGhSbHJoU3R2bFpvaWM4cmlLZXFRdGhkR0xwRDBnNHFUR2dValRQbk1VQUxNSU9aTXZnNkdMeVV3cFM4NW1QOVRBbkNiMFdZWHc4bHQtemxn?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "snippet": "Six Taiwanese arrested in Philippines over AI deepfake scam &nbsp;&nbsp; Taipei Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Six Taiwanese Nationals Arrested in Philippines Over Suspected AI Deepfake Scam - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04bG5rR1llMC00OTRiUFg4dUVFZzBOZTBoc1NHbFdKRzlmYnJUdHZjSHgyczFkYVgxVEtpcjVfMFBYQVRSZU91M21kQ1VpdXUzZzM5UnZmODVjcDliQWx4Q0VaN0hEMlcyT2lsMWxONmNQdw?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-29T21:42:55.000Z",
+      "snippet": "Six Taiwanese Nationals Arrested in Philippines Over Suspected AI Deepfake Scam &nbsp;&nbsp; International Business Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

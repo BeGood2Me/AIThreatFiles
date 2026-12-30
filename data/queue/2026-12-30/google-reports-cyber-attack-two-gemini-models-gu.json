@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-reports-cyber-attack-two-gemini-models-guardian-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google reports cyber-attack on two of its AI Gemini models - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ05id05pcVZEVzdyem0za2ZFckFXM1NkeU5rUXViSFFGcFZyaHAxZkZVMGtFLUdyalJBQVB0Vk9FcGJ2NC1lNWFiR1c3VUM3WFl0UURGU1V4X2p1RVExNlVmMUZkSExMWlNIaVVTaFViX0RKRlpmTUhCNVZqQW90RUg3SmtxelB2cGJNVjZiSQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T15:44:00.000Z",
+      "snippet": "Google reports cyber-attack on two of its AI Gemini models &nbsp;&nbsp; The Guardian",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

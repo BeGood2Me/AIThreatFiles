@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "powered-cyber-attack-hits-ansible-galaxy-data-breached-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-powered cyber attack hits Ansible Galaxy; data breached and cloud keys stolen - صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjl2aVVPbk1PWUlDN3N6d0ZiRzhVak9wbUpNSVQ2LXlicEpJc0x6MU82d0dRd25Pa2dGWEd3VlZJLTFLYnZfcGVTOERhRVlubDMzUjZGMmV1MElJMWFZNU9UMUw0M2l5NHRTbDF6UnhfeG5sOXNMSUExZVBNMXVaWlc3MW1iVEt1dFBTZFNoZVg2dTB0bjBJVW5ZR0E5MVBnLWEwcWJ4dHVvQ3NGeDNhYXpSa2hWVUh5LVNBUTBGUHJxUVpTOVFaVTZYYmhWeFluekpuRFAzdzl5X2M?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T05:35:52.000Z",
+      "snippet": "AI-powered cyber attack hits Ansible Galaxy; data breached and cloud keys stolen &nbsp;&nbsp; صوت الإمارات",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

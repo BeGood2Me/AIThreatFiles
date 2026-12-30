@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-gemini-security-breach-hacker-steals-code-two-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Gemini AI security breach: Hacker steals code from two models using employee credentials - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaG5KU2FQWmJxTzFhbGh6MWZWaVZuTlBGV1VUVVZ4RVZWMWNGc1RDV3JQM0UxSVB6RDRxUlEyRjRyUUdoZWMwOEJ2NW5hU0xvQmVndWpsemlFNnFQQTFMY2pENnFzTFhRM3JnTUFCaUVZLVpqWDI4QXhQMDFWLXNBT0ZTNmdQemdOdnlIc3RHM2ZYcHFKMkdja2Q0TmJDNFlSU1ZYWV9RcGdOMngtS3JreWhMckNLY3NXWGd3aVpaeEtmLVI0Rk9N0gHOAUFVX3lxTE5RaGxyMjBnUDZnVmpULWN1TzBXU3BDdGdTczViS1pyMWJXa2FtWk9HcjFTWDl5X3dfblVucy01R0lRQm92RHd4RTVqLXY1M211Z2JTRVR3WFhOb3kyWE9rd29RTTN5UHNtaHN4N0lEWmxUM3VRUnFjcXZhM0ZpQk1iNFB1eDFkRFdUcjFTMjViLXVzMUwtakdTYUR2dnBkVmp0WW5DNUVPVExJaFdNSXcxTW1pZXVLZGpwS2lzbWdMQWk5QjRFdWpnbGpRSF9n?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-29T23:25:30.000Z",
+      "snippet": "Google Gemini AI security breach: Hacker steals code from two models using employee credentials &nbsp;&nbsp; BusinessLine",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,45 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-confirms-gemini-code-theft-christmas-cyberattack-gulf-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google confirms Gemini AI code theft in Christmas cyberattack - Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEV4VWNsMllieDQ3MklVRDRNUVc4UTFpVFJkc21YRVBadEdWQm1IcDlRMVRDUVo2aEJ0R0hQeTkxZzRnUzlfa0VXVDYxaVRqM3N2ZnI2OFJBRnlEVnNrNlk0OG10QlloVnlMa1dPRWJ6Y3ByaWpjbHV0b1Q3X3J3WmVxMTY4NzRIbm4tcmlveXNLRjIxLW8zQ0lrR0RwS0pSM2RZaWhwQjMxV2FuNHc?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T08:39:54.000Z",
+      "snippet": "Google confirms Gemini AI code theft in Christmas cyberattack &nbsp;&nbsp; Gulf Business",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google confirms Gemini AI code theft in cyberattack - ET CIO SEA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2tsWmV3QnRvdmQ2M2R5S0lTVWRmMTVVWFRlYnhxbFJpbEwxMVdYbWxiOU4tTk5VOWJzYmpFSWx4VlNpc0hNelhMcUpfNHJ2VFdEZXJmTjVVdHVtbjNnZ2V5c3U2UXpVcWpZcVFHSmJrZkJiZU5aS0VOWVB5QndEQy1FZ0Znd2xHSTNfeW5ra0kwQnpkZDh0VHJBYjVucTBJZV9lTFc2U095QTNxbTM2YkVDSnl3WUY2M0FR?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T08:37:35.000Z",
+      "snippet": "Google confirms Gemini AI code theft in cyberattack &nbsp;&nbsp; ET CIO SEA",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google Reports Theft of Gemini AI Model Code in Cyberattack - Tempo.co English",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXJmZDROY1JOVXdET3dSMHAyQ25zNGdSNmVFX1NueDlJdXdpa056THc0YjdXbW83YU1rV3p6YlEzUWdtaVRYWXhhemxqS1d6UlA5MjZsZlZodU5LRjNEYUJ1dWVyeUFtRG14RHk3OEczR3FVX01JOFc0WFdESzN5QmpONkFPXzJDQVh5OVF6Q1F6bDlwb1VN?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T10:07:42.000Z",
+      "snippet": "Google Reports Theft of Gemini AI Model Code in Cyberattack &nbsp;&nbsp; Tempo.co English",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google confirms Gemini 4 AI Code theft in cyberattack - Pulse Ghana",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnpIQWJwbUFDT1p5eVBoWmhDeWs3SFJkQ0JIMm9rVy1ZVmdfM2hSWTBWRE85VlFoV1lzOXFPUmN2dGNVQzZhamtEMUJxdThxSWRSV2Z4YmVSNHNHZWxDcUFWTjFsZGF3M1JEZXBlUXFwZWxQUTQ4QTg4VlI3ckpEUURla2FzN3QtYW5ZSWdXa214Q2JRc3BfNFlQWVBNU2FwbldPQW9tWkRWOVBI?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T11:59:42.000Z",
+      "snippet": "Google confirms Gemini 4 AI Code theft in cyberattack &nbsp;&nbsp; Pulse Ghana",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

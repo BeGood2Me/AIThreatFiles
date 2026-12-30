@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-hackers-stole-code-behind-two-advanced-models-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says hackers stole code behind two advanced AI models in Christmas cyberattack - The Journal",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12S09pOTU0Qm1xSUxuZFBSTUNqNER2Sk1IczZLMVZXMGpPdUVIR0NPQzdqQkM5V0h3TXEzbjFTb3huUnpYdFNQelByQm94RTlYaVRWa205NWxDYTBmYzBaWXNLcmk1ai1tcFZ1SllfZw?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T09:39:00.000Z",
+      "snippet": "Google says hackers stole code behind two advanced AI models in Christmas cyberattack &nbsp;&nbsp; The Journal",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-29T16:37:00.000Z",
+      "snippet": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack &nbsp;&nbsp; Investor's Business Daily",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

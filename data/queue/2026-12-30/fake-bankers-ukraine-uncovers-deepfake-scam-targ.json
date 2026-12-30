@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "fake-bankers-ukraine-uncovers-deepfake-scam-targeting-pole-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Fake bankers: Ukraine uncovers deepfake scam targeting Pole - TVP World",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXlvbmNFV2hGN2VwRlJoLUlnX1RrMi00aEpjZ1pFTXlLZkQ5X0pjcmpuUFByVnNiR0xVVUdYVER1U3YtUklMRXNYSDZZVkI1ZWh4Sy1nWEJwS3o2bkVjVk1weEF6MS1nek9pb0l0OFE0TW9KRXpaREZDS0wyaUsxMU5zLU9QZk9oOGxLenoxYkxTMEFwUjR4NGtTOWRtVzM0QmhIaw?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-29T18:30:00.000Z",
+      "snippet": "Fake bankers: Ukraine uncovers deepfake scam targeting Pole &nbsp;&nbsp; TVP World",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

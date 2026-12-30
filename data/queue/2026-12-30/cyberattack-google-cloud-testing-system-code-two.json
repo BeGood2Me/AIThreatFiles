@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "cyberattack-google-cloud-testing-system-code-two-gemini-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack on Google's cloud testing system, code for two Gemini AI models stolen - TechPana",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QOU9pZHA1NlJNajQySUpKTEJzbnRvbEpod0RkRG9adXNqYS1SQ2NVeTVqMkFYMjdzXzhHUXFOdWZlRXN6NGJGUU85ZXJSOFpfUGVNbUh3OExMZWNObnpvRVNPTXRYbU1RSWFvMDZVNVB2blk?oc=5",
+      "source": "Google News: AI cyberattack (AU)",
+      "publishedAt": "2026-12-30T05:16:07.000Z",
+      "snippet": "Cyberattack on Google's cloud testing system, code for two Gemini AI models stolen &nbsp;&nbsp; TechPana",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Google Faces Cyberattack as Code of Two Gemini AI Models is Stolen - Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWi1FR0JvdVhlMS05TTM1emw0U1pJUlpIOVhvbzhtbmF6NURONENwS0VNQWRTSDR6aFNqUEJjVXRIcWs5NVotRHBSRWNJWkVuaE9FYjZVV3ZQWVE0WkZMNTQtLUxFajVrN254WUQxc3VrSFh6NWlISmViQm1sTGpnOHg0V3ZaQ0xJdllPRmpjc19tRy1SWE9lVmFQMndFN1dTZFh5U3pucnFSN01ZZW8yMHhYV295TDN2aXdOLTZiX2w3RXBGT2ZzRGpR0gHPAUFVX3lxTE9sZlhJZE96VFdsay00UHBEYmtjeDNXSzBCLVFCRmo1azJ6cUhQd042OWUtY3dmajlJMjZpQXJFbjR5M2dNZEtQeEQ0RENpZzlkUFVYOUF4RGVtSVlXNTZGYU9XYnVYVkZSYV9HVWRZODJuSE4wb0x1eEd3OE5wQXZqN25kcGp5d0hLazEzZl9zUlVSUG5kQlpJb1lCRGxROUd6Yk5QLUYxLS1RWUN1cW9kZmtCUjZVWnJKTmo4UE0tZktvQnpPeWZxSmxCbk9RYw?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T01:33:19.000Z",
+      "snippet": "Google Faces Cyberattack as Code of Two Gemini AI Models is Stolen &nbsp;&nbsp; Deccan Chronicle",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Google Hit By Christmas Cyberattack, Code Of Two Gemini AI Models Stolen - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0V4V0IzSkJfejlkZVh6SnB4Z2VQV1BlQzBxVWZONEVLZHdVU0FPNEdLUE40WkpPLWp1SWQ2dkRPZ2QwYjQ3UmthZmN1S19UZFplZ201TnpPcW9jQWxzLVBubUgzUmtrUWNSTzRWR3psZDE0UGJSVnJXbzZ3QjQzT0ZjMnd4andPNDlOQzRYSHlTd0JVX0FPcmQ4VXBhNU10RXF2ZnVMM0M1cmdXb04zT1pYb2TSAcIBQVVfeXFMTlRnTktJU2JwVW9zNUYzWmJtRzVqWmRqSlVCcU5VZmpkV1N1czdnT0NIX0pxZ05KQUN6SFJxTTM3U19WZTRseW5nNUtwRHpRMi1hUXA2WEpNOGd4amFjbFpWMnVRN3ZkSVN2WlhlS3pVMUpHTFBzR1VHb2w5cUtPTzBtWDR6ako5eWdZa2dIdWk0MVdweS1OM3ZhTXFUc1dhOXNVVVpvWnljVm5QRjlQNzBLUlBRSWE0Zndnc0JkZkVWVGc?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-29T19:16:55.000Z",
+      "snippet": "Google Hit By Christmas Cyberattack, Code Of Two Gemini AI Models Stolen &nbsp;&nbsp; Outlook India",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

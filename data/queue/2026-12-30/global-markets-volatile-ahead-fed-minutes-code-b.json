@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "global-markets-volatile-ahead-fed-minutes-code-breach-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEE5X0cwRlNDVklIVnFhb0dwWkhXRUtaNTBsY1pTelozN0hTZzlqdk9FN2Q3SlVvdE1WQ0kxRUgwV0J3Y2V3VjhnMWc2SDdybmUwZXhsVk4xbHVkaXprSmNGUDFpVjZ1a3I5MjZLRGRRYk15cjlqLVJFUkhWeHZIUmFaaXJadGFqanBjVjlTZG9LN2h5NEFta0wzQlNOWDYzdTNoZnlobzg0S2oySHQ5RVNRSFpvcms1cGxsQm5CV3owTV8x?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T09:02:01.000Z",
+      "snippet": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks &nbsp;&nbsp; Anadolu Ajansı",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

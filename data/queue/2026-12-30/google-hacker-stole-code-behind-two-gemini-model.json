@@ -1,0 +1,90 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-hacker-stole-code-behind-two-gemini-models-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says hacker stole code behind two of its Gemini AI models - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUY5S1QyT3ZHUEphMmpnWjZsSU9QX1g1dDNUN1FVbl9TZXBDbXVUZFlCRkxRNEJEZ1FXTS1abWNKUnI2OTdMMkg1eEcwUVZMLUVhd1NObmF4QzNYUXB3SFphSXV1aldaOE4zUnRHaHpRTXVsaWd6VHBxVjdyQTFnak84SzY?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T07:38:00.000Z",
+      "snippet": "Google says hacker stole code behind two of its Gemini AI models &nbsp;&nbsp; Yahoo Finance UK",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "What the cyberattack on Google's Gemini 4 code means for frontier AI models - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmhORGtibloxVThHcXB5ZlNuNWkwdm1IRE4tMDhGUGk4ak9fYjFQT0JxYl96b3ZRSmk0UEF5MS1vZUlzU3pDUTR5RnRxZWdlaUxndHZJajN4a2RBZ0xJSmtNaldSRU9XcnBobm5OTFBPS0RtNmlXLW50M1VTN2RDQXdDaDRCLVFVUFlkck91eVIybFJDa3JzeUE4UkZaSXVlTkRlVzBYS2dRanNuOXRsM3dDazA2Q0ozdFZTNnVn?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T21:13:08.000Z",
+      "snippet": "What the cyberattack on Google's Gemini 4 code means for frontier AI models &nbsp;&nbsp; Yahoo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Hacker steals code from two Google Gemini AI models - Kursiv Media",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWlBEcm9aSmZuaXN4TnVMdkhCWE5sTGZCRUdLaTFyZGxaT3FrNmhwY1UzaHNsa3hVdUV4UU01eWxrNHdPbzIxaXZsWGxNb1B2VkpnMmxNdUlkLS12N1hyT2p4dDhRRjlta2l3Z3I2VGlpeDNYR3ZtN2NBV09LelJKZUJwT0E4SFhheXZ3TnJMVzJHdV83ZzItTDhnN1IzSG9NM2c?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T07:08:48.000Z",
+      "snippet": "Hacker steals code from two Google Gemini AI models &nbsp;&nbsp; Kursiv Media",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Hacker Steals Code From Two Google Gemini AI Models In Christmas Cyberattack - AOL.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObVJHMUNHZGo4enpSZWxmdzRMeDhZTERIeUc3WW1PUEl5TExKR3UwRTFIQjZrS0xncF9WdnpLZFJVSEVWYWExa2xzaFdBdWRaM19TQzlDNmoxQzlDQjI2UUowUGdYUzNoOEk1a3NRcWVGR2VsUWtwVlFrc2E0cF9fbA?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T01:03:00.000Z",
+      "snippet": "Hacker Steals Code From Two Google Gemini AI Models In Christmas Cyberattack &nbsp;&nbsp; AOL.co.uk",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZThiU1F5VnFFQ0Z4eTlBdkNoa3VQZ0dESHhhSnJFOEt2TDJyMm1YOHU5dExhcUlXZmo1dy1tYWZ1UXhVajE3NUl3dmdyYXNzVFVub25JU3dFMFBMWFJ5NEE5S2RCMUVfSnY4YUlIQ0pDWEpWNTZUUGl0d09jQ083NWlHMXRTVXRYT19qeEt1WW8wLTZad1d1UU5Nd1ZqVExEcEcw?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-29T15:42:41.000Z",
+      "snippet": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models &nbsp;&nbsp; Arageek",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google says hacker stole code from 2 Gemini 4 AI models - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRjdW00Z2dOeF96Qnh4d052VFBjckVueTF0dm1YMHdUOHU3SGJYZFdGSFJZZ2FiQXVYWS1EZm5UcXV1M0h2dlByekQxb3hCajV6YjBvSmluT1U2RWFhWkxuTHg4Y0tzelBUQVVsTFJWSFVVZUoyN1hJTEhOUThpMXBBU0l6NkxlV25ZbV85TnlyU0huZGZaNHFMZm1Kcmlnc0xxNkNPVE81bl9SbGZ3eEpTY21vVlQ2?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-29T14:21:31.000Z",
+      "snippet": "Google says hacker stole code from 2 Gemini 4 AI models &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google says hacker stole code from two Gemini AI models - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNajF0eVFTWTFmaDRVRFhLQzYwU0lJUnRnUm5UWW5Vc09TU2dlN3RXTGNWWjZmdGljMjZUSVZUQzBpa0JLUWFDZkZ3YzNtdExUeWl0THctenhmZXBHbmhMa2Q4UWd1VFBOR1NEaTRTTjk2MHhGenVfWm1xQW95dXplZU1fZjV1a0hudE1WSTJ0MTlwOG9nUkN1dg?oc=5",
+      "source": "Google News: AI attack power grid (US)",
+      "publishedAt": "2026-12-29T17:09:26.000Z",
+      "snippet": "Google says hacker stole code from two Gemini AI models &nbsp;&nbsp; Seeking Alpha",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google Says Hacker Stole Code From Two Gemini 4 AI Models - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VOHRzYmZfanhmdDlxSXFieVRTWTJPdDV4N0xpcmxzUXNrTzNlNTFRQ3dSSlRvOXhkVVRJ?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-29T16:40:53.000Z",
+      "snippet": "Google Says Hacker Stole Code From Two Gemini 4 AI Models &nbsp;&nbsp; Howl.Link",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google says hacker stole code behind two of its Gemini AI models - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTUtIUTl4VlRGQUE0TWlQWE1ndzFPUlhXUmVGUXFBOGFhVW1pQW02a2JIQUlOcng5X290YkRsZUx4T1V3cHJ4Z1pyTzZUcXZ0RTgwYmc5ekE2RjBmb3lFalFObWc1bXB0QzNrbTgyZGdNRmtFWkdUWDVRT2J2RTkyUmZjMVY?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T07:38:00.000Z",
+      "snippet": "Google says hacker stole code behind two of its Gemini AI models &nbsp;&nbsp; Yahoo Finance Australia",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

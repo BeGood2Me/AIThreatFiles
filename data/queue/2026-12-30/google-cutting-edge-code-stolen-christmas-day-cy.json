@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-cutting-edge-code-stolen-christmas-day-cyber-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google’s cutting-edge AI code is STOLEN in Christmas Day cyber attack - The Irish Sun",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWhQZ1VPNWZNaFBjWlVXMTlYLTYzem1hNVhhdXB6R0ViWHI1aTk5c1dKREV5VWN1ZVdoUVBEV1JqUTBMZldRQnFSM3lJRzUyLU11RllWMy1lYTNGNVBEZU5aMmtSNEhmM0p2QU5zNjRRZzZCSUNya0FRVVg0UDVqOQ?oc=5",
+      "source": "Google News: AI cyberattack (IE)",
+      "publishedAt": "2026-12-30T10:17:18.000Z",
+      "snippet": "Google’s cutting-edge AI code is STOLEN in Christmas Day cyber attack &nbsp;&nbsp; The Irish Sun",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

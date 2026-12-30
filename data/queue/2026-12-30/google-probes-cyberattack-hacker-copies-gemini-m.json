@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-probes-cyberattack-hacker-copies-gemini-model-code-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google probes cyberattack after hacker copies Gemini AI model code - IOL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmt6dlphZFhodXc0dExYTElmd3BHSXdiUHFhT3NaNUdpWWdvczB0b3ZyTS1ja0tYV05SVWVmUFZnTDhVaHBJVE1EM2s3S254MmQwTl9xRXNrODUxYUVwNVVnNXlPUUFBM2F2bjNieTJZUHVZV0diZnNfRU01ckw0OVNYOG54VS14MUN4WkVLZUJEb1pFOVRReHRtQVZ0RU5Uei15Zmd0bmg0NUE?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T07:15:00.000Z",
+      "snippet": "Google probes cyberattack after hacker copies Gemini AI model code &nbsp;&nbsp; IOL",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

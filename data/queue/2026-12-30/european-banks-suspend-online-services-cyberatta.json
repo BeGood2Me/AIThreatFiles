@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "european-banks-suspend-online-services-cyberattack-fears-philenews-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "European banks suspend online services over AI cyberattack fears - Philenews",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2lWMmh6VmlOVXdyTUpwVnRsclF4TVJta241SWFXa19DZk5YSVBhYTZQSXFtcHRfeEphTW5OQ1A2MlVOYXg4UmhDamRmU3BoM2dFWU1iRlJkYkhtMkhDVHpKZllwOVlFT3FZT2x4NWE1QUdFajdwbUE5ODRjZUtySEFENDVMSFdickxwSkh6UUQwV2RpZnotS181VFQxQXpf?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T12:28:33.000Z",
+      "snippet": "European banks suspend online services over AI cyberattack fears &nbsp;&nbsp; Philenews",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

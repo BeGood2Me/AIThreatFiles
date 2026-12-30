@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-confirms-christmas-cyberattack-sec-filing-but-questions-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Confirms Christmas Cyberattack In SEC Filing, But Questions Remain Over Stolen Gemini AI Model Data - News18",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMHNxcWoxZ1RLMU1WOXoyWlNRWURmTVFJNDhQMThLdU1lZXhQeUszczlmZHY1X0E0QTdoODZIRXo3QWUzRXpuRWw3ZUh3RWZoc25Wak5qcjViUU5UNHRxeGxaa3JEOHdqRTVDbjNLRnpSSGNHdmV3WDMtZmp6QUQ0X1ZZYjloQnRiYnRKSWxscXZLV2RtVmFiMlhmMmVXSDBOdmtsUjdXXzBvQnZGYUY2Q1UwQ1lfRlo0S29wZW9mMi16R3dLQ2RNdC1jeTJnRndLODNKTjI3WGg3MHdpUmZxSGNIcmVEQlHSAewBQVVfeXFMTnVRQ2RxS0I5YUtReHpGbDRGWVE2d3YtOHpPV2ptT2FaTWhiRlVWdjRKOXJEMVRyUEpRalNYN2VTOXp0OGRHRVBCanBLSzhBU1RiM2puZ2hCdS1sUHNoczZRdjRRblRsenJnVElyNnIwWWtTc1ctVGtET1pSajR2cDBmVWYzXzZNQ2VpcDZ1MzVja1NXTjkyNmNBcjdEeEltdGkzTXZTeFdzMk5EM2Q4bW9yREdzZGEtOGZpUkw5VkFpaUU3WjdBdlcwVmJNNjlZQzZTYkxuV19TaE4zWF9Ib2dkV1J4VlNaWk9fSHc?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T06:18:10.000Z",
+      "snippet": "Google Confirms Christmas Cyberattack In SEC Filing, But Questions Remain Over Stolen Gemini AI Model Data &nbsp;&nbsp; News18",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

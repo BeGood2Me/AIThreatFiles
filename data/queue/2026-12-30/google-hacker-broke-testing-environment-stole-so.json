@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-hacker-broke-testing-environment-stole-source-code-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZ1ZrQWpfcWFRMnNldmpoLVpETjhqbENrTzVhNnRhbnVLR3dhNVpUWGpfS1hNcTdOU0ZnMEVOVC1wazRBR2RtcEV5Ujl2dXRkOFo4bTNGa2JkYjA4bFZtdDJQSktfbFluR0h2MWg1UWl5eUhFOEY3Ulh6RlVpWHM?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T19:28:39.000Z",
+      "snippet": "Google Says Hacker Broke Into a Testing Environment and Stole the Source Code to Two Advanced AI Models, in the First Known Case of an AI Theft From a Frontier Lab &nbsp;&nbsp; Futurism",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

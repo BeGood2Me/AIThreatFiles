@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "fbi-investigates-hack-stole-code-google-most-powerful-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkkyNlA2VlVRQ0ptUjRfWFpIUlNyOWFlZl93bE1qdlVQbkx0UHpSQ1lsd2pWTnJLOWNYOG5pOUlDRXBZNzMybXk5N0E2VHJ5elZtUUZpRDNYQ1RuNE8wc2xHVTZvUUZDRktvRVZhRnluYW93b21QbWtKVTBGZ1hfc3lzZ3VsZ2lkQ2ZkTDluNU9VZw?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T20:34:57.000Z",
+      "snippet": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model &nbsp;&nbsp; Decrypt",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

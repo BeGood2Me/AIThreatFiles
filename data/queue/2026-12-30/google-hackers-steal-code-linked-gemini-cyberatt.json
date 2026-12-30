@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-hackers-steal-code-linked-gemini-cyberattack-independent-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google hackers steal code linked to Gemini AI in cyberattack | The Independent - newspaper - Magzter",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXBVS1kwSTBCV1Zwc1cxdEFBdlJKR0xSNHY2T2laZkZMdzhsRmJ6LV9NQzFheUV4RmhVY0xEbFZKcGtnUFpLVWJTTDg5TjhjVjZzUWhmWkxydm5seHE4QmtZUDl6dHI1bWRueUoyRl9XdW5MejNTMUszenFzczBzZkdpNFFsbXdRT0dobndJc0FIbWM3U0lqTWNMSWphcHhqeEYwZUJ2UkJFNEFUVUxobjF4WTZDaEk2NVE?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T10:39:47.000Z",
+      "snippet": "Google hackers steal code linked to Gemini AI in cyberattack | The Independent - newspaper &nbsp;&nbsp; Magzter",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google hackers steal code linked to Gemini AI in cyber attack - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTJMblkyM09fbWZPakZtUDY0QkYzMDJyeDdHUFp4TmU1cUE5eVlEdkhZSXdZd1NGaVNwNzVtNXFtbWZPMDBQWE5NXzhVV09Va01VV2xSNS1fZ1hBeFJUUDJWTlFRWHpiVnJkcDJWVUlGaVY4NnFReTl3emxNcFhLX2lmRUsxdzRsMDJOUWVzSUlhNkJfZV81c2N3?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "snippet": "Google hackers steal code linked to Gemini AI in cyber attack &nbsp;&nbsp; The Independent",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

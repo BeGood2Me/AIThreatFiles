@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "fbi-probing-theft-google-gemini-model-code-cyberattack-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0ZXMk1yXzhxV2FXQk43ZG0zRXdabmNKTmI4UUljeEc0MXlDS1dHNEtGZXNzUzZoYmxRZnVpcmRqd0ZPWVJCWWUwTzVPXzFndHNOT3EyeEMzNmMwb2JLYS11eHo0MF9GVnFtVktJV0xSX1dDcnk3T0U0QnY0R2gydEdzRFFWMGwxOWsxWDVBNGtCYkJCc244YnUtcE93T2poNWtKS2NfRG5aUXIzRGJEVkFUZktacWRxUHN4UnlBTnJSUVJCRzRTRVI2eXpBM05pY0Q0SjdVdkNRazdTM2fSAeMBQVVfeXFMUGFLblRGaW9SMUQ1SnpFaHl2ZUU5Ti0wbk1xWER1T2Z6TE12UmN4QXFIZlZhUnVjT0ltbXU4aTNUOEpXRGZ1SzVMUGgtbG14d28wUnk4cHF6Q0VQdjBzV2pMSU5QM2xVN2ltVVNQUHZGSUxnbFpWd3BMeUtqZ3NiZlFDak05SF9SSmMxRWlwanUyU21EdjVsQm1lQ09EZkZTXzNyRTZqYVZWME9rc0NQSjlJMUJPd0xNSi1ON2lXWnpNcDZtNndIaFAzMnpyZVVTMkpNSkR1Tng1bDhVS0UxWjJOcTg?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T02:24:46.000Z",
+      "snippet": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report | Hindustan Times &nbsp;&nbsp; Hindustan Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

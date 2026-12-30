@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "hack-hits-more-than-chinese-payment-firms-through-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Hack Hits More Than 50 Chinese Payment Firms Through Their Accounting Software - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVNvM3VjRDIzN2pVTGpXb0oweGRZeklKRE5hTnZFbWtLOUxFT1hWbEYteF9oVkZ0TkJTNWxLUUp2U3U5MWMzNDQ2TVlhbU1QcVFrM3NlWldORzlVZkNGUEo3TkdXLXdBbjlyNnRGV1NmQjlIX25JU0o1eWoteUlmdDFuMFBxTEVlZUY2aXJRMnZLbG5ncXpqRGt6UHlXNUJ5cFFsWkZBRnIyQ0J3Wlhr?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-29T14:12:00.000Z",
+      "snippet": "AI Hack Hits More Than 50 Chinese Payment Firms Through Their Accounting Software &nbsp;&nbsp; Technology Org",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

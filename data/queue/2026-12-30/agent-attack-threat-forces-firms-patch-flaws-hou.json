@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "agent-attack-threat-forces-firms-patch-flaws-hours-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI agent attack threat forces firms to patch flaws in 72 hours - Báo VietNamNet",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUx6N0FFSk1SSG5IbDItT1pCU2dOS0kwaWxUc1NENTFxN2VVdEdybEdSMGJHTFpoVVc2X1pPNGtUdHNyWTY2cXpxcnVwdE00Uy1XLWhPUlU4TlNublBLLVNDRXhpREQwYlA0Z3gzRHJqejlobUZienNxLVVqY2plX0E4ZWpWSFFiWlVBVVZUTEZZOE51bEE?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-30T00:01:00.000Z",
+      "snippet": "AI agent attack threat forces firms to patch flaws in 72 hours &nbsp;&nbsp; Báo VietNamNet",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

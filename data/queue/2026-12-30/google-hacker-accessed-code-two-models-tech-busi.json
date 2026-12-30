@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-hacker-accessed-code-two-models-tech-business-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says hacker accessed code from two AI models - Tech - Business - Ahram Online",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmdqaWFZeDZWOTRQRXRzOGQ5c2ZuLVRHaFVjeGxNZkdmR0UzWWIzSFIyV2FpZXlDel9OUDNPVzBrT25PNllUYXRrVU9rUVUwRG1ja2lIdTd2X1VucXVZOXkxcUtqWVA3Tnl2Ti1BLVhBSEl3UFZWQzNhVDc3SnYwMTlxcExRbGI2Rml4UFBQbnVVTnh2ajhySC1ZZXEweXVCXzh6aDJrOHZXNXZKOTJUVUpNdGtGUQ?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T09:31:05.000Z",
+      "snippet": "Google says hacker accessed code from two AI models - Tech - Business &nbsp;&nbsp; Ahram Online",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

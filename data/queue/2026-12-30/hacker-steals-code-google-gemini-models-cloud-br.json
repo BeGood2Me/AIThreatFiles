@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "hacker-steals-code-google-gemini-models-cloud-breach-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Hacker steals code from Google’s Gemini AI models in cloud breach - Malay Mail",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalA0WXl2UzA0V1ZGUjltQVVxQ0VLclgzSDdCTkdaRkNjM214cFJmaGlTa0pGRGwxNFBZM1F6aHAyQzE1NGhGSFp6QWFsbG1Wd3pzWkpBcWNsS2tEZjdoaHVvOHkzMHBmR3l2U1pzR0ZZT0xlS3FDZG1qSVZMTmc3Rjh3NUstWEsxdjQ2Zy0tTGRtR1JyUDJYaDBnZ2xPVGxzckRnZVlmdlhZMzA2Zzc1SEl2ellObEt3R2lGdVhidE5NNXho0gHKAUFVX3lxTE9NSHZqSGNrMlVqS01kYUFmS0Jpem1mR3F2ZS1hcXhiOW5KekViMTdya1FjREFPOVZudjg4MTZaS3Z0OGJoR2ZKVE5JTTRyNVVPYzVrRkp6aGhWVkoyczVEUWZHZVhEVGdETVliYjZHaDJmc3BsQXBrZE1VWkpHUEdkdHREWHdLejN5VmNyRnR5dGVaWDNNVmFlbnVXLUhoUzhGaVVzSDhOUU4zMUU5M1lETUtzUHZSWXB4VzRSdVNDVEFCLWoxTnNOVFE?oc=5",
+      "source": "Google News: AI cyberattack (SG)",
+      "publishedAt": "2026-12-30T01:14:01.000Z",
+      "snippet": "Hacker steals code from Google’s Gemini AI models in cloud breach &nbsp;&nbsp; Malay Mail",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

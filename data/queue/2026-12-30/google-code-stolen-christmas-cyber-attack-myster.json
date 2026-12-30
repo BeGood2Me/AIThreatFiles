@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-code-stolen-christmas-cyber-attack-mystery-hackers-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says AI code stolen in Christmas cyber attack as mystery hackers strike - The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVZFeWNRQkE0SEVCTWZKQUZsNHVhYUd6SG8xWjAyNkdzenBmZmpqa2p5aWVVbVdaQlFVSC1HOVZOTGU1ODNsY2FsMlVJNjg3VjBLbXBEaWtXTDE5NjBjb2tjWlBCTmJJZ1ZQR1NJSzJIZkpaWjBNZ29YUjNKMVU2RmFoSdIBiAFBVV95cUxNNERGaGZMMWR5YUN6bWY2Tk4yYVhmQWtyOGU4Mk5JemJYanpUVjBqazV3MkhsOWVwZzh6MDFVam1pcUxEcjhCXzhFcXg3VzBkUXc3Wl9hNW1YR2lOVWl0YkhHdzRNQUtnX2M5aUJ0Q3Bhdk1BN2pWeU5oOUswLURsZU55Vm9XZEtL?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T08:45:00.000Z",
+      "snippet": "Google says AI code stolen in Christmas cyber attack as mystery hackers strike &nbsp;&nbsp; The Mirror",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

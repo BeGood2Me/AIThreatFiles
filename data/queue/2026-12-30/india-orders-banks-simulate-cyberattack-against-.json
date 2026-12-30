@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "india-orders-banks-simulate-cyberattack-against-rising-threats-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "India orders banks to simulate cyberattack against rising AI threats - Daily Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnN5Yk1LVGZlMFJGRVlGSXVDX2VVS1hxYkpVOVgyTEszeVNEOUJ4dWk5OTRHRXE1RGVYbmlQT3czZkh0X1RYNzltUlJaajUxT0ZZajh0MjZUaHlUNTYwbjlaamlnVDc5ajFpVDRaSHhtbDlFc0xVVEZfVzduSWJXVlhKd1Z1RDFHY1h5Z29XTnRGOG5rcnl1SDZsbWxmZHJxSzYxMHRn?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-30T07:52:33.000Z",
+      "snippet": "India orders banks to simulate cyberattack against rising AI threats &nbsp;&nbsp; Daily Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "deepseek-breached-corporate-network-security-topped-hacker-rankings-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "DeepSeek Breached Corporate Network Security for $0.23 and Topped the AI Hacker Rankings - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnp1SnI2bEpWbFBscXctYmVrSFc1ZlRvUWNmQzFZXzE0VFFYcEt0cGExMkNzNnU4SGRIalN2aVVlRVM3YkdkOGNJSGR4QXNya2dBLVRTVGFENHlhOXNBVlEtaGwyQWd2czNGenIzOHNINjcwNnk3TjRCOWJqWk9uNC1oSmgwMUVtZmRVRDQtOXl5UGgtOGVhMA?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T11:45:22.000Z",
+      "snippet": "DeepSeek Breached Corporate Network Security for $0.23 and Topped the AI Hacker Rankings &nbsp;&nbsp; Root-Nation.com",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

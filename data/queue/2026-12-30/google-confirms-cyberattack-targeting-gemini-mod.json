@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-confirms-cyberattack-targeting-gemini-models-sharjah24-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google confirms cyberattack targeting Gemini AI models - Sharjah24",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qV2dNM2NuY2lzeTVfc3FaTjdCVnZjU1E2TV9QNXZFdlV6dnVIZllGbWt0WnpFd3JCemlra2RSSTJIVVY4U1VZeXFkYmlOSWJDTFdTNGh5dEF2NHc?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
+      "snippet": "Google confirms cyberattack targeting Gemini AI models &nbsp;&nbsp; Sharjah24",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

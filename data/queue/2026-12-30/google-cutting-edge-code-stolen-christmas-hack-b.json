@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-cutting-edge-code-stolen-christmas-hack-bbc-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T03:43:45.000Z",
+      "snippet": "Google says cutting-edge AI code stolen in Christmas hack &nbsp;&nbsp; BBC",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google’s cutting-edge AI code is STOLEN in Christmas Day cyber attack - The Sun",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0dVaWhqTFN4a0tmU0hoZy01empIdm9jTEZqeWlaTXhaSVVnc1FWVlFxS3M0cG1jR0ZSajU2U0lsMWp2SnVZWXZlSFA0TFpGWUs2SmpWRjl6ekVsdmtGenpjbHJpVnFGQ2NYci1nUTdTZmt2TnBDUjJDYkFuRDZQNk1JWEg?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T10:11:00.000Z",
+      "snippet": "Google’s cutting-edge AI code is STOLEN in Christmas Day cyber attack &nbsp;&nbsp; The Sun",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "Google says its cutting-edge artificial intelligence code was stolen in a cyberattack. - open.kg",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZVpROGFTSDEyOFNHOTJmR3FvSW4xd0FrQVBkTGp1YkV2OXJodGRGWmdMSXp3VjlOQWlzazVpOGtCbUxXTjZzVzdYZWVjN24xblotVWFTV2d4XzMtMmZhOHMxTGxnbE1DS2labzEyRXBfNEJRRENOLVpOdXg0MEVPNzE4VGJEeXRPMy16aHA1VTFJX21taUZKaS1OQnRFOFRZQlh0c3ZCWWJ2NUNXb1ZuTU9FLTRTT3N1MTBhLUtrSGV4TzJtMlJvRWoyTWJsZEI4cTFITTNxUTg4Sm5WTHZoaV9xbw?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T04:25:24.000Z",
+      "snippet": "Google says its cutting-edge artificial intelligence code was stolen in a cyberattack. &nbsp;&nbsp; open.kg",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

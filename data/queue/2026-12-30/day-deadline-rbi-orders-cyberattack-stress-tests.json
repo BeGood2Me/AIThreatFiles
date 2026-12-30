@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "day-deadline-rbi-orders-cyberattack-stress-tests-easterneye-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "10-Day Deadline: RBI Orders AI Cyberattack Stress Tests - EasternEye",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wNUhUYWY4N084UTd4V2o2QTQyQzZfeU12S0FRdTFBa3o3aDgwZS1nclAxWEZpWjFDazZVakhCbG5HUGEyQXNlOExjQXk0UnhnZ0pIbHBwb19ZX2lrQkZVMm9ZeU1tN296blVjUm5IWmRDb2xYSEE?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T10:07:38.000Z",
+      "snippet": "10-Day Deadline: RBI Orders AI Cyberattack Stress Tests &nbsp;&nbsp; EasternEye",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

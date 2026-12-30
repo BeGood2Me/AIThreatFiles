@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "hacker-accessed-google-gemini-testing-system-stole-code-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "A hacker accessed Google's Gemini testing system and stole code from two AI models: What the Christmas cy - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPSkR6N2NRdFo3NVd4dlZzUUxSR2hLUnVXODlFXzRJOGhCcGpRdTNYSm1GWkMzV1lLbmdRM3Ftd1hySkc2c0RrRUpRZkxaLU5Td295LU5EdUNnYW1sOE9BM1YtUmxpTVdDc194bXgxM2tXaG1NYnNlczQ3Q2NnTXlLaldDZjB6RllZaEhxRXhwMm1ndDdOU3FUaVd4VWRIcjdVMEtxOW5KU0FWRGR4c2Z4OXJTTlNRWFpOdDNIdTIzbUJiTDdOMHV2QTlPYnRQY0t2VlZ5OVVHTnJJMFpoVkUwM3ZXUC1xYmJBTlk1YVZoTV93aGVwcVhWT0oybVI3ZTAwVzJPM3dlT0IxeG1VVk1ZT0NzYTlvRjVjRVNlOE5idUxMRUZIZV9UMU45dkw3ZjJFZ1dOLXlHbkpKejEyY09fVU1uQ2FwaFBFNDdXeUs1M2ZkaXRWdGU1V0J1VmNMUzBCckJuZW1yZkZtUUtqZ3fSAfMCQVVfeXFMT3JQZ2Ewa2NPeXpTdlpNQnRCSDBYVVVTcWxidHlqLXhvNWRneWt6TlJUZVh3NHVYRVp2VDU3em5KTVFwR2pFYl9UeDEtdTNndE44S3R0RzJaNlIzNVlsRzR5VTA4LXRzblFKOGpvVUhIeXNBMl9BNlZaaXF1d2xKQjJFZmszMUtqdzYxZXVpQ25iUy1UdXZzR3VaYlJwN19Lbzh6VTVOclhod1ZXM3ZvWEZoYWxKTDc2VFZ4RVRPTTdxLWFKZk01ZjdHYVpnN1ByYVdpTHJYeGdQZjlNOFE3Q19wT0x2OV9haE1QNUFINHh4MU5MaWZSTldWNElGaUZaNExTXzhtVWE2MkR2Q01ld04yeUFucTYzcVczVUU2bzhNMVlNNE1Vc21RQWQxSWpjZE5tYXM2Z2ZDMjJ5UENSaGhxV3VYWHpqTHFlbFY0UHpEVnpWdjc4WGRqbDNDNC14Z21EY2FFeUVyRzJYd0Q0UFREVGs?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T05:31:00.000Z",
+      "snippet": "A hacker accessed Google's Gemini testing system and stole code from two AI models: What the Christmas cy &nbsp;&nbsp; The Times of India",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "bitget-wallet-confirms-systems-not-breached-discovering-fake-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Bitget Wallet confirms systems are not breached after discovering fake AI tools designed to steal installer private keys - Siam Blockchain",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOEp3ek5VemNoX3BVTmt4eG9hRHA1bzVJVmQyS3l4cUZQYU1iTGcxSG1hNHhFNjI3aUcyVGFYeXhzNTdBTFg2UUZxdWpKVXNqYzZIaEFUekk0TnFnckZRY2tzMHdITXJRbjA3b2UxNmVXS1RaNVY0TG55YkF0czhXLVhHZVRpTTZqYmVaZlhLNTJlVkE?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-29T15:20:28.000Z",
+      "snippet": "Bitget Wallet confirms systems are not breached after discovering fake AI tools designed to steal installer private keys &nbsp;&nbsp; Siam Blockchain",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

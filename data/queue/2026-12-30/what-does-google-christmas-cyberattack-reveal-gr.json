@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "what-does-google-christmas-cyberattack-reveal-growing-security-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "What does Google’s Christmas cyberattack reveal about the growing security risks of AI? - Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWdHX0s0NlQ4T1gwWFJpQTAzVHhRWWpNbUw0eDJNdFhZNkt5ZFZaS2dPMXFYSWgxMXlUQ0ljcHdfTEhqd2ZTYVQ2NjExbGJOVC1Ob3FBNUpjTloxeW5rSHAzdng1WjBrSE1hTndlalpBV0xJN0JmSkk5TXRDUWJlTVN5Z3FqbmNoT3B3cW9IT18zY3NHR3lkc1dUT19BUlBtaFJ6aHdnRnZMQQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T02:10:57.000Z",
+      "snippet": "What does Google’s Christmas cyberattack reveal about the growing security risks of AI? &nbsp;&nbsp; Latest news from Azerbaijan",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

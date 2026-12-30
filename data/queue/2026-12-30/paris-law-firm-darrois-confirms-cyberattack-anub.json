@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "paris-law-firm-darrois-confirms-cyberattack-anubis-claims-2026-12-28",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Paris law firm Darrois confirms cyberattack as Anubis claims 991GB theft - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb01DejlCZFJ5b0ZkT3NHZ3BkTWhfZ0p0WjRicExjY2I1elE1T0pOTzhNa1liWmxtWmpzZ3hYRzlXZEs3WURzb3lJRlVLU3Vrc2tJNWF0Nm1LczJidGd4VXBsMHdzWFZoTk9vSUZkN2E5VW9lcEZGYjVaN0g3QzRCallmVERlUlktbWhRWjg0NHNzUWUwbTQyOA?oc=5",
+      "source": "Google News: AI ransomware (IN)",
+      "publishedAt": "2026-12-28T17:16:05.000Z",
+      "snippet": "Paris law firm Darrois confirms cyberattack as Anubis claims 991GB theft &nbsp;&nbsp; MLQ.ai",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

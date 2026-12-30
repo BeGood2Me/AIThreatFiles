@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "how-bad-disaster-will-take-slow-down-development-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "How bad a disaster will it take to slow down AI development? - The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEVuZG0yS0I5NWM1Ujhfd1JjOURUZTd1VG9xZi1PRnFRaFdpOVFqejAtQ21HeFcxY043MEdxWGxaeXRzWFNoTTZXbFN6Uk9NZmEybHAwQ2w1Q1RxLVI5ZHJNem5qVFZveElxUWx2cnktaUhkVnZ5c29rTHU0Z2hLS1dGa1pOTkFDcmVvZzRseElKbkFSdzZPRW8xeGFYUzBQVmQ1dWd1Mk8?oc=5",
+      "source": "Google News: AI attack power grid (US)",
+      "publishedAt": "2026-12-30T12:51:44.000Z",
+      "snippet": "How bad a disaster will it take to slow down AI development? &nbsp;&nbsp; The Economist",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

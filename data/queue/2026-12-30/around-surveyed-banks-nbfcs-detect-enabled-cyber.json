@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "around-surveyed-banks-nbfcs-detect-enabled-cyberattack-attempts-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report - ChiniMandi",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2hJb3d4ams3UEx5NHRWWUFhQmQxbXhiWEVuRjVXcDdYLUNRcDVhYzNXMW5Wa3lDYW02RWRkU28xdlUxYkJ3RHoxbTlYeURzVHU3QXZwdUstRUMzLUtlclRMaTIwdDNZVmJ0YlJOSWc0SUpNQ3BfTDVwdU15am91YXJCb1M2OHVtMHFFSU9Kb3JUekdLRlFIaHNHS21kYXdOZzJNRUZiMTRxcGlyT2Q4Nw?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T12:39:26.000Z",
+      "snippet": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report &nbsp;&nbsp; ChiniMandi",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVVYxNUtFQlJVX0Utc19SSnFfNVJFUGVmUmRyMEZxTERLdElQSEM3ek5pX1JDTXdBc2N5NHlhZzRRZXNRcF9kT0l4dWlMMkhOSjVCM3lQRnhDNTVqRi1XX0pHMmE3LUdfelc1c3BMS3hWZmJfS25jTlBzTkViTUp2aS1TeHA4TWlrak1TY2E2ekhOSDR1VFJhME1jTnJFbElTbFZsQ29vclFja0k0TVctV3dlcng0QURaemRmVFpJUFR3MWwwc1hSZE41ei1lVU5N?oc=5",
+      "source": "Google News: AI cyberattack (IE)",
+      "publishedAt": "2026-12-30T11:46:00.000Z",
+      "snippet": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report &nbsp;&nbsp; ANI News",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "powered-cybercrime-spanish-police-arrest-suspect-automated-attack-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-powered cybercrime: Spanish police arrest suspect over automated attack on government's national traffic portal - WION",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRkdSVHhvT29QZ2FBSWZySXFCRDVpMHdKUkNjZ25mZWpPaUN3emtraU1KZUtvNjlMbnRMdHpjdE85a1ZwVXd4NkI0djFUNThuNVEtcnEtMnlqUkFUeXJhYTFZYzZTX09saTBpNE5pOFhKcnplaFRuYS1saHQteHBHY01wYVRXNzF0aWstWXFBWWdXRER4eTlpeVRkLW1HSWxyandYNzdvWjRSREU5ZUJqT1VQVEVTenNGaFdZTWJjQXRKaVZ1WnNNZ2dSdDdEdXVSV3JHajZYd1U5NXU4V3RGczJMVkpsMDhNakZmV1Bn0gHzAUFVX3lxTFBpQW5XOTJGSHh0eGRrdzFwd3BZaEtjZC1qLU1FMUhMem8zdmxtWDNPbnN4S24wRExiTmpvRDlsN0ZxdnN6Mms3N1ZDdXJRZ082dEJCUktBWG1wVmU4WGRHRXJkOFBfeUxhcmNEcVg5eFdQdm8wVzkwVzVWcTdSdlVHajF5Nm0xd3hnLWpUek51WHlWVGxoM21TYUFFSUtweFpOd0ZtWDBRdU0zTmNHRTJ6OS1mWkhmaVlpcURTMzhjZmlLQkxCUmZ5WnpUQ05GN2x0WlBCMW5WNVhhYXEyWU9uWXNieUw5ZHN2SVNLeGFwUGdwaw?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T11:01:00.000Z",
+      "snippet": "AI-powered cybercrime: Spanish police arrest suspect over automated attack on government's national traffic portal &nbsp;&nbsp; WION",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

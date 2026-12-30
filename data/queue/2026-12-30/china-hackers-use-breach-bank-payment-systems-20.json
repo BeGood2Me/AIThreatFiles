@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "china-hackers-use-breach-bank-payment-systems-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "China: Hackers use AI to breach bank payment systems - وكالة سوا الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDlHV0JDa0djSXlCbHpTSnNtdnM1d0dSX2FVOWdxd3ZTdktpdGZSMFN5Xzl3cUQ3bG9lenBHRjZXTWlYLTg3QzNpanBUOWRwLUpEQU4wNHh2T2pBYXlDSDlTd0NLTHhOWXE5THJsQ3A3RkFUQ3RCSENqbE9TSi1kcW14MmNYWmtxU2lwOFJNMTBxdlk3bVhIakxUVy0?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-29T11:58:00.000Z",
+      "snippet": "China: Hackers use AI to breach bank payment systems &nbsp;&nbsp; وكالة سوا الإخبارية",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

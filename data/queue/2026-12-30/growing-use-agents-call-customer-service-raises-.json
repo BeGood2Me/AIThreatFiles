@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "growing-use-agents-call-customer-service-raises-fraud-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Growing use of AI agents to call customer service in the US raises fraud concerns - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVDdjcTZBOEF0YlFzSnI5bDlzUFdSZUZKUm9rVDN5VFdfMlRQb0Z3NWJxS2xWWnY5aUtIa1JwaURQRDdBazRZX1FmcTJYclRuNHZObkVaRXpCRmhNMFExQUY5Q0NFb25UaFR6cWFMcC1nR0xBTDJZY1R1Ri1JUjFCQ3NMcmo5djg5WmVDMnJvRUFVVU9PZC1aTHJjTFN1WnVDUVcxU3Q2MElleldz?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-29T14:15:15.000Z",
+      "snippet": "Growing use of AI agents to call customer service in the US raises fraud concerns &nbsp;&nbsp; 联合早报",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

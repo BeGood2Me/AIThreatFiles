@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "man-suspected-powered-cyberattacks-arrested-spain-timeslive-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Man suspected of AI-powered cyberattacks arrested in Spain - TimesLIVE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPejdTTE9uT1VPTmhhbVR1UGlPZk40R2FnUUtHNmpvSkt6V01xQzdWOE56Qm11TDhfWUhacDlodTdDV003WU5iMW50dGlpbDU4X09zWVRlNXF6N3RIbnluT0g0MGpvbnU0MGZROVc5VW5jcG5yRG5nNVdiZUoyVm80N1JCM0dlMExseWFqRkl4NFNMdWdLSTl2SFEzRU5OdHBwaUxSeXdtR285dUllUFE?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T12:24:08.000Z",
+      "snippet": "Man suspected of AI-powered cyberattacks arrested in Spain &nbsp;&nbsp; TimesLIVE",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

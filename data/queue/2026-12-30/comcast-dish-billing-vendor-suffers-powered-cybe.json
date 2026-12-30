@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "comcast-dish-billing-vendor-suffers-powered-cyberattack-thedesk-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Comcast, Dish billing vendor suffers AI-powered cyberattack - TheDesk.net",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81SXRIOGVHSlVMV2VUZ3lyRHd5ajZodHM1endqQWg0SU41UjA3ZGNjODlabzczRnR0S3V0cU9aQzQ5N1g5OXFGa29jeUdUU2hlVS1YRWZhUEVHV2JsZkFFWmZsN0s5Q2xUdVhVVnFNT1lPdjhNQmk4?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T18:01:59.000Z",
+      "snippet": "Comcast, Dish billing vendor suffers AI-powered cyberattack &nbsp;&nbsp; TheDesk.net",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

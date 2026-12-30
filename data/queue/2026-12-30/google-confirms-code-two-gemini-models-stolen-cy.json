@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-confirms-code-two-gemini-models-stolen-cyberattack-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google confirms code of two Gemini AI models stolen in cyberattack; no customer data accessed - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHhIZC1KaVRyUnU1bW1LZTRVekN2UDZuaG5xS0NueFBscml5NWk0WmlKdHhlQXB5WnJzRTVtWVhCaXlhM1drRGQwbUN6NFhYSkpRNHJJVWtneThhQ0tIM1dHbC1haks5S1VlR1NHUlFxNHR5SUpCTW9SNW5FY0NpV2QtQ2phUkk2cmE3Q3hnWmprNndtaEN1eE53bFpRd0xDRDNXeXlybzFkN1RiblNVaWM2WVlvQ2FBVGFFM0l5UVhuVU9KWXhscWtKUkFhRVJybVRYdDdWT3ZlZ9IB5wFBVV95cUxQODhNbXZBRVdGcnlPR2w5NkVmR29lOHFlMGpHWlh3OGZvYldUdktDVWpDVVQyc1dXbHh5N09zT2hyMmFrdVV1TkZDeVhEdFFqbF9KYUVybVI2dWtIUTdtRWtheHIzMmZSdzdxMTBUSmVuVEhNclo0U0IyQmtNYzRWb3lkME02eXI2YzlvTGxrUFNlai1EYjVDeXlibEZEQWNuWVlZM2NoRGtfYTlQYWVLcUVGR1lBb0c5YWxSeWhka19HQlBkcVJ4RjZ3VlJ4b05pX3hRNXFQY2s3VDVZSVRZUUhDSnA0ZFU?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-29T15:43:37.000Z",
+      "snippet": "Google confirms code of two Gemini AI models stolen in cyberattack; no customer data accessed &nbsp;&nbsp; The New Indian Express",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "china-issues-cybersecurity-warning-hackers-use-steal-corporate-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "China issues cybersecurity warning after hackers use AI to steal corporate funds - AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uUlpva25GWE4wQzZ6SVgwOTVVZDRBZ0hfdDI4SXJxOXVSN2FnRDJTZmdtV0RjSFpQRVBzTGs4dFBVYVJlRDlhQVNOVFh1MkpWNlJqZQ?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-29T17:48:00.000Z",
+      "snippet": "China issues cybersecurity warning after hackers use AI to steal corporate funds &nbsp;&nbsp; AzerNews",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

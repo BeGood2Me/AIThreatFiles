@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "wyoming-declares-cyberattack-emergency-officials-point-startup-fortune-2026-12-2",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Wyoming Declares Cyberattack Emergency as Officials Point to AI - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlZKR0tSWDdOVk9MYTAzU0Jfb0drQUVlSTN6M0x4ZWZMbkktcFJZTlRQeVIwRWlpNHhaNmp0SFg0d05zdEotRXVZN2NfYWtaaFhoS2UwZGoza2NTbnNXWUI0Xzh3RHBDU2cxTGw2SjNZbVptbmZMVGI1Smdvckd3QnZGWGtaWkNUdDkycThjc2dNSHRWZVE?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T15:41:04.000Z",
+      "snippet": "Wyoming Declares Cyberattack Emergency as Officials Point to AI &nbsp;&nbsp; Startup Fortune",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

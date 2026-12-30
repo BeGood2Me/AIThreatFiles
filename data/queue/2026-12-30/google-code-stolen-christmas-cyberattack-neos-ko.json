@@ -1,0 +1,45 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-code-stolen-christmas-cyberattack-neos-kosmos-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google’s AI code stolen in Christmas cyberattack - Neos Kosmos",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjZmZlpRcDRzaW44ek1VNVRKNjNRc1pGS3hwSXRSdlFLOUY0OUtQLUJGaUF6cnRCcW5fSVhQSDFhdEhTeE02OEt4NENhTlcxVEpMcWxtSHVxVzhpQUFreDdlYkVOcl9oTW82ZFJaWlpJdTZzbWhPTVR2Zkd6Q0x3bFlCQWtIdWVNNW9ic2ZKWF9WOGk5bFRFeGxHNnk?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T10:52:03.000Z",
+      "snippet": "Google’s AI code stolen in Christmas cyberattack &nbsp;&nbsp; Neos Kosmos",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google says AI code stolen in Christmas cyber attack - RTE.ie",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjQ1T0NodGpmQ1gyRGtxOWNLejAwd1FuYXdQR3RDbU9HajR2RXhyUk9jUVlweEZKQXV0OFA4RW5ON0haV05EaWtRaWV3YzFVQWpCZlZXNkJsZTQ0Zk1ub01pSm5UTEZZZnVDY2JiMXZEbnNiSFlXaW9oeW9aR3UyaEQxWTg5QW5wYUs3VEVfMGVVcWlMc3pOdzZwSzNUdXRQNWl5S1VR?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T08:13:45.000Z",
+      "snippet": "Google says AI code stolen in Christmas cyber attack &nbsp;&nbsp; RTE.ie",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google's AI code stolen in Christmas cyberattack - The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzR0MHlleW1lVmg0V2psbGJzSU9Wa05NdU1MdE9YZk1TeGxOcEhNcVA5Rm1GVUVURFJELW9IQTljV1NpTHNkZ3ByZ3ZQLTMzS2thSmhjck1IXzMxTkpEU3pPTnJWbDE2NENHeHpZYWdDU29iVDFGMVVaWk1iTVlUNng1VDVKWnRuTFZwUHh1MFVTcWg1VUdmUVNSOA?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T08:35:46.000Z",
+      "snippet": "Google's AI code stolen in Christmas cyberattack &nbsp;&nbsp; The Canberra Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Google's AI code stolen in Christmas cyberattack - Southern Cross",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVZzRFZFQnM3YW44b2RHY204dURHTlBFdGJnYjlNbHJZSzR1V3owZzRVQkhwanVrem5HYXNSZFQ1djRnbzJvbUdVeURIQXgzMi1VNXg5ZXVTeTJvalp0N0ljUWY5ekhvZ2tyYmFwR19rbUZRc0lDXzIycjRKVWhOclpMNE44c1FuX3ZhRUFmR1hHUGVMVE1hZkRPOC15UmpvTHc?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T08:48:45.000Z",
+      "snippet": "Google's AI code stolen in Christmas cyberattack &nbsp;&nbsp; Southern Cross",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

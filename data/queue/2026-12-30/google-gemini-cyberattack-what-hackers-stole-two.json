@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "google-gemini-cyberattack-what-hackers-stole-two-models-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Gemini cyberattack: What hackers stole from two AI models and what remained safe - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmxPaEFxWG9fQ2x4V1pKQVJKNjlPNWtkVG4zcEUwUGNIcVVNRXVoU2F4dmdRQzJfNmFhVDIwa016UWpzT1NQZklLOVR5Q2QzQ2ljME1pVUN6VnozZTFSX3BybkRzTXU3MmVfM3BWRDM4YmdfNVMtVy1GVEJOYXhPQWNkUkFkUXBjMHdfM29fV2lpODI2RU0xa0diUEt6YjM1TGJmemxLSzFQS1V1cmVWVTB6anE4ejNfNVVKTzljZXA4WGMxR3l0c29IdVBub2tPWWp2ZGNfdEFnbFdVaDdYalpVc3hsV24zQktr0gHwAUFVX3lxTE9GTWtBdTdETkhkdWRqQjJyR1ViQ2d1Z251MUcyaG44RmlyXzBWaTlINGZ1SWI0LVhhSDBySDB3ZlFka2NvbjFiZVl1VlFibnhtb1pXQjJsYlVKX3pkUHIwcWd6WE1qVXdPRHhNNEY4VWJhU3JUbDZETUpUTzAzVndidVR0aUI2MHAwMlJ3VXZ5TjVDX296bHJTak1HUGNVdmpwY2FJdDhKVlU4MUEwOFpZc1BVQjYySzMyS1JpQXlpYU9QVlpubFBkRUlOT3lCeWhvTnY1akdhd2VMVVRVWk14bnphTGVyd21jYXRWc3g0Tg?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-29T22:30:13.000Z",
+      "snippet": "Google Gemini cyberattack: What hackers stole from two AI models and what remained safe &nbsp;&nbsp; Business Today",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Google Gemini AI Models Hit By Cyberattack: What Hackers Stole And What Google Says - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQURDa0tOOEZGSVFJS0RzeFFscFltSjQwanQya085a3A5UllrT2Q3RHJEd0I1SEpKRzJVN2g4alNNMC1SNFY0TTY2QVQ4bjFzb2xXTE1BTEg2cEtrQ0hxR3V6UThzY2JkeDRnZmpUYjFSallMYnM5SGtlNTJVWHRZYW85Nm9lbkhMQ1ZZdzVSb3hSVDhjUGtGVlpfMk1reHJOVmZ3NmpUNzJoczc2bDBxdkx4ZUc2WjY1NEFKSVZfNWkzd9IBxwFBVV95cUxNOW9YWGY4VGQ0dU1kbGJyUEhVc0trQW1kZUZsTW5xcm1vVVQ2czFKY18wa0VuZ3Bzdkkzb2RZdzJxdWdvQXRtWE9sbm5KemEwa2lHdVlkZDBSdm1BQmpMYmZHQ2lVRDZNX2dXbkoyS3RiZTNZVnhpc2VsZndzN3NKTGxYMzZiZnFwSERvaW55UmlXOXREczd6MEswYUhMNVJ5dXFkMWJpVVFSUnRpNDhiQWpQT1ZjcWs1SG9ab1pRV3U5T05PZW5N?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T04:36:00.000Z",
+      "snippet": "Google Gemini AI Models Hit By Cyberattack: What Hackers Stole And What Google Says &nbsp;&nbsp; The Hans India",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

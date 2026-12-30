@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "assisted-cyberattack-sparks-regional-conversations-around-cybersecurity-bradford",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-assisted cyberattack sparks regional conversations around cybersecurity - The Bradford Era",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDI4OWxZMWZ5U0NIaU81WFI1UVg1eXBKaFlIN0VBTk8xZmJFQS1MY094dG5aVkc0aU9VckxsZmdDTFh5SllCQ1E5UmNTeWVhWlNlZmFqbnRFdENycHFGUHRfNnVMNVhIbEZxUUt3eXVYR1Vjcno4S1hiWG1IVTdEejVWU05LTE5qa21FZTk5WDdVMWRNUTkzbm80cm5jallVazlFS1NJRm9OaU5sa1NOeWV4MmU?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-29T17:49:25.000Z",
+      "snippet": "AI-assisted cyberattack sparks regional conversations around cybersecurity &nbsp;&nbsp; The Bradford Era",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-30T13:14:33.027Z",
+  "eventKey": "bloomberg-singapore-cyberattack-wave-exposes-millions-including-changi-2026-12-3",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Bloomberg: Singapore Cyberattack Wave Exposes Millions, Including 1.7M Changi Airport Passport Records, as CSA Pins Surge on AI - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUEFlYktubG5kdEZNVHBVUU1oTWwtUno5Qjg5UlZTVFdUMmFOWmhlTDRRM3BYckpvT081VGpvYUpsUVFVQ011WjVBdHJJUW1jX0l0LUJrWHBqUFl5Y29nRFdxN0hoZ0RKR2RDbUtUTzlHSTFtSWVrajI1QWtUWEVzbkg0U3NvcXcwVnp1U1cxSlNrRHNYY3ZwcjRxa1gzNE80VGdJ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T08:04:13.000Z",
+      "snippet": "Bloomberg: Singapore Cyberattack Wave Exposes Millions, Including 1.7M Changi Airport Passport Records, as CSA Pins Surge on AI &nbsp;&nbsp; AI Weekly",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
