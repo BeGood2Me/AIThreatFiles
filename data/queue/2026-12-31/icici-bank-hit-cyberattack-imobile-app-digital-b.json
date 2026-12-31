@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "icici-bank-hit-cyberattack-imobile-app-digital-banking-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ICICI Bank hit by cyberattack? iMobile app, digital banking services down; what we know so far - News24 India - News24Online",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTDdjQ0NHTlhjMi1wa2FSVlkwU1ZlcFkwQW9keXZZeHhaYnlSLTRGUlYwRFNOWVlxWm9YcnFvUGlkQncwWHlXSEdZdUEzS3dOcmd5NXY5cEMyc3hoaWgwdFdqb3JGam9BaHJSWVh5MnVTODhyQXRoNnZORTV1RW9XV193bjJLN0VzVnhVN2FDbWpFNHFIZmNhcUNNZEJXOHROTllFOVA1YThJWFFLYUlEckVCUHlpd3dfZ1NsdjJYTGtmdWZwVjNVaFBOQ1VMNG5CalVZbmJaU0drQUU3bmhWSlZR0gHmAUFVX3lxTFBhNTlUWno3eFNtbUQ0NXRmb3BuOVdKM2cxY3RYOTlUSHhJWldSd1hpR2JqYVFWaEU1Wml2a1RDd0tjRDdDRVIzaTFMVTd0TlRHanAzMkxMTFA3SnNHUl9yU0Y2WDB2Z2pBai1kYjlRbTU2WFBRZlJsTTBiNy05SDFreW0yemtQVTdYbGJweXoySEEtMkFKRnRTS2xhWjkyNGtFLWx6dXBBRWZrSkRTZ0ZEZ2VCbXR1cUcwN3M4dkV3R2wwOGZINENzR0ZTelFFc0xtRXNfVjdhanRVMDZzQzdiaEZETjJn?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-31T12:34:12.000Z",
+      "snippet": "ICICI Bank hit by cyberattack? iMobile app, digital banking services down; what we know so far - News24 India &nbsp;&nbsp; News24Online",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

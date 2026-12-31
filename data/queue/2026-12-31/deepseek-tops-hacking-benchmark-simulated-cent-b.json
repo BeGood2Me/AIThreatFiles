@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "deepseek-tops-hacking-benchmark-simulated-cent-breach-frontier-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse - dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-30T03:19:44.000Z",
+      "snippet": "DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse &nbsp;&nbsp; dukagjini.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

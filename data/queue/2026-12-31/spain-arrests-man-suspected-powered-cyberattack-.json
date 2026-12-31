@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "spain-arrests-man-suspected-powered-cyberattack-traffic-authority-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - London South East",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnp1WjFvV1Y0cDhGQXlYRllDdk15dGh4cGJ5ejBsSXhfbmhtanpYRElteHc2UzI0eUtWT2lxUkNaWjZQN2hFVGZGTnRnSEFmNUtQbHVoeVNoc3NnNXFfWF9PSVpqd2hxR3hCVFNTWmNVa0E3c1NVNUVFdlhhQWtTSWR5Z1FLQ3lDSHI2MDhSb09ZR2ZTUDQtT0ZBX3FuM3dubU1PamMzQ2tEZnJuMm1EUGNSZ1RSVUJVdkFsakVKVQ?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T15:12:00.000Z",
+      "snippet": "Spain arrests man suspected of AI-powered cyberattack on traffic authority &nbsp;&nbsp; London South East",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "Spain arrests Barcelona man suspected of AI cyberattack on nation’s top traffic authority - Global News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWWY3VnBJd2NISzUyTHlqUWFrd3V5b2hZWXpzZ3BHdUNZbVZ2Qi1FVlVkVFpsVUFSUVdkZ0F2dWVGMmlnNkpqMDRFNkc3a1FpYjZBT3hCNGJkbDZGWHZ4Tl83bHg2STh5T2dwVW1yaFcwbmJ5eWVpekhfM1RiQlVLdFp6eWlaaFlQWDhHZ2dJbGFOdnFBVVdleG5KUWdtdmtMSFpBdmNsZGlqdEFFc25VRFJCODg0Z1NLb2xSRVdielc3VHc?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T15:17:48.000Z",
+      "snippet": "Spain arrests Barcelona man suspected of AI cyberattack on nation’s top traffic authority &nbsp;&nbsp; Global News",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

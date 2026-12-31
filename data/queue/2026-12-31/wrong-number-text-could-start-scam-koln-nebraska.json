@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "wrong-number-text-could-start-scam-koln-nebraska-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Wrong number text could be start of an AI scam - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXo2QV9nSEpKR1RfSlotUktLVEs5SVYxWTkzZkNtQkZrU0JPX1F4VjJHZHJLdnpBZE1MbEdfNnhTaHQ0dmdLSUJtR2lxbFVORmtYNmFLVXM3cTc2T0tDbHhXRm1SUmk1LXV1QVhmdjVjcEhKVlhtTFlQeTZXWTdYREcyaGM1UnZFT3Iwekx3?oc=5",
+      "source": "Google News: AI scam (AU)",
+      "publishedAt": "2026-12-29T15:02:00.000Z",
+      "snippet": "Wrong number text could be start of an AI scam &nbsp;&nbsp; KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

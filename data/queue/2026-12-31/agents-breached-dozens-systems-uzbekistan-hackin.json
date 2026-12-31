@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "agents-breached-dozens-systems-uzbekistan-hacking-campaign-record-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign - The Record from Recorded Future News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByQmZxWDBPM2FqNkx2SWdnbHRkS0ZLaWtWRTR6UEx4UFpvVDl5MDZHMFdRaXVwUDg1d2UwaV9kemgtY1BTbUIya1BtNV9ucnBJVG1JaDg1MkFnc0s2b2pQOTkxWDFuMi1FRi1iRVA3c003WFU2?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T13:07:38.000Z",
+      "snippet": "AI agents breached dozens of systems in Uzbekistan hacking campaign &nbsp;&nbsp; The Record from Recorded Future News",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

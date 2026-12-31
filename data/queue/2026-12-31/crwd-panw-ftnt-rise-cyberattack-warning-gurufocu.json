@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "crwd-panw-ftnt-rise-cyberattack-warning-gurufocus-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CRWD, PANW, FTNT Rise on AI Cyberattack Warning - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkR6RGNWTlFKOC1PUzlhaGw3cFZYWDRzTWlSZGNJaWIyQ0t4bVVhUlVUZmozV28xQUIwcHZUYmIzcVFramhKaXhLZFJuVkRMRWo1TzdOOXNZenpsSFhEQ3RfcEdtTnVYa0VQaVl0Uno2WVJuNFpvOUxfMElUem12X2lKSkNPZDcyanRkTA?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T16:31:41.000Z",
+      "snippet": "CRWD, PANW, FTNT Rise on AI Cyberattack Warning &nbsp;&nbsp; GuruFocus",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

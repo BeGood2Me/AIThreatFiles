@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "banks-nbfcs-surveyed-rbi-detect-attempted-enabled-attacks-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "70% of banks, NBFCs surveyed by RBI detect attempted AI-enabled attacks; two report deepfake fraud losses - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMWd2NktESVVyRXhFSlJYeHN5WW55NW4xX3RDSk9vdC1OMXRqcjdGNVQxZ0NUbmZGWG9LdDFZdUVqNUwwTDdjXzFGdkQ5SGg0czhFcXI3Y05aT1hFLU40Tm5aeHRrd1ptY2hRMm1pYVFIdGZFcmVCN3VwV3NlRGcyeEh2R1FUeFVMU2JvUmdWRlFpVlN0dDZUWi1tSHk2Z2VoUHpOTk9mREZIZlJQVktUU3M2aVA5Vm5zYXl6MlRlUnREVXN1Z0Y2SGNPemZyVlctM0tpRjYzSWp6TU03Yl9jNmxFS3FYdmlrYlB3TnM3aDRISURwenfSAfsBQVVfeXFMTVEwdlktMVFZd1ZCTWNEaTViNVo0WHgyVTgtck5GWDI5RC12ZDRPUlBhRzJoeHJndHRKZzdXWWY5RXRaMXJoNm9KbFB0MmdFZTN0a0UwWG5iR0VuV2VpXzMwYWo1MlVrd1dZNjhmZVRUb2VhSFlDWUZFRzNiWEs4VGNaXzVZbWhQQ0ZXNGp1ZnRJN0ZXSWZiS0hiSTcxckktcTM4V3gtU292ZzJRaUlfeTVJaXEzRTZoYjdGSHhiMko0eDlrZUp1OXZMdmZLcEZTQV9idDY5dUlYVG1LVHRvdFRfeG9YeFU5WVlGbm13YVRuWmFlSjllU3JkMnM?oc=5",
+      "source": "Google News: deepfake fraud company (US)",
+      "publishedAt": "2026-12-31T02:26:13.000Z",
+      "snippet": "70% of banks, NBFCs surveyed by RBI detect attempted AI-enabled attacks; two report deepfake fraud losses &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

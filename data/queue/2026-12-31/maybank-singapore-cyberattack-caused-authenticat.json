@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "maybank-singapore-cyberattack-caused-authentication-flaws-central-bank-2026-12-3",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T17:13:28.000Z",
+      "snippet": "Maybank Singapore cyberattack caused by authentication flaws, central bank says &nbsp;&nbsp; Reuters",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

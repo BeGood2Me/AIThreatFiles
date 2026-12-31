@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "cloudflare-000-attack-surge-role-unverified-orcarouter-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cloudflare's 3,000% attack surge: AI role unverified - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa2JMWUZCZGNVR08wQnNlRTE4MWFWVktKRXpFOF9aZEoySW1jV1RUVmVIMHNETmt1SVptM2NXbTZDbFJ5SzVmX3hMSlQtOWh5ZjBkNFQ2Ym15VmVlOHpBTGRMZzMzVF9udGRGTTFwRVR1V0FadkJSY2NJelpiMWcxem1uZ2RYbTc1TEUxVg?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-30T15:45:08.000Z",
+      "snippet": "Cloudflare's 3,000% attack surge: AI role unverified &nbsp;&nbsp; OrcaRouter",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

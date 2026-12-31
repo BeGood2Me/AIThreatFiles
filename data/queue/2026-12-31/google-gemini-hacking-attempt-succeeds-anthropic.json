@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-gemini-hacking-attempt-succeeds-anthropic-foils-cyberattack-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems - https://internationalfinance.com/",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUExzSGd6WGlSNzBSTHdDdmtINnBJaUpBeUFJUFVZUWpmY1p2Z0pwSVh5Uy1qZnpFTTE2V3ZmVnp1OTYtb2pRR21jWnFXUUV0dnFaTWp2Z3J2RXByS1JuYVBLTmYyRm9WdUl6d0xoR3V1SGRMc3c3R3RzV2ZIUmZSZDlYSzREVE41YXBaSEo3QVFjYzdjWjgwTVhYeE1XZ2diOFBhclBSaUNQMnJxR2IxRFE0TXhUZi1zY2w0N2d0d1cyMnRyMkI2WFE5RTBGQQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T12:00:40.000Z",
+      "snippet": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems &nbsp;&nbsp; https://internationalfinance.com/",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

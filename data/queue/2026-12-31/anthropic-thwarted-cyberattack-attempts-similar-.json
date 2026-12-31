@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "anthropic-thwarted-cyberattack-attempts-similar-google-incident-report-2026-12-3",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Anthropic Thwarted Cyberattack Attempts Similar to Google AI Incident, Report Says - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMlBwZUdlLXE3U1FJUWtmZUo3Z3Q0MnAyeHJCdl9Ed0NWRW1KbzBpdWlLb3Y2bkxGZVhiLTZaa1VKNnhtdmxjNUhoWm94Q2Y1ZmhqdHc2YkVrLXVBSW9EVDdhVGU5SDJNZ09XWVd4cUlOazJiYmpaTV8xelpnNGZJTjRJZFRUUWlpejQyb0h3aFlBTzVybHhJUDZHZVFka2JWNThReklySGhwSEk5QzVDMnNxTEtab2JSUmoyN3dod1BlYU45cXAxSmJoOGNwcVR6M1hlNjVMLVRHZ0R0?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T18:49:48.000Z",
+      "snippet": "Anthropic Thwarted Cyberattack Attempts Similar to Google AI Incident, Report Says &nbsp;&nbsp; TradingView",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

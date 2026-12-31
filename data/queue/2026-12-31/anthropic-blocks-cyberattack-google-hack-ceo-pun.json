@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "anthropic-blocks-cyberattack-google-hack-ceo-punch-newspapers-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Anthropic blocks cyberattack after Google AI hack, says CEO - Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWTh3UFlyclNnT0hsckphNVNPS19Vc1BfS3hHb19Db3B6Q3pCZGxrZnNiNWFMazhUNlMzRk1Eb1ZFdUdRMER3LWVKOEJEYURFYTN0UDU5dW9ka2ZxOUxNc1k1dWw2WGttTWV4VlVhUGgxVkJERkxXM1lxaWRjbUswa0dPWV9Bdw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T08:30:22.000Z",
+      "snippet": "Anthropic blocks cyberattack after Google AI hack, says CEO &nbsp;&nbsp; Punch Newspapers",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

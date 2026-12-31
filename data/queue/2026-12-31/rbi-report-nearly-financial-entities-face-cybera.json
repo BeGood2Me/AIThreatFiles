@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "rbi-report-nearly-financial-entities-face-cyberattacks-report-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "RBI Report: Nearly 70% Of Financial Entities Face AI Cyberattacks, 2 Report Deepfake Losses - The Daily Jagran",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQODY3M3IyZEpFTFNRSkdjUU83MWFkT3Y1M1ZnWnR4UXRZb2gxWHczR3hGaGdJd1hjcDFRZFdBZDhGRDZydVFLUnNkM00waWNURGtFcm1BRVJmRGdGQ1h1S2hkNnFLLWVXa2phV0I2ZXhsX1gyMEZIMFBWWm1NYXN1NHo4WGRsSm85NkJlQmdZOFl3Q21YdG1EM1FseThXWDdRWEFKc0NZUlpDanBvVENFSko3b21RdlVJRGJJVnhZZDhnZVlKaEJFU2VadVVPRGpSbjhSeGIxWTdDclYwYzJIcXBuT05RZTNnTFHSAfABQVVfeXFMT2VqVlNLRjBKeFRKenpkWjBUZjAtVTdFVFV3bUpBZ0x4SXdPMHRJMUgwc0ZudnZVaXljMUlGaDdNamxkZ1REZ3FVMUJiZGQ2bWxtZlNvSHhTN3RyX2dHUXBSWWhpc0hYdVlDTVVVcHZEMzdabmRLVGJ0SDJDaFhtTWJIWXVHN25XQk91RTIwc2NGOGtDOVQyQ09QZjRsTEhqSHRmeUtnSE1JbEVRT0RtSjA0bFYtcXNHUUw4MjhLb2JKMlJKRWIxMEUtcmZRNmFCX2ZHc2dVYmNDNUNtanpERUVmLUowT0JURlBFNVR3bmRI?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-31T12:06:00.000Z",
+      "snippet": "RBI Report: Nearly 70% Of Financial Entities Face AI Cyberattacks, 2 Report Deepfake Losses &nbsp;&nbsp; The Daily Jagran",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

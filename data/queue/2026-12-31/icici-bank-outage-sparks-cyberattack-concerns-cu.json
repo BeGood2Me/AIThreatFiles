@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "icici-bank-outage-sparks-cyberattack-concerns-customers-report-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ICICI Bank outage sparks cyberattack concerns as customers report problems accessing accounts - Firstpost",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWl9tNmVGUUs5ajA1bzJyUDhKNkxvdmRWX2o0V0oteUFMeU40djR0X2RBODRCV3psbUVjUzhuaDhEZldrb1NjSjNabTBmVWxfM1RMbVBOTmxobzVDUTFoTUlwYkxzWGcxYjBLcldiMXpITTRPSi1jdXlBUGNyNmlHVXVHMHo0cTBxVUhDaUJ1Rml2NTlxc0Myd1lMZTEzWkFHdmVjLXpvMS1COWdMb1QyTnF5cVlrQdIBuwFBVV95cUxPY2k3cjhjNHF1bDk5U184bUtJMFpDd04wakEzeVFMQl9pekstemJPZTZsWUFoWTE3WnVROHJlMkc1SE1wR1kxc2pWQTBETTdqdlRiUUNKeGxQbm1ndUJ3RzFWekVCRE9XUjRLQ0pWQ1FJR0JqYmpCZzAwQzhhMlR4UDZFNmtPTkt5S2sxdU9BU3hEMTk3QzNXeks2UEY2M2pCU0UyWVIwRlZ0YnhtTld5QXphdi1LcmV6ellB?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-31T12:23:58.000Z",
+      "snippet": "ICICI Bank outage sparks cyberattack concerns as customers report problems accessing accounts &nbsp;&nbsp; Firstpost",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

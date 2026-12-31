@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "cyberattack-disrupts-french-parliament-website-government-warns-risks-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack disrupts French parliament website as government warns of AI risks - وكالة سوا الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFlOZWV2LUNua1VUR2FfUXpvb3lrUmxSZjZfR290c3ZQcXVjb0Nqb2ZEN3JHVUI3YUlRRUQ2WDZGZHMtQUVpd0VWQkJ6RVR5OHI2ZEh4Yk5Cb3k5S0hZYXQ4S0JoZXFpV01oM1Awakk3Q3Y2Qld3b01EajktYlpnRWJpenZBaGJjenZ6MHk3TmNDYnJoZk1BYjlrSmhVTlZPVkRLak84WkJWOVV4bjZRVXoxNjZ3RnZMUTM3M3E0UlRrNG0y?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T18:56:28.000Z",
+      "snippet": "Cyberattack disrupts French parliament website as government warns of AI risks &nbsp;&nbsp; وكالة سوا الإخبارية",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

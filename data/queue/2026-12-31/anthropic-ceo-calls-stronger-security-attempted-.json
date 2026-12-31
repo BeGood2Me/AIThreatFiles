@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "anthropic-ceo-calls-stronger-security-attempted-cyberattack-jerusalem-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Anthropic CEO calls for stronger AI security after attempted cyberattack - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HR1VVeE5WS3VkaTF1WktqdVhYT1FwX2NZSXJqc0dKYnZiekhiQVpuU2U0ZEFwZktuVG9QOHV3OGZsZXhRYTdnSjFvU3BIUFZCdlIwRGkzcjRaZlhQMVVsQWJYQUowMHhhc0Qwbw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T03:43:22.000Z",
+      "snippet": "Anthropic CEO calls for stronger AI security after attempted cyberattack &nbsp;&nbsp; The Jerusalem Post",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Anthropic Foils Cyberattack Attempts, CEO Calls For Stronger AI Security - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlByVk1JdUJoM1VZNDFrUWZHdVpXR0F1S0pvVjYyVmNrUXpmZXRkZU02WXlJenROWXZoTXJxakNuX0ROellHaWQ0ZU96RjRJMk1XRjRrX2hrYVJxcmtNU1ljajkwR0JwSlRLNVd6UkN1cmtxc0VoajltYTExa3l4R1JucHlpZ2lVWmtxd0w3YlFMclkzRFRJV1lCR1N1OVdMLXlFRjhWOXdNSXBYY3BSdHdQRFVvUQ?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T21:30:05.000Z",
+      "snippet": "Anthropic Foils Cyberattack Attempts, CEO Calls For Stronger AI Security &nbsp;&nbsp; BW Businessworld",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

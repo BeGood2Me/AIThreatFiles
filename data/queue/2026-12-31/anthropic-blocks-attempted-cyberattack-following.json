@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "anthropic-blocks-attempted-cyberattack-following-google-code-theft-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Anthropic blocks attempted cyberattack following Google AI code theft - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T08:58:53.000Z",
+      "snippet": "Anthropic blocks attempted cyberattack following Google AI code theft &nbsp;&nbsp; Euronews.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Anthropic says it thwarted cyberattack as Google reports AI-code theft - www.dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVBsdjc4WHMtRUxicENmMWVhbTJ1dl9ZT1lSS08zeXc4cjdxN1paQXQtOHpjNTE2U2t4QU0yM1NlWWxacXU4cjJvYmZkLW9TbXhjVUdkWXBqbGdOWmVidEpJT2lBZ2JBQzZ3a3NIdXdZbzdzOXctWEFSdDIwcVlmQlIyMXNKY3RUdjVfdFlPbHB3d2N1QnJ4OFdn?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T10:43:12.000Z",
+      "snippet": "Anthropic says it thwarted cyberattack as Google reports AI-code theft &nbsp;&nbsp; www.dukagjini.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Anthropic blocks cyberattack after Google AI code theft - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4eWdNU2lTbVlrUXMwbWx0cDFhRjJYNk0zcFpycVN1OGhvTG1wVjBTbndUU2NRSTBhV0R2MnVNSXplMkZZRWZNaXh5c0ZjYnppcTY4V294ajl6S3ZOOUhfbnBHRWhKRWNvUkFVTm1ERV9sTElSMU1IaVp30gGOAUFVX3lxTFBBS3BTdmlVU05SYk1MeFNXa1kzTXVUY0NLZTdaUVk1dEcwbjhDdmctODBQRWxjamFUQmxFdF9KbUVkUVA2cTBETHNVN29vbDl0WndIcnY5dWRTNzc1dVJaYzM4UEN5MTMzWWsyd19RWjVxMVBZSXlaMzJTZGpadUhXanN1ajh1RUtLUERZOVE?oc=5",
+      "source": "Google News: AI cyberattack (AU)",
+      "publishedAt": "2026-12-31T00:36:00.000Z",
+      "snippet": "Anthropic blocks cyberattack after Google AI code theft &nbsp;&nbsp; Chosunbiz",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

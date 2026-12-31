@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "tells-meta-fix-safeguards-against-scam-ads-facebook-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "EU Tells Meta to Fix Safeguards Against AI Scam Ads on Facebook and Instagram - iPhone in Canada",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXVXNm82NlE5MUFjc19IU3ZCenZGNTBidUVTTWFTVEFIdHR6cWpMMk5rSWpjRmk3bF9OVjNCMzdGTXNsSmFBLUJYeGtPY0xhSlBnOWhpOHFVSHA4ZDY2T1FBeEZEUldkc3phVUk0RjVxbEFJV2pJa2tpYkVvTWp3QmtoZS1WZ3ZxcHlyYTZGdEhsYWRtRmM5d0xNeHN3XzZLdDRlajVsNC1UdlVsQjJ4OHBDNXBrUWNEdHhJ?oc=5",
+      "source": "Google News: AI phishing (AU)",
+      "publishedAt": "2026-12-31T11:33:18.000Z",
+      "snippet": "EU Tells Meta to Fix Safeguards Against AI Scam Ads on Facebook and Instagram &nbsp;&nbsp; iPhone in Canada",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

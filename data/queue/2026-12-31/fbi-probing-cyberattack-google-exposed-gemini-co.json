@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "fbi-probing-cyberattack-google-exposed-gemini-code-newsbytes-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "FBI probing cyberattack on Google that exposed Gemini AI code - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVlreV9wV2FQVjV3QU4zVWZRZXU1WnVEb3dKLUEtWFI0d3pjOHpERlNkeDRtUDRjNXBGRGw3RWYwajZVLTBDNHd1STJxUWJPM1FYNDJza0RnbEFJaXYyMXAxLXZZLTRsZElCaVhZRlczR0l1VG5uTDFhaVl4WmduWmZKbG9na3FPWW1JS3ZfVkZPTkR5cVI5YlVrdXBMZ3IwczJ3VU5xS1pXZ3JHamc?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-31T04:52:43.000Z",
+      "snippet": "FBI probing cyberattack on Google that exposed Gemini AI code &nbsp;&nbsp; NewsBytes",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

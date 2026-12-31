@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "when-goes-down-can-your-backup-team-take-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "When AI Goes Down, Can Your Backup Team Take Over? - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREZicThTOGl2Z1dxZjJNcXFwMVFEbW83czgtRFhmSHNpZllCdFRSUUhicEc2S1BxMjgzLVlpR2RudnJRREk4em81X0xlbVpuQm45ZVBhVGg4ZHRma21Ld2tZa1JlczA3enIyT19qUTBIcm5kQlBraDgtUEZJY1N5VW13OEx4WC1JVWZmR0VTcGNtQQ?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-31T11:04:24.000Z",
+      "snippet": "When AI Goes Down, Can Your Backup Team Take Over? &nbsp;&nbsp; Cybersecurity Insiders",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

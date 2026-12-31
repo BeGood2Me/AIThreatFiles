@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "wrong-number-text-could-start-scam-action-news-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Wrong number text could be start of an AI scam - Action News 5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjllN2xQU1I4c0dOSFpsY3BuUl81a2RuMTc3bUl0bUJyMFhuTzRVSDktU0FJaGVZdlc4RlhMNjIydzYzX0l4Ny0waXlzRnVGNlhsZUxlVlJIaHZleVRMTklTZHRlWnZrLVFwcGJCXzlPMGRrTWt3ZnQxUnFmM2NnMEdMeXNwaWdWM252VlhnemJ6YTQ?oc=5",
+      "source": "Google News: AI scam (CA)",
+      "publishedAt": "2026-12-29T15:02:00.000Z",
+      "snippet": "Wrong number text could be start of an AI scam &nbsp;&nbsp; Action News 5",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Wrong number text could be start of an AI scam - KWQC",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNll5SWRkVEs1Y2EtX0c2R2g0Q3Nzb3pnQkFFZm1YVm9mWlJZZXFhcktMTVREckI1dzZDY1JuVms5NEpQR21CSGdpYWRtOWlOZjk0d2hEanBIc2lMQmYxRVJCU3FWbHhWeDR5VnhmYkJkUHQ1cTk4SWxtZUFoZGxQc09wNVB6TWJrSFE?oc=5",
+      "source": "Google News: AI scam (AU)",
+      "publishedAt": "2026-12-29T15:02:00.000Z",
+      "snippet": "Wrong number text could be start of an AI scam &nbsp;&nbsp; KWQC",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

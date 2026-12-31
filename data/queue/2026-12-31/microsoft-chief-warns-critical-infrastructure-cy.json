@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "microsoft-chief-warns-critical-infrastructure-cyberattack-2027-newsbytes-2026-12",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Microsoft AI chief warns of critical infrastructure cyberattack in 2027 - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEF5U0dKakRSU3h1b2MzVEswU09MQWd4TjA1YUJKd3pnOGNVUzFWaERsWTc5RzJEeUhQVm5RWjZ1dVFEMDg0NzZycVRnSXE1eGtlYll4eEhReS03b3M5ckswd2JZT0JyRkxGOFoyUjI2VHZfVTlHcDUyLWp4QjlWWGQ1Q25Ga0Q5X3RsMkN2NFpiOFg4RGh5dVlWM1F1ZVNQT0NSRzZEc2FpeTZpQUJkVDB0X0VEaGE4UVE?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-31T03:57:06.000Z",
+      "snippet": "Microsoft AI chief warns of critical infrastructure cyberattack in 2027 &nbsp;&nbsp; NewsBytes",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

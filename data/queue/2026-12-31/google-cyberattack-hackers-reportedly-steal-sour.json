@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-cyberattack-hackers-reportedly-steal-source-code-two-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Cyberattack: Hackers Reportedly Steal Source Code of Two Gemini 4 AI Models - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SMEdDbFRvaFlVZEZqSjlrOFJva2p2X3cxMWdVQ3hMb29ucnZuLV9yaWkzamR0WjZHbVdtOHA5Z1cwWTA0eVF2cXNDbWhDZWNUYmI5UUVDZ2tVN0puY05JazZqR0FYbE1kSURRZWRfbWRKUQ?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-30T11:34:36.000Z",
+      "snippet": "Google Cyberattack: Hackers Reportedly Steal Source Code of Two Gemini 4 AI Models &nbsp;&nbsp; LiveChennai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

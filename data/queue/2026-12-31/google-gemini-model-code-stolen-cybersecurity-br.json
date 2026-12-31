@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-gemini-model-code-stolen-cybersecurity-breach-global-2026-12-29",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Gemini AI Model Code Stolen in Cybersecurity Breach - Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjFrT25oT3hjLUpNWEI4dHhPbHVxd3B2akZ0RjE1RmJodEtBOGxkR290LTZiZTRwSEN1cFJjVjlIYXVMY3dFbThHUVF5a0tnc0wxVldlTFc2MVZSajF1Y1FCT1c0Q2xjYkpEVGZRXzM0VmtaeXEtemtmYlRVdXpXMV9HSWxyaVlUWGE3TFJHWmpyQ0lHM2p5LUxOc3Y?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-29T20:33:15.000Z",
+      "snippet": "Google Gemini AI Model Code Stolen in Cybersecurity Breach &nbsp;&nbsp; Global Banking & Finance Review",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

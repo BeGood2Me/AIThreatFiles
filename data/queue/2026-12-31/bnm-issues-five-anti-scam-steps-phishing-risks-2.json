@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "bnm-issues-five-anti-scam-steps-phishing-risks-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "BNM issues five anti-scam steps as AI and phishing risks grow - The Star",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXhUd18xb0Z1OG1wVDhLZFNCcHZTS2doNzhFV1FoMVpGOWJJUlBSS3JUNEpLUW9FZTNBVzNuSVJlSjNLSGUwMjV4dHNSYlpyRFZqTXd0QlluUkpGZ3BYSTN3c21WTVJ5bzNpcE9tclhaZ0d4cXd3dFlhN1JRNEZLMzh4RkQ0NUpHYmFldG11aW1zRTlQc0cwU05WUlRxY24tVV9pLTdYVXRDbnBMdmVCdw?oc=5",
+      "source": "Google News: AI phishing (AU)",
+      "publishedAt": "2026-12-31T07:52:00.000Z",
+      "snippet": "BNM issues five anti-scam steps as AI and phishing risks grow &nbsp;&nbsp; The Star",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

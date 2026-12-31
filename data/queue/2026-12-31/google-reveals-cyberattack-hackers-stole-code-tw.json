@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-reveals-cyberattack-hackers-stole-code-two-gemini-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T16:43:42.000Z",
+      "snippet": "Google reveals AI cyberattack: Hackers stole code from two Gemini models in December breach &nbsp;&nbsp; The American Bazaar",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

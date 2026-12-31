@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "microsoft-chief-predicts-cyberattack-critical-infrastructure-rogue-scare-2026-12",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Microsoft AI chief predicts cyberattack on critical infrastructure, rogue AI scare in 2027 - Geo News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPODFpQWZYR1U5UVRSbElndUFFcWlDcXdraGExVFlUSkNBdmdIZVU4QURuMXRIQnR1b0U3bFh2MUpoUFQ4OENKWGxKNldWR1ZjMmpqOTdXNDRRSzVvb2VObERWNUF1aWZtZlRfQ29LVmszSmFCT2pfY19mZUxsVVZDZ2JUdGREcFFiLXBjT1pVazRLOFdlSndaTlp6UlB3c1ktekVOemhrZUpZNVJmWkVfZE9lVWg1X3BsSjBUS0tmVQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T20:18:00.000Z",
+      "snippet": "Microsoft AI chief predicts cyberattack on critical infrastructure, rogue AI scare in 2027 &nbsp;&nbsp; Geo News",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

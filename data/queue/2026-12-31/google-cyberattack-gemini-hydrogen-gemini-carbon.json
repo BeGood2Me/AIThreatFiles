@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-cyberattack-gemini-hydrogen-gemini-carbon-code-stolen-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXB5WU1iOTlTSW5wMUREN1Z4ODVjMmJiV1JzUEk4LW9vTUZVYUV6dFl4Tkh6Z2I4LWc4Rl8xdzNTWnRmeDdYZmlKTUgwdWlGR1hkMjBubHJsQ2FUcFM2ZV9tNnphcEJFOUR0ajJySXhVeDlMR1Q3ZWtlbUhxdU9hdF9KazlNb0wwbGZVRHlTdGJfc211eU9vbG5GaFk5bjJubExHOXczdHA5WHFIS0o4LTZnQmUtajZLMS1qME1IX2lwLW9Dc2w4LVRJaVNJU1I4OHFtNlpzaHNyZllmRWZqMXE2WGFOYUxxR04w0gHwAUFVX3lxTE5BdHBYTTB4eDJib3c3VTZ0Si1mMkxvR0t3bUFtR1dzbkE5bXFzT1lNMXhubE5MRFRjT3MzeDA0MWRhdGtlM1VVODlCSFNFMF9MNF9SNTVDMXJWMlc4aHo3Q1hITTExU042VWlYXzNGbmpNdzhUUmxjSzdFdUlkR1JhbHljMnVNRHFfOHpsRUhETVFsNzlEbkEzLXd5ZnN4b0VORGhjV2M3MDJseHQtRllPeDBXLVJrVEQ2X21UME5pYzdsY1M3VTVUeENhR0ozaGZvTVdWRC02cjhZRUl4SkhLdVBDbWhQZmVPMVJBZnFvQw?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T14:10:41.000Z",
+      "snippet": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed? &nbsp;&nbsp; Livemint",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

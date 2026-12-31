@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "security-pivot-2027-anthropic-blocks-attack-suleyman-warns-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Security Pivot 2027: Anthropic Blocks Attack, Suleyman Warns on Agents, Huawei Hits 50B + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByd2tMNzhqQUNjRUpHQ29uZUU0eDExY1dTYzFYY1VnMGp0ZmoxLUJqZ3dtUkhqOWJSR3hv?oc=5",
+      "source": "Google News: AI attack power grid (GB)",
+      "publishedAt": "2026-12-31T10:47:24.000Z",
+      "snippet": "AI Security Pivot 2027: Anthropic Blocks Attack, Suleyman Warns on Agents, Huawei Hits 50B + Video &nbsp;&nbsp; Howl.Link",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-confirms-cyberattack-targeting-gemini-models-business-insurance-2026-12-3",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google confirms cyberattack targeting Gemini AI models - Business Insurance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWRTbVNiQjdhUFhzN19FTzd2LWZkLWx4SEkxTUFWaUkzUEcxRm5kcEZ0cTU3SFZRdkVMeHphM3pVSzdhSWtmQkFJWHY1WW1NUDVjSDNOcmtKS0VDbS1XWkR0STEyZk1adFB2SWk5Zzg0WFIxS0lVc0lMNkM4WGFab3ViRTNETDF5dnVpcWlvNk5tb2M?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T14:35:22.000Z",
+      "snippet": "Google confirms cyberattack targeting Gemini AI models &nbsp;&nbsp; Business Insurance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

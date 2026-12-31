@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "powered-cyberattack-hits-spain-rfef-licence-platform-daily-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-powered cyberattack hits Spain's RFEF licence platform | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUtWVlBYaWZOb3lwbGhNTXo0Y1oyNzdsMDJscnN0TXZaeUZxek1rcXRVbm9pRkFESEJweGdYc3QydTVTVFRNM2lZUWtySDJDQzAxZ3dTYlBlMzNmQ3dXbDdsVzNHMWpCNUpKUWw2TEJQbmdxazdJaXY1dDNNOG91VXNYNVZOeHZSRE9pRXNPckd0NnBja2JqRW4yWEcyVGtX0gGmAUFVX3lxTE9zQ0xsSFZqb21IQ0lZUEllM0FjWG9maDVZbzNCejlMYWllcHhFY1BEOFJzeTZoOG5iN0tkXy0zbmFPYUEzdGZ3Wk9ZbFVzMUpTNTRTemJoWHZlVHVoNGNDTnlocFpibGxvMEVndVJUc3lUTFRGMk4tMWhlbE1xTmZGQnF5WkFWYUN6U19BcW5QNmlSX0dwYURqb3ByLXVwV3FLbnhUVGc?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T12:08:16.000Z",
+      "snippet": "AI-powered cyberattack hits Spain's RFEF licence platform | Daily Sabah &nbsp;&nbsp; Daily Sabah",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

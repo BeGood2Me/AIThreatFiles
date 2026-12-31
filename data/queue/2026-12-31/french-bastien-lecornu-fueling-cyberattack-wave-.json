@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "french-bastien-lecornu-fueling-cyberattack-wave-quartz-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "French PM Sébastien Lecornu says AI is fueling cyberattack wave - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TRjUzbXpIbjNqZFF0Zlp1SXA4UzdmUVZDVjU5ci1PV0I0T2p2azdheHBEWUhBVTA4NG12blJNRmxCcDVkMno3RTJWNm0zZHVQemktLXZPWHVHdGpEenRsUDV3cThFNFk5OFNmYzRHRFpWNmE1emstcHRJcw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T15:22:11.000Z",
+      "snippet": "French PM Sébastien Lecornu says AI is fueling cyberattack wave &nbsp;&nbsp; Quartz",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

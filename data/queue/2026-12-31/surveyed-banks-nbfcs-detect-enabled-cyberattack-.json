@@ -1,0 +1,36 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "surveyed-banks-nbfcs-detect-enabled-cyberattack-attempts-rbi-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "70% Of Surveyed Banks, NBFCs Detect AI-Enabled Cyberattack Attempts: RBI - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEQ0RjJTQTFfd3JtLTNvODBIRU0wVnpRVDlxcWdneE1lNndaQWJfNjVzck1JWXVVSzkwNU9xa1daZldTNnAwRVQwMC1GMHRla1FjWU1Rc1Z0RnlWWEk1ZlJGbnRBWW5OQ1dvWEJWZDdqaDAtRlFVNVdKUlFDenVFLW9kb0I4UV8wU2ZtZXJ5eXdibGUzM0JteVpKd0RYLXpnbjY1WWdpZldPNl9hc3FLMWI4Zw?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T23:30:05.000Z",
+      "snippet": "70% Of Surveyed Banks, NBFCs Detect AI-Enabled Cyberattack Attempts: RBI &nbsp;&nbsp; BW Businessworld",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report - Magzter",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU0FuVUxmMTB0REVxX0tqOFdPcUZqaHM0cjZuZ3FHcmZGRjcxRU1UNGNySUxtbkFDYy1DN2FzMzRFbDJiX3plLVRZRU0yU054OVh3OGp2OUFzLWJ1RktOdktNWl9XeWktcjJoN3NtdDVxQmhDZnZmTkNuVmJZQUJnUkxiUmFWV2RPTTZ1a2ZNRDBCTDRneDdweF9JN1JDdWlxNVk2bEZfT0x1NWYxaEp4VXNFOWNXc2prVE9DRzMyUXZtWkdfYk56b2xiN05HOVRxdkI1c000eGswb3pqTVdj?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T23:04:57.000Z",
+      "snippet": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report &nbsp;&nbsp; Magzter",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "Nearly 7 in 10 banks, NBFCs encounter AI-enabled cyberattack attempts: RBI survey - The Statesman",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTg5Q3JtN3Rqa0I5SE54NFdtd0w5UjB6dFhFenkxanZPZVlfcHVJX1BzMjAtRTNfcFpYLWd2ZjhMX1NNLVdvc2dlSHY2R0dLUFplUDZVd29QaDhURlZlRUtFcmtqX1lpelRBaFd5eHJRcDZmdElxbEJkbjZObmh3eldLWWxIeVpDcGNuWm1Za2RKZWxoWmUtNmRGV1JQek5rTENUVGRmc2xnNXhVdzNkdWMtTUM4NUQxQ3VOVENnbkZQYTV0MVhSOW9B0gHPAUFVX3lxTFB5N1ZqdURwTGoyQThaTUsybzVES0tzZzF0WC1LaC1XdzdBQzJFTVV5TDBJVElabWxtLTdGUnpsSE5FY3NqNERwM2FSb21rYTZ0X05Na2lKMVRTWjFLenBDV09Sd1o5N3BDX21ucU55YjFqcGJBY050OXNxcmtFa0c0RlVzLTdrM1VqLXowYmdZbTJzcTRWdF8yZUFLbDVERkYtSjNUUFRuT3p0SWZvNDlZbDM4XzJqQURrZ2psWGtweXhJV0VlNDQycGFWaVNQMA?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-30T13:27:00.000Z",
+      "snippet": "Nearly 7 in 10 banks, NBFCs encounter AI-enabled cyberattack attempts: RBI survey &nbsp;&nbsp; The Statesman",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

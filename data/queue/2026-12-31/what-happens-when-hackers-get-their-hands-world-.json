@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "what-happens-when-hackers-get-their-hands-world-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "What Happens When Hackers Get Their Hands On The World's Leading AI Models? Google's Gemini Breach Raises That Question. - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSW12QUlUUVdmbUFNZUhyeTJVV2h4ZDhSUFBsM0F0ZVhuVTRKVTRxaHFCMUtaUjN5OUJZSjJYdlVHSGtXR21MWEhkWEhVZGtFUkxtRTB4VU96eVRoZEVGTURRRVE1TTRaVjJGdEozWTNvb2ZCTWpJQmtsUFRFTmR5b3Q5VnNITGhM?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T12:53:01.000Z",
+      "snippet": "What Happens When Hackers Get Their Hands On The World's Leading AI Models? Google's Gemini Breach Raises That Question. &nbsp;&nbsp; International Business Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

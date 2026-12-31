@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "orlando-health-confirms-driven-hack-tied-artex-tool-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health confirms AI-driven hack tied to Artex tool, nears full EHR restoration - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3pYd0JtUThZdFl6Rk9wOVlVdk1mN2tEa1NiXzh2akpYOXA3clZxREIxM2dRcGFfWVpYT0NyWGU0NFRTaGFiQld6NzZ6ZEc0b2lzdExSZEtrVE1zMnpwSWlQOVRyZ0QyNmFHMEt2YzgzVE9mLXZYTFZKUUF4X2ZyV2h4OGx6czEtUWpTcU9DY3pWR3BoRnUyd1JTRHUzTkZhRDNF?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T22:12:22.000Z",
+      "snippet": "Orlando Health confirms AI-driven hack tied to Artex tool, nears full EHR restoration &nbsp;&nbsp; CEO Economy",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

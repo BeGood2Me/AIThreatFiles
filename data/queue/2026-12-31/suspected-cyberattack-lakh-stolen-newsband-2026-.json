@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "suspected-cyberattack-lakh-stolen-newsband-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Suspected AI cyberattack, Rs 6 lakh stolen - Newsband",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3hwTTgxTTFnWFFLM05pYmxCOHVRWVdVYlhnTFRRc2pyZXJzYWtDY0szV3gzRlljUi1NZWtkV3RQMGNPRENrYU9OTEFBUTdBUmpMbHN1ekpiVjFETTdpazVxQnlFU0lhcEtWMDg4bGlTa3BNNmlRYkZGV0RtS1BRYlVMM1pXSU0?oc=5",
+      "source": "Google News: AI cyberattack (IN)",
+      "publishedAt": "2026-12-31T11:14:34.000Z",
+      "snippet": "Suspected AI cyberattack, Rs 6 lakh stolen &nbsp;&nbsp; Newsband",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

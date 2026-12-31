@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "deepfake-voice-fraud-contact-centers-voice-trust-collapse-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Deepfake Voice Fraud in Contact Centers: The Voice Trust Collapse - CX Today",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1V3czRvN3hFS0llUkhhcnVIeENlVndJY0JMR21SRUJHOUhLVEQ5TnBGUkZzSV9idGYxNFd4UkpJcG96T3Jkb2ZrV1plb3lmdzBoSjJIM1RmT1NrLTRlalJPN2dLTlgxSVR0QXgwZFdmYjh3aGFzd2tsQnlkZjVXR2ZxeFJieW1FSFB2UQ?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2026-12-31T06:53:10.000Z",
+      "snippet": "Deepfake Voice Fraud in Contact Centers: The Voice Trust Collapse &nbsp;&nbsp; CX Today",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

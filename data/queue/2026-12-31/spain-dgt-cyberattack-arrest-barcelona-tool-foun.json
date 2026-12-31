@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "spain-dgt-cyberattack-arrest-barcelona-tool-found-explainx-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Spain DGT Cyberattack: Arrest in Barcelona, AI Tool Found - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTE0T3oxcVRUeEw2NDZZcjF5Q0dLeXRSNGVPd1lST2lnejBHWWpMS0JVR01xSThnek9FSzRpMUd2Y3YxNERaenQ3VVRJbjVnNFBRS0x4TlVKRVB4VE1hQXUwUHBlMFg1eWpJaDdNV21DWjlBZkZmTENXMG5JeVFzdURjZzUxOGlSck9DY3c3eVItRXp4RDZuQkpQNTNPWm1nUVBWTzM4aw?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "snippet": "Spain DGT Cyberattack: Arrest in Barcelona, AI Tool Found &nbsp;&nbsp; explainx.ai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

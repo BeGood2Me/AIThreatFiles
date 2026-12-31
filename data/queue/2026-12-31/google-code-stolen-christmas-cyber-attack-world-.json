@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-code-stolen-christmas-cyber-attack-world-news-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says AI code stolen in Christmas cyber attack - WORLD News Group",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXZhWHh6aUFfVUtIemlfQ2Rsa2ZVVW1Oc2E2cWtnTy1oZkpYQl9VZXgxM3FPNlFjbnVzNTJsaXRZMkVUZE10VmxRbXF6U05xRUZncHBmZkUybzUxaWtEOVVmbVhEZkItbktUaFJDRUVXcm1valNBSlRMaXBJLVU5ZnozNDE5ZXNqLVRBZQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T16:56:00.000Z",
+      "snippet": "Google says AI code stolen in Christmas cyber attack &nbsp;&nbsp; WORLD News Group",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

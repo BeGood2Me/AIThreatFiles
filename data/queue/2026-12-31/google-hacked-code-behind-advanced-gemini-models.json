@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-hacked-code-behind-advanced-gemini-models-stolen-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google hacked: Code behind advanced Gemini AI models stolen in Christmas cyberattack - The News International",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZHNVeHVTcWVuZUt0WWVPTHZSRWtlY19ObWdqTjl0S29hVkJOc0RYcm00cUllTVBPdk9YRmNkdTF3aFUxYjQwYTdEdi1BeTEwTV8xY3dMZVJSRDFXVEF5OGVKdDR3ZllsUTZiM01JekxYc05OM2Qya09BUUpOQTRhaHY5RkgwQnpwOFpQWnVRU0RMbXg2RXRBdnNDcmFfay0wdEFibHVIRnV2dXhCdUNNR3llUjJic3lieDFYVUNZeS1jbVHSAb8BQVVfeXFMTkhnZjlLU1BTR240NmtvZHZCRi12bngwMnNqMWU3aGJPbzA5SlFUOFZCWFZKYy1ubFQ0OERRWnhMaV9DSWVURXROUC1FZTkybGkyeENvUnFURzI1akY4R3FhY1BZSlExdzBzRUdxZUNlUkMyaWp2UEE1R2t0c2V6LUE4VjlPalQ0b0ZPdWJyb1NLbzZDeXUtcWl5aGhBbjZJV0hOX0otZThaczRrTjhwZGNKYnp4SHJlQzRjNmVlaE0?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T15:06:00.000Z",
+      "snippet": "Google hacked: Code behind advanced Gemini AI models stolen in Christmas cyberattack &nbsp;&nbsp; The News International",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

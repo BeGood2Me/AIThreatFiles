@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "spain-arrests-year-old-attack-dgt-shattered-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Spain Arrests 21-Year-Old Over AI Attack on DGT - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEpGY2FqRFZnX2lrbGZONTdWRkRxYWZ4VFEzaGh0aVlZSGFrYUNTTTBRZ2ZHdWVKa0cxQVRNZV9xVGVhRXc4b1Y5T09Pby1QdThVNXJNQTU5cFJYSmR5Z25fUS1KWkNieVNyT0R3eW5sak9FNGRxS0ptSXlKTFlISEx1WWE3N0RudGJjTmRKeUdCOEVTaFE?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-30T16:50:42.000Z",
+      "snippet": "Spain Arrests 21-Year-Old Over AI Attack on DGT &nbsp;&nbsp; shattered.io",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

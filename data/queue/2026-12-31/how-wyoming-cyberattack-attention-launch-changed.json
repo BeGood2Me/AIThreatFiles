@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "how-wyoming-cyberattack-attention-launch-changed-case-fortinet-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcENHamVDcmhUS2FIZWVRdmREOXBIOG9rZnI2SDNZWDdQaGlONGlBQVA2RHR1cGw4eElodDVXanptV0xtUGJwY3RvdVczSWtVaklOWUdCUHZpX2twWjVkYlJRVTRyeUlDTHhYUWV1UUJ0TEZyam9lcTlxSGVlZVZ3N1RZbXc4akFlanFJX3VKdnpLQTdJa2ZUcUVLYXE4ZnU1eGx1alBn?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T00:24:10.000Z",
+      "snippet": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock &nbsp;&nbsp; Yahoo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

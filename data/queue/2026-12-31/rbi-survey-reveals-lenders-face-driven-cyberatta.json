@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "rbi-survey-reveals-lenders-face-driven-cyberattacks-deepfake-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "RBI Survey Reveals 70% of Lenders Face AI-Driven Cyberattacks as Deepfake Fraud Hits Banks - varindia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNEtNVHFtSzlDaDFSelhpX1UtOTY0ZUxHeVppS1pncjV3dGtCYXNyV3U2VlZMUmVtbUdEc240SExDQ2M4MnVDcnRRZW5xZWFIeF84eXY1WElZbkFueDU3czdpYWV2d05sdkhGYnBKZXBvQUFaX2xNWVQ1MkoyVFFneC0zcG1hZThLaEltbkFxSkNzTzJIVzlIeUlRS2tnYWpFZUdYQnVzRG5JUFFYTkpRTXotcWx0WUg4VE1r?oc=5",
+      "source": "Google News: deepfake fraud company (US)",
+      "publishedAt": "2026-12-31T07:16:47.000Z",
+      "snippet": "RBI Survey Reveals 70% of Lenders Face AI-Driven Cyberattacks as Deepfake Fraud Hits Banks &nbsp;&nbsp; varindia",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

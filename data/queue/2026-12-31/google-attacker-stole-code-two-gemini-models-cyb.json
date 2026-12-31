@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-attacker-stole-code-two-gemini-models-cyberattack-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says attacker stole code from two Gemini AI models in cyberattack - The Malaysian Reserve",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVDVaUDJMSUs0Qi1EZDltSTB5NHJ0XzZsR1FaTzFqbUxacV9zVVV2bU80Q3JMekRacEFuYV9CNFhIMmhYS3BFVjJhMElodTVab2M3QWk4Y2tsekxwQmdwU2tFVWsyS1hVdzJlMnQzNVNrX29xTGlTT0ZfSVJCaGF4OF9EVEx3cnJiMlNQVWJXbmFRYlRDaXpJc2oteVU3NVZvV1pSQVAxNHdacldfa0lHcVQtWUIyX28?oc=5",
+      "source": "Google News: AI cyberattack (SG)",
+      "publishedAt": "2026-12-30T05:17:30.000Z",
+      "snippet": "Google says attacker stole code from two Gemini AI models in cyberattack &nbsp;&nbsp; The Malaysian Reserve",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

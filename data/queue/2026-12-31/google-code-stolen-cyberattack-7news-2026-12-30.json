@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "google-code-stolen-cyberattack-7news-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google AI code stolen in cyberattack - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlhXMHE5OHlsZWR5ZlVpQmFSNnJWVTBHeTluMGItSm5ucjFaOGJwanBwSmI0QVVsZElzcWMweUU5TWNEZVlqRWRUV0JLM0hfdWZEaHFXQk92ZVFUQ2UtSVc3NEozWVQ3eEM3cmVmWHV3Qm1mX2s4dk90TWFvZWU2SDhLbVo5MW5EclkxdGh3?oc=5",
+      "source": "Google News: AI cyberattack (AU)",
+      "publishedAt": "2026-12-30T19:15:04.000Z",
+      "snippet": "Google AI code stolen in cyberattack &nbsp;&nbsp; 7NEWS",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

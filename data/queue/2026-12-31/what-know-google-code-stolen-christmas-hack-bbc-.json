@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "what-know-google-code-stolen-christmas-hack-bbc-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "What we know after Google AI code stolen in Christmas hack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MklHMXgxU3NVd0p0aWp5Tnk5YkpDVW95dklaSlU1ckw2RjJtQVZuMmxRQkp5UGlabTltREpWYnIwRjMyNUpSeV9EWnZ2QW1Sb0JhUVVxWkg?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T13:55:08.000Z",
+      "snippet": "What we know after Google AI code stolen in Christmas hack &nbsp;&nbsp; BBC",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

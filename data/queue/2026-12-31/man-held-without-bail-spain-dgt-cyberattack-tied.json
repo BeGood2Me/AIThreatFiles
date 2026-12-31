@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "man-held-without-bail-spain-dgt-cyberattack-tied-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Man, 21, held without bail in Spain over DGT cyberattack tied to AI - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVhGUTdVdVFrMm13d2dhZXpoa1oxTDZ3Z3J6S2NGcUx0SlZScDliTzNIRmJZT3Yzb1JKOTB4NGN2cVVaNVVsOHJleGJteWdHbTl1SFZTLWJvSUMxQWF0TVFIYjM5WjhuVVZ5Z21FNWJraDZ1ck1ZbzY4ekpIdXJaNkxoNm1DWXRXQ0sw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-30T23:19:46.000Z",
+      "snippet": "Man, 21, held without bail in Spain over DGT cyberattack tied to AI &nbsp;&nbsp; The Next Web",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

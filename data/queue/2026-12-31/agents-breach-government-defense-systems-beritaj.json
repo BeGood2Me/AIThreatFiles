@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2026-12-31T13:31:21.544Z",
+  "eventKey": "agents-breach-government-defense-systems-beritajejaring-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Agents Breach US Government and Defense Systems - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96X29vM1BEQVVUZ0pmdUg2TUFFVHFaellXRW10R3pxZERxWEo2b09sSm0xQjVxY09CcWxUb3FNa2ZLcl9lLUs4ZV9PLUlnNS1DRl9JSnpkWkJlX1FqNEd3dFlINmd5TzJiLUxjU1VMT1dXNGc?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2026-12-30T04:48:17.000Z",
+      "snippet": "AI Agents Breach US Government and Defense Systems &nbsp;&nbsp; BeritaJejaring.co.id",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
