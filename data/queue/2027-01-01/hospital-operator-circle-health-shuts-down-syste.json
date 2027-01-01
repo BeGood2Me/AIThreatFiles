@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "hospital-operator-circle-health-shuts-down-systems-cyberattack-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "UK hospital operator Circle Health shuts down IT systems after cyberattack - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1F1ZU81QVVIMmllYlJ6dEhfS2lUQVY5aWJReW1BNk9Qa3NpZVhYOHNnbnRkVnR3dUVkOVJxcFF2N3dMLUZ5Z0xKRVQ5aEdXLW5NZGYySmVzYTlSYzM0ZHBlUThhS1ZDSHphZFdYZGc1aVdWRUlzNGFEZzkteEhLa1VTbXRnVDdfSlNlNXpBOWZlNE1FOTF6ZExEZ2ZvLTdydGo3dEczZ2syOFoxTVE?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2027-01-01T06:35:58.000Z",
+      "snippet": "UK hospital operator Circle Health shuts down IT systems after cyberattack &nbsp;&nbsp; MLQ.ai",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

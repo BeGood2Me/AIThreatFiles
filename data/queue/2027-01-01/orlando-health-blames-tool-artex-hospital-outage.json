@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "orlando-health-blames-tool-artex-hospital-outage-spyware-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando Health blames AI tool Artex for hospital outage - 2-Spyware",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBReDZQMmpmNXNHWmRUU2JuTWZUOVFzem40QmxvX0FLV09LV1U1UmZ0WUROaXg5ZHE1OEcyb3VLQWZ0R1lzLTlENW5xQ2NQNkthZ3lZM0pfNXQ1bDJRZHJYWWQxd0Q3bjNFVzFvNjZLc29ETHdyTnVoLUFIaUY?oc=5",
+      "source": "Google News: AI scam (IE)",
+      "publishedAt": "2026-12-31T21:03:06.000Z",
+      "snippet": "Orlando Health blames AI tool Artex for hospital outage &nbsp;&nbsp; 2-Spyware",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

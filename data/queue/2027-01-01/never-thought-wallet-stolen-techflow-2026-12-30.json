@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "never-thought-wallet-stolen-techflow-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Never thought I'd have my wallet stolen by AI - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95aGE4VFJLZlNxTVVSVzNaLXhGUWdDNFA1cXIwb1EyVHVldDlNMGNqQzVPa3pESXZoSW1ueHRjTEpRLWhNUnFaaFk2eW9SVzFyUF9keDZETl9COEhr?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-30T22:22:39.000Z",
+      "snippet": "Never thought I'd have my wallet stolen by AI &nbsp;&nbsp; 深潮TechFlow",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

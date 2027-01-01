@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "attack-frameworks-accelerate-familiar-attack-paths-bankinfosecurity-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Attack Frameworks Accelerate Familiar Attack Paths - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHZ4Sk5FT1JSRUJGcEtJM19lSm9NMEd4TWQxZ1VKNlBVUzJPaHNteVhWcU5tQVpkT3ZxaENVQzRYRldMc1hpUjM5RXFJTmpFS0Z1V3RGR1pCTjZ5OUZmUWNfZDFWaWdGbEhodVZ4MDVUR0N6dU5DTEdxcEVhYmlJZDJEQlNld0FFbzNYUEFmTWFBb3h1SURqWFRB?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-31T15:37:19.000Z",
+      "snippet": "AI Attack Frameworks Accelerate Familiar Attack Paths &nbsp;&nbsp; BankInfoSecurity",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

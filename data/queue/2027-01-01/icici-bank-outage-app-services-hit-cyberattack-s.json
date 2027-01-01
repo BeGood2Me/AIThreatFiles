@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "icici-bank-outage-app-services-hit-cyberattack-suspected-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected. What We Know - The Daily Jagran",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ084djJneWdYeUpmZWFXREVNd085VG9wTlVQemtMb051a2lxY0dPN0QwQ21qV09vdGNISXZSQmNrQUVOaW10UFJia1JpYjJxZ2I0U1MwQ083ZzNLY0FTZ3dkTFo0OFRsT0hNc183ODZBRE5IdVY5RHVBYy16dGZPTk1iWFNEVmhocVBoY3VsUGRoaXN3TGV1RkV5eUI0b3hsZjRieWVNOEx2U2ZzcVRDVFBWVzJwdm9jdTZHbUctUVJHVHFXN0HSAcwBQVVfeXFMTkZGUTRlYVd6QlpSNzdCQzBLeVRONlljb1lkQ3VWSG5sbmlwWUVST2VVV3BIeXR6MDBSRlZLWHdqRW5LeWRfX3VEU1hIbXFsZXc5SnFDeXg3a2VNek9QRDRULVQ0eWJsQlJVNEx0VHc5Um5FNGp5OVFDMm5oUFEzMDRoX1VXeTJPcDE1NEhvYjdGR2wtaVJyRzhIemxrSmFaWUY2Z1B0c1FibzdTSW9NemFjaTFpT0JnNDM0ck5JbDZvbS1VRVlTMkZ0UjF4?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-31T11:45:00.000Z",
+      "snippet": "ICICI Bank Outage: App Services Hit, Cyberattack Suspected. What We Know &nbsp;&nbsp; The Daily Jagran",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

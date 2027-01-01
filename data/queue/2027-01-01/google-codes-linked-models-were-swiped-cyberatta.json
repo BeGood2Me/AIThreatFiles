@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "google-codes-linked-models-were-swiped-cyberattack-toronto-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says codes linked to AI models were swiped in cyberattack - Toronto Sun",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWFDZUFSZEJIZUJqNXVQUkF2Ym01N1BRY09YeFMzYktaTldQcXhnQjhDNWRFVG5wcDlKc0hKTzUtbGdoRWVRd2FOLWM1TDhlQXpOYU8zcndpT25vU2k1MU1WbnVyWThpemVtd3pfU1hVNFpCNG9nczZYZ25wSDF4NzFUR002RzBUcXJPVGhKTUVRQi01MUE?oc=5",
+      "source": "Google News: AI cyberattack (CA)",
+      "publishedAt": "2026-12-30T16:54:47.000Z",
+      "snippet": "Google says codes linked to AI models were swiped in cyberattack &nbsp;&nbsp; Toronto Sun",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "microsoft-suleiman-forecasts-driven-infrastructure-attack-global-intelligence-20",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Microsoft's Suleiman Forecasts AI-Driven Infrastructure Attack and Global Intelligence Pause by 2027 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5UWJ3SGF3SzJGRzNrZDkzNDZfcm9OLXdqOGVPbTFsT3BwdHp2ZkhaVFlTZldROE81dmtuWTlQaENPLXNWaDhmMnAySGhOS3VySHBoUXZhUi1jczg?oc=5",
+      "source": "Google News: AI-powered attack (US)",
+      "publishedAt": "2026-12-30T18:08:00.000Z",
+      "snippet": "Microsoft's Suleiman Forecasts AI-Driven Infrastructure Attack and Global Intelligence Pause by 2027 &nbsp;&nbsp; BigGo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

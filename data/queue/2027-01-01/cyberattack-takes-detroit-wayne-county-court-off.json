@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "cyberattack-takes-detroit-wayne-county-court-offline-trials-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Cyberattack takes Detroit's Wayne County court offline, trials delayed - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ21iOGdXb2JMYXo3VEFXMkJmbkg0bzdJMFM4ZUpZWkNJSkM0UkxKYkN0MGFTdFVFdDJzajlob0xUOUxpV1BhT1lBYmtiWnJPdFpQejZDNDUyUlA2NlhGdEdHZWMtU2syZFpaeTFNRWxTb2s2NnpYSmNmTGJCLXpTdV9VUW92LUUzVkVjVS1va0s0Yzg?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-31T23:25:54.000Z",
+      "snippet": "Cyberattack takes Detroit's Wayne County court offline, trials delayed &nbsp;&nbsp; MLQ.ai",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

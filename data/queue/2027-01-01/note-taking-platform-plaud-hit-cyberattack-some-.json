@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "note-taking-platform-plaud-hit-cyberattack-some-users-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI Note-Taking Platform Plaud Hit by Cyberattack; Some Users' Recordings, Transcripts & AI Summaries Accessed - Goody Feed",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGdXdkxWSTF5ZlczaG1uUmhseHJqYnpmYTNmWDg4V3Q1UDU5WmVLYmtQS3B6clI1Q0JNRlQ1RGs1cXJzUFJ5Y1FMdjdFUkxfWVVNUE1zaWVVTWdiLWFVcHRiZHBteVZCcGxmTlY2VktzVHc3VlItUHVwekI3Mll0bHlxTjJBWWNLZzZPN0VoT0xmSFdzWjAyV3FHZU90X01iOGdTdE9sVmJRd2dEY0d0cUs1alhuQ29vckpTUmh1REVTN1pIV2c?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T08:12:52.000Z",
+      "snippet": "AI Note-Taking Platform Plaud Hit by Cyberattack; Some Users' Recordings, Transcripts & AI Summaries Accessed &nbsp;&nbsp; Goody Feed",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

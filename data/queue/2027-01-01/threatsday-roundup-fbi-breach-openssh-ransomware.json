@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "threatsday-roundup-fbi-breach-openssh-ransomware-more-news-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ThreatsDay Roundup: FBI Breach, OpenSSH 10.7, AI Ransomware and More - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS0tFTUNWMUM1aUNFdkRNQnluRmlqUDVnc1lvT3R2YWxrenlYQUhzMV9pZEQ3WWVlcWp4QkVLX0dDZUZBNmwyTG43VEhidmN1LXJ0bjNyUTRza2RqdC1QTUVlU3VmRGFwZDlZTWlRTHl6UFpHTGJIcjdscVdhaWJUNWJqSDFzMUhESllkNWJVZEdKNUpDbTBLcHl3?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2027-01-01T03:02:08.000Z",
+      "snippet": "ThreatsDay Roundup: FBI Breach, OpenSSH 10.7, AI Ransomware and More &nbsp;&nbsp; news.lavx.hu",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

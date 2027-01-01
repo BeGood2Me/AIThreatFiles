@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "google-confirms-cyberattack-led-theft-gemini-model-code-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Confirms Cyberattack Led to Theft of Gemini 4 AI Model Code - RED FM Canada",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3J1Ny01S01fZEsxRWtMOUxOY2dqdWUyQnBIMFl2d3d3STkwdXlsT1JhMVd6czFiYjEtSE00ZzhqRG5oaFdkcFR5MXdlcEFOTDQ3Wk96X3dtWXJZcEZHOTZfa1RES1BEY2N0V28teXJMbW1aYjY4d1ZNUGxpaEJQMkJjMUFMTWxXcDdCbWNKVklfX09WWVdXdzRUMU44U3RjWWRySmc0bXhoMEd1bEZ5cg?oc=5",
+      "source": "Google News: AI cyberattack (CA)",
+      "publishedAt": "2026-12-30T17:06:13.000Z",
+      "snippet": "Google Confirms Cyberattack Led to Theft of Gemini 4 AI Model Code &nbsp;&nbsp; RED FM Canada",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

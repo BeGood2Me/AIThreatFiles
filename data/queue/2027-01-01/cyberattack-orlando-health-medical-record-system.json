@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "cyberattack-orlando-health-medical-record-system-moves-toward-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery - WUSF",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T15:18:00.000Z",
+      "snippet": "After AI cyberattack, Orlando Health's medical record system moves toward recovery &nbsp;&nbsp; WUSF",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

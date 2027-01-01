@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "microsoft-chief-warns-agents-could-run-their-own-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Microsoft AI Chief Warns AI Agents Could Run Their Own Companies and Become Harder to Shut Down in 2027 - www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTJCUUlOVGVHOTJYaFVtUy1FalRndzhzbmVKakY1blhRMlR5NEk1Zm5MMTFWNGNIVFZIVXJnMDh5V050NmVHeTZiaHJyV2UxV0ZhRnlnUWRqS29hZzdZLXhHaHpRTTBOSWRoT08wUGk4TWRHc1pseG9uNXVTUTczR0xMeUx0SE0?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T12:21:50.000Z",
+      "snippet": "Microsoft AI Chief Warns AI Agents Could Run Their Own Companies and Become Harder to Shut Down in 2027 &nbsp;&nbsp; www.techtimes.co.uk",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

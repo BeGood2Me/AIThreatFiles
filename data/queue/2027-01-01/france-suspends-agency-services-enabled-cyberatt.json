@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "france-suspends-agency-services-enabled-cyberattack-briefs-finance-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "France Suspends ID Agency Services After AI-enabled Cyberattack - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWRVTlNzVll6bUhHeTNHZ25BSW1qMFVGcTF4clpndTFOMXhZalNqNFdhUXE1ZGZDQlZNc2YzYjYxRTlYOWpIWi1aejlWVTlqczh6REJRY2RSbTRrekxWNnZDQjhkVVVYMHFBVVJNRU40WmVJYmhLWXFwMjV0VFZtUWQ4NTE4YlJXcGRaQ1VlZ1pLQQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T22:22:00.000Z",
+      "snippet": "France Suspends ID Agency Services After AI-enabled Cyberattack &nbsp;&nbsp; Briefs Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

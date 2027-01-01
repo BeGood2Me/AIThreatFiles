@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "france-lecornu-warns-website-shutdowns-blames-attack-wave-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "France's Lecornu warns of website shutdowns and blames AI for attack wave - Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmtrQ3FLTVhyNDlSdnR4T1lvMmcwTUF0RUFGTXA4dVVLTEpKSDB2cTlFSXJ3dElrYlZZcE5kMzBaM09WSWN6MUVTRFlnOGk3X2dwUDFDR3Qwd0U2UFFsYkJxLXBNY205alVEaG9pYVhLZ1BmbHpRT2hMQzJac0xUN29wTE8wQktLUG9nSkpEV2pvczc1NGozdDE1WGNWM0pSaWc?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-30T14:35:09.000Z",
+      "snippet": "France's Lecornu warns of website shutdowns and blames AI for attack wave &nbsp;&nbsp; Startup Fortune",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

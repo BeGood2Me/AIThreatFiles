@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "singapore-under-cyberattack-healthcare-sector-among-key-targets-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Singapore under cyberattack, healthcare sector among key targets - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWlleFlZZVZoc3Z2SUlQTVN1OWljR1V0NWdhMzdyZzdMa1M0dmZLRHE2a2J1dzhWTlUzN0xPQU5obXhGOGFxMUlGWmNJekdMSmd3NnRPSndpQm1zMjZ6MDBrMVVtb01kVFQySWFIT25TaFRwbVhDTXhUX1IwS2tFSHlYZWN1eDhvc3ZjYjFkODZ2UF9CLWtXNHlYN2tnM2pBa0xZZEo1WldHZHg5MXc?oc=5",
+      "source": "Google News: AI cyberattack (AU)",
+      "publishedAt": "2026-12-31T11:25:36.000Z",
+      "snippet": "Singapore under cyberattack, healthcare sector among key targets &nbsp;&nbsp; Anadolu Ajansı",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

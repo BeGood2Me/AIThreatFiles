@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "italian-bank-provider-cse-shuts-down-digital-channels-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Italian bank IT provider CSE shuts down digital channels for four days after AI-powered cyberattack - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RRk42c0oxd1RXamxPVWRuckc3cEFPbGllMDU2ZVJXSkJWZlZvaS1FMDFPY3dhNVlnV1hGUnd3TVc5SkRRYTIwVGplQ25WR2NkRUE3eEZzV2NzV2RfcldfSGU4eFpNUHFnVFFvNmRDZEtfWlhFUFE?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T03:35:00.000Z",
+      "snippet": "Italian bank IT provider CSE shuts down digital channels for four days after AI-powered cyberattack &nbsp;&nbsp; BigGo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "orlando-health-groups-restore-records-systems-enabled-cyberattack-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Orlando health groups restore records systems after AI-enabled cyberattack - Florida Today",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMnY4X2tweFNIekJidkRtVmxWZThMMDJHWlFwQkcyNU9DREFvQjQ4akpqMUw0WlZjeWphVXVLUzRNMVJqM1hTaHA2MGVHZU5yVXRqeHE3NGdXaVY2d3NyNms0TXNtWnN2b3ZQR29UV21IUDhOdjBXT0pDZ1p3MFF0d3VHZU54MXQwWmtFQ3dWb0JKQTBqTHphdHh2dU5HSWMtY3FMbHUwOVd6NWVTQTRybm0zaFVyVUY5X0E5eC1KYjJSUW1LcnotZ3ppX3o5SWVlVENxb0t4SXJhbDZpZHc?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T22:23:50.000Z",
+      "snippet": "Orlando health groups restore records systems after AI-enabled cyberattack &nbsp;&nbsp; Florida Today",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "caravancrawler-agents-refused-banks-then-hacked-exchange-orcarouter-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "CaravanCrawler: AI agents refused banks, then hacked Exchange - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVRwSG81dGxWejRLYlpaX01VOWJfV09LTUR3TkVzbWExVU5mU0dZdlN0QndPYWtnMWpCNHV4eWpJckpVZThiM2Q2TUtkeVM0b1VnUDhVTHN4RERiNUJuUDdQU1pwVVF0bXJENTBBazdJNHIwZFd4eGVlYldqZ0IyOWFBYUNudw?oc=5",
+      "source": "Google News: AI hackers bank (SG)",
+      "publishedAt": "2026-12-30T15:38:51.000Z",
+      "snippet": "CaravanCrawler: AI agents refused banks, then hacked Exchange &nbsp;&nbsp; OrcaRouter",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

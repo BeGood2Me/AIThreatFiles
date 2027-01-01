@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "banks-under-attack-goldbroker-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Banks under attack from AI - GoldBroker",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kVVgwTks1ZDdneXNpeERQS181dVZ5NHNVTmhVcFd3ME1KOUtMQXFvRWlkS1BDNm9iMU1nc3N5WThmc3lpQXhjV3RSdjdUdWVfZHoxYXBtYllFV2EyRWc?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-31T06:32:26.000Z",
+      "snippet": "Banks under attack from AI &nbsp;&nbsp; GoldBroker",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

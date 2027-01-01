@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "silent-ransom-group-leakeddata-ransomware-group-victims-leak-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Silent Ransom Group / LeakedData Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYndvUlp3Z1Fmck9qa0pYOGFLY05XdGtWUE9mS3FyYjk2N0FyczY4UjBZNXE1czNoUTRMdEtua0FvWWpDSGgxWkhwOGVHNDRmeXFfdjNaekY2ajR1NTdjbXI5SGMyTHVOMHhINUhZa0VJRzBjLVJ0MEdTOHJJdmx2aUNtMWtYNXBpaEVoOXRxMV95NHYybU40?oc=5",
+      "source": "Google News: AI ransomware (US)",
+      "publishedAt": "2026-12-31T11:27:29.000Z",
+      "snippet": "Silent Ransom Group / LeakedData Ransomware Group: Victims, Leak Site, TTPs & IOCs &nbsp;&nbsp; SOCRadar",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

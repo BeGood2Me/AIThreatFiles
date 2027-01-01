@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "icici-bank-online-service-outage-not-linked-cyberattack-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ICICI Bank's online service outage not linked to cyberattack | 'We sincerely regret the inconvenience caused' | Inshorts - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjNPOVc2eUJLQ0dRWFJ4cW5UbFZ6Z2VSNXEyLUpKZzVhWUJyczE4bHplelNKWjNJbWpYNDM4UndBMGgweXBRcTZIMEpPZTJHdjNaZjFBQzI1eVJ1bUhwYnlyeVhRVzI3cGt2QWVjZ2xLQS1ZM2ZCZkxDeUcxV2JtSENsbWRjQ1VGZ3JzOFo5LVNybWNaUlhzMXg1Tmo3d0tzR0tZNnhB0gGrAUFVX3lxTFBaQ2dRNE80YklFRTNucFJJZ040YUNHeUZkQmMxNW1xREhaMnpNSXJZLVFwQng1SXMwcGJzSG1LN2pqT0NwNktYNzVsRFFJU0NCZWt1RjlKNlU5WG9rZWZaOWZFdWxwbGRZRTk5RjVHV0RYYVFKVkxCR2dIUlUtdV80czdMMEFVV1hDWDNVWHprcTE4QXk3UTYwYTFXU0NBb1g3WXNiZ09kMG9taw?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-31T14:13:28.000Z",
+      "snippet": "ICICI Bank's online service outage not linked to cyberattack | 'We sincerely regret the inconvenience caused' | Inshorts &nbsp;&nbsp; Inshorts",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "chemist-warehouse-takes-site-offline-cyberattack-hits-300-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Chemist Warehouse takes site offline after cyberattack hits 4,300 customers - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUVHUTJ6R0VDdHUxTHVxMWZXbDI5OEx0LUI2T05zOU9lY1FSM1hfQ21vY09sOG9fUjd3UHF0NWtRM0g1S3F3cEprM1BzLWNnUlZudGJTTUxPSUJ5YzdsODQ2cG13ZUc1OHpXNjFPMTJoVUpObWE5T3RhcUNCRW85VGdNNGVVY1VMQ0dYbUdDLUFTV0ZCd2t4Z1dMdEM3elFzc1hz?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2027-01-01T06:00:58.000Z",
+      "snippet": "Chemist Warehouse takes site offline after cyberattack hits 4,300 customers &nbsp;&nbsp; MLQ.ai",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

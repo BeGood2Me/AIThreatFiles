@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "google-hackers-stole-code-two-gemini-models-cyberattack-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google says hackers stole code from two Gemini AI models in cyberattack - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXR0Nl9LOC1jOXRUYVNKTUVyWHZaUHdXUURQZjZLNlRjcVhHdjRZZGVvWGEzajBubjhUMVZ3LTdSal9TUnZrajM4bXFQOGo1allzdnFhd1FpWjRXVW1sNjhfdkUxY21OY00ySkZUc0w0aWRXWFBraThkQnBINk90RW9PT1VsR1FiempHWW1oUVRGNUN1NUFNXy1rNy14Nk5nOThqWXE3RGPSAagBQVVfeXFMTWlfdzlXclFoUmVVdmZSOG9JeGJpT3RxOVRDVlBlX0l4QWJJNGRCamh5MkFoNXdHZThjdGZjSUpNaXdMaDd5Z1hDQVhFcDFNaV85RFlqS1Bvdlliak1YUmJYRDFHX3BYbVV6MGU2c1pXZm0wMEZXTUFPZ2MyNTd4eGkzZFRjV2I4YzdWV3RBbmlwdXFwZW50X1doTGNvcmYxNWllQk9jeGsz?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2026-12-30T16:28:26.000Z",
+      "snippet": "Google says hackers stole code from two Gemini AI models in cyberattack &nbsp;&nbsp; Qazinform",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

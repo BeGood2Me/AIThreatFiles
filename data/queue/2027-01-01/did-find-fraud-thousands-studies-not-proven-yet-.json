@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "did-find-fraud-thousands-studies-not-proven-yet-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Did AI Find Fraud in Thousands of Studies? Not Proven Yet - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xSVhMUzAzTnNGUVhod0I2dFJRb2ZyREZlS1JWLUI0dlRPOENfSmRnaXMyYUZmY09kRDVkdzdMRWduOUN4bnlHR3V3c1RHQjNYN2c2QVl3LU1vSE44c29QRXpEWGt6UjhtX3Y5YkNpalE4S3RE?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2027-01-01T09:21:01.000Z",
+      "snippet": "Did AI Find Fraud in Thousands of Studies? Not Proven Yet &nbsp;&nbsp; FourWeekMBA",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "icici-bank-outage-sparks-cyberattack-fears-bank-blames-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ICICI Bank Outage Sparks Cyberattack Fears, Bank Blames Technical Glitch - varindia",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNCaUFfYzFNenlwU2N1SG0xNEluMnkyaFdmeUp2OU5XYnpXQnNSZEF4WUU3aFJ0c0lJbWZub19VZ3lpNFhCcFk0RGk3cnhUMXhEbUlRM1lGYXBiaVJHOHNRVFdWQlN4ODFPc0VYMHhUbXVMNTBRZ0J1MThDNUV1dEtMM2ZfWVRJUUVUd01ISEFEWlpiRXRTRVpheGoyNS1oNkpF?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-31T16:13:34.000Z",
+      "snippet": "ICICI Bank Outage Sparks Cyberattack Fears, Bank Blames Technical Glitch &nbsp;&nbsp; varindia",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

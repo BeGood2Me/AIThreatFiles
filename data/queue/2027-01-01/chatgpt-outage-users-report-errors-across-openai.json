@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "chatgpt-outage-users-report-errors-across-openai-internet-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ChatGPT outage: users report errors across OpenAI | Internet News - Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNby1CSWVrTkdKTUFLZEFzY3RIU2ZOQ3B0REpoSjRuek9UMHNDYzIyMTFXTkV3NnI3Sk1uVGpaakNSRmJ0MGRhZE9KSjhPQnN0ZHJTejhSckxlVmV1RWt6WmR6cGxkNnRtLUdCajdhRDU1SkVBSnlUZmdlRWVmMTVVM3UteFNWSzl0RTRWRExVeUkwZmVrNlU4?oc=5",
+      "source": "Google News: cyberattack outage AI (GB)",
+      "publishedAt": "2026-12-31T21:36:21.000Z",
+      "snippet": "ChatGPT outage: users report errors across OpenAI | Internet News &nbsp;&nbsp; Yeni Safak English",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "china-warns-bank-fraud-linked-brief-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "China Warns of Bank Fraud Linked to AI - Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0blJFRl9Xd3ExazNTeXFYZkpTSk4wNVliUWpScTB3a2NEOUVuN1hsbDdfTlZYOXdESlhSOTZKRWhoNkh0TE9JU1BUQjZjTHBRYzljYWlFOTRWSEh6ZlVmc3lSSUptLWdia3huaHZGcDYweDlBN0RuUXdTc1A?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2026-12-31T15:05:04.000Z",
+      "snippet": "China Warns of Bank Fraud Linked to AI &nbsp;&nbsp; Brief IA",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

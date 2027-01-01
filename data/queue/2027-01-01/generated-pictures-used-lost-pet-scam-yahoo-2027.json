@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "generated-pictures-used-lost-pet-scam-yahoo-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-generated pictures used in lost pet scam - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOExWVUc4MGhWOUlNLXBBbEhlUU56MGdRd1RoSWNIbHEyMDM1QktHRnBxdDM0bEI3NVZ3RXJ5Ym5uRGdyN2FoRVFuZTVWTmJ2dVdUWFhUQkw1R3pfek00OUxzRlBFTHdKeG5NLVdJVnB1VFpoNEhfZ0lZMEVac19xSHZZbW1QZW8?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2027-01-01T03:20:00.000Z",
+      "snippet": "AI-generated pictures used in lost pet scam &nbsp;&nbsp; Yahoo",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "AI-generated pictures used in lost pet scam - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDNzNXhTQVdYRUFCNUxyX1FJTWlkTGpTQ1RZWnp4VGQwMllfeGpEd3VleHBUSmZfLW56ZEFUbEJzcEZDZVlXWGFtb0twanlMZkZPUThMU2g5YzFrY0x1R21xMF9EWDJ3SUVZVGVubkEwRWVNcE5TSkpObEI3YUNWTENwLUtYQWNQUEw0N2l1WnVNQ0w2SThOU3ZNbmtWd05aaXViNFdPQUxUNmVHMHY4Vk5Jdw?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2027-01-01T03:20:58.000Z",
+      "snippet": "AI-generated pictures used in lost pet scam &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

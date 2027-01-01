@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "another-state-declared-powered-cyberattack-emergency-business-insider-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Another US State Has Declared an AI-Powered Cyberattack Emergency - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2M3NVVyVmlHcFVwWm84NHltN29vVm9hd3FnRVNRWXJwbjl5SGJQZFVkNnNET0J3V3JCbno2SWJDaGRKOEJPNklQcVZ1QzRRc21RZGNrZF9VNHR6cGs3Wkl3ZU0xYnJ0d0w1b3M4MlUxa0tmUlZCNFlicEJxbXhNbzZBa2dDWG9R?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T13:51:00.000Z",
+      "snippet": "Another US State Has Declared an AI-Powered Cyberattack Emergency &nbsp;&nbsp; Business Insider",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

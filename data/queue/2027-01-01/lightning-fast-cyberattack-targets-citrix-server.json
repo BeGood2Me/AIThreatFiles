@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "lightning-fast-cyberattack-targets-citrix-servers-just-seconds-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "A lightning-fast cyberattack targets 94 Citrix servers in just 8 seconds.. with artificial intelligence now under suspicion - صوت الإمارات",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWm5DcUZ4emNudUowUEVibnJfdGE2ZmNKNFFhR1BTQlJSTjkxdk90WUhrUTJBNE1xRU9kN1hpZTBHX3owMm5oMTAxSVN4TEp6UXk4aENJeEE4T1MzRTR1a0V5LVlqRzFVODJNbFV3M1g0VFJRVFNaakRxN0ZsbmhVZTRXZWF0VC1kU0FrbnA2NlU1NTVIX1ZHbHlMaV9PS2VwbEc0aklGUFFObkNSVDZSVVlpeE9YY2FoX1VjWGhrNTBFUFpMQllObmxVQkxaSFhOTjdmR3pqbGZ4UlBMYzRYUE9aUk91VFhJVnBnMUJpcWhQcUNtTlo2aGlBM0QtdTJlbWlfSXY1Y2lDdnRwNW5mbmNkOA?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2027-01-01T06:51:22.000Z",
+      "snippet": "A lightning-fast cyberattack targets 94 Citrix servers in just 8 seconds.. with artificial intelligence now under suspicion &nbsp;&nbsp; صوت الإمارات",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "scam-center-sell-him-000-asked-chatgpt-help-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Trentonian",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkeWRCTzlZai0zNDJnallFSFNfTl9DLVJwWGFfd2hvbUZxNjRPRjYxQXlHbjllWXNTWTBRRWppZER6R0J1NTdKTGFjZXVaT3V0M1ZlY1RmVHQ1S3R0RHFtcW4tSFJKREFPZWZwZG50NWl2U1ZSbWww?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T18:03:33.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Trentonian",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Lowell Sun",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oNzBxRzZzSE1SbTIzNGQ0UDZqNkR3dGdyYkNNcXQxaVJhc2ZYT194eF9NQWE4ajhOVC14Q0FNV3REZE4xNkZkMjRZYlQySXN4T19BdVJxMjVjY3FyLWxSbjVKNHM1c2pqUmY2aGZDb3RLNkJ0Tnc?oc=5",
+      "source": "Google News: AI scam (GB)",
+      "publishedAt": "2026-12-31T18:02:05.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Lowell Sun",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Chico Enterprise-Record",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xUEdjYnBwVGVOMmViT3BXaGNJTmFfVUY3Uk1mWUJsbHhyTERHUm83dl92Y3d6cjQ5d1pxZzZyd1BzUDk2M2pHcXd6UUx5YXVzdTBVSkFoSEQwQnNDb0xvYW1YdHR5NmlrQ3NEOGEwR0hEQms?oc=5",
+      "source": "Google News: AI scam (GB)",
+      "publishedAt": "2026-12-31T18:01:10.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Chico Enterprise-Record",
+      "region": "europe",
+      "sourceWeight": 0.8
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - The Press-Enterprise",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01UzhsSGM4VTY3TnEycVdYMC1GMzdYRWFTeHNmNGlnN1RrdUxIMmhLYzdTTkdhYmxhVmlNX0xJbmJhTjdnYUw0UGprNG5OXzQ3SV9JRk00RllvdjM4OC1wM3ZFRDdiOXh5TDBKSkpqX0VGbW1NN0ptdmJBdTBxdw?oc=5",
+      "source": "Google News: AI scam (IN)",
+      "publishedAt": "2026-12-31T18:01:36.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; The Press-Enterprise",
+      "region": "world",
+      "sourceWeight": 0.75
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Pottsville Republican Herald",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xaVp6cDBxQWxOTktBT014RlFQQm5rdGk3VEwxSmp0a0s4TTZRRzJaOURZVFRsaEltSnlBcndpZEt6R19IQW13c2hhZWxkaUJ1OEVwVmlqdmstRW1FRkxKNGtHOVF5Sk01bnFtWTJaUldRTVlEdHdHMVlKMlR0MGc?oc=5",
+      "source": "Google News: AI scam (IN)",
+      "publishedAt": "2026-12-31T18:01:46.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Pottsville Republican Herald",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "anthropic-saw-unsuccessful-hacking-attempts-around-same-time-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach - ET CISO",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdGZvMVlWRVk2TmZRQW80NWhKalU2cU40Y2xjSjBpYXprZlJJSUZtRDc2S19KTkkzQUROblJReDVQS3pkQlZvTlpMNG1zQWdRUDVYcV9Hb3pkUU5IS0x5RGpRX3Y3THFvYWNOOFU1VUlXUTBYWkVWaWg4d2hKanU5NlFKMHcwQVlCcUp5S1N4UXFpTTZTRkxWbW9pd0t6blQ0TmhvUUdLLUlmclFsd1J6UlRxeEpjUm9ZWlRFWko0ZUR1Q2dDWVV2bDl0WmxocXJXUzA4ZnNrQTN3emtWYlkyNTFPamFBU3ZMNmfSAe8BQVVfeXFMT1IwQWtva3NROHk1M3hYeTBUOERJeE1LdmIxR3E3bGVkT1ZfWnRHazluV3dab3dJdHI0MmVSZi1tLVFLM1QwM3FtakY1SzNDYVBGejRaSlBCWEZfQTdseThWWnhlckRRcWJ1T2EtaGU5R3pocVJiY29leHowSXdCVl83c193blJZLTNtUkdmN1kyOUJ4OWhJZC1NX3dkN3JDQVhrWmpfQW1RR3Zud0lJODR4MGlUNlZxYndpaWk5RndRZDF0QzF3UU12eHVkSjRNWDlmdHZ3VS1kSjJEX3pheGYxRkZYTU1fVl9NTnY2TzA?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2027-01-01T03:39:12.000Z",
+      "snippet": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach &nbsp;&nbsp; ET CISO",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

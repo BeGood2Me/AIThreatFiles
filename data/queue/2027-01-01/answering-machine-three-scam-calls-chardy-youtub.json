@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "answering-machine-three-scam-calls-chardy-youtube-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "\"Oh, It's an AI Answering Machine!\" Three Scam Calls to Chardy - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0bWpza2FJTExCT0pyU0xBQkxDNTRTeU0tTDR4MFR5V1ZuVVFiV0t5NklWVVI4NDBUbmExSXd6WWlVUHh5cVZEandfNmUzWDQtZFlremxXaWh0bVNw?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T15:12:08.000Z",
+      "snippet": "\"Oh, It's an AI Answering Machine!\" Three Scam Calls to Chardy &nbsp;&nbsp; YouTube",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

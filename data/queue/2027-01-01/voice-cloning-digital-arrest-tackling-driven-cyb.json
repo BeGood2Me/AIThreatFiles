@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "voice-cloning-digital-arrest-tackling-driven-cyber-fraud-2026-12-30",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud - DD News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3JrOUF0eFFoRGpuRlhQNWNJWlJJVTBQXzBkVWZBa21SRTBlQ0oyWV9mdzFjWWY4a3ZyN1d2a1RSWF9nTmxMWExjMktaY1pYX0FYMVR1c1o3cmlwN25zVGtHaEFwV0M1SUFwZElOa0RWRUl2eDdMLXpfakpMVzRjT0Z5QTJ3NDVFQU5LQUh2TllyNDJ4QjZQTg?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2026-12-30T18:11:26.000Z",
+      "snippet": "From Voice Cloning to Digital Arrest: Tackling AI-Driven Cyber Fraud &nbsp;&nbsp; DD News",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "AI-Driven Cyber Fraud On The Rise: Voice Cloning, Deepfakes And Digital Arrest Scams Raise Alarm - News Mobile",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTRTZzZqakJDSUppVWxtY3FKS25MZkpYQVlobWZvQkVOblNrRG1mUjl1bW9KQmdpSlBCTTVES1FLY3YtZnBycVZXTlRGeWx1S1pkX2hjUTBvYzh3S2Y5NnRNaE1jSk9YZ0dCOWhlMU1Id1hHX0hRT3E3RkhvX3ExcVFQLVRHVUFURS11QmM2aC1jTlRvWS1kelV4T084czctMUdsWWZ3dHM4QnpkY0FFX3ZnNzNZdGptdmIyUWp6dllwX09RZmJJNHQ3QnJTVGEwVEE?oc=5",
+      "source": "Google News: deepfake scam (US)",
+      "publishedAt": "2027-01-01T06:25:06.000Z",
+      "snippet": "AI-Driven Cyber Fraud On The Rise: Voice Cloning, Deepfakes And Digital Arrest Scams Raise Alarm &nbsp;&nbsp; News Mobile",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

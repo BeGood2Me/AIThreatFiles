@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "what-driving-palo-alto-networks-panw-shares-higher-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWVMekFYX0FzVExKTXNreC01cFRuYmhxempJZzBobUF0WVJZdjZVaDI3UEZfMjBYMV8tRUpSWU5rSW5lTjAzVnlmWThReUFwYW81eXlYSVZpdE5EYzNtTFFsc3ltY1Jzbk9pOFd5TzdWT29Yc2hQby0wX2VLTmJwRklINWpnZndpanZqOTJVaUVNalRpNzdyMUFEWQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2026-12-31T20:09:11.000Z",
+      "snippet": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears? &nbsp;&nbsp; Yahoo Finance",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

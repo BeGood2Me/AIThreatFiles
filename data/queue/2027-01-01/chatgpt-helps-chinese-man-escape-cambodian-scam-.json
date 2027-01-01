@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-01T14:00:12.017Z",
+  "eventKey": "chatgpt-helps-chinese-man-escape-cambodian-scam-compound-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15,000 - Jamaica Gleaner",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNnUyMUM1SzlCc2VtZmt6RnFiUm00UVA1SUZhTkVCU0NBU0s3Y1ItWjQ5QjJNZ2VocGp4MmdUY0JmRWc5T1JqbzJ0OERnMWNWY1U3dWZhaDZtUWFkaEJHZk5hZFQ5MXNBZVM5M0VmR1lwcjRfR3YzeHF2LVdkVFg1N05tV3R1VU5DZ2lKRklHdkxmQzRXOHBDMUVwR3JEWFNRUTUxX0ZXREZpTVdyTE5EbzRSaXF4bjNnV25xNlcwaXhjQQ?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T21:36:03.000Z",
+      "snippet": "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15,000 &nbsp;&nbsp; Jamaica Gleaner",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
