@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "zendesk-hacked-customer-service-giant-hit-assisted-cyberattack-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Zendesk hacked: the customer service giant hit by an AI-assisted cyberattack - FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlCX1pPSHBpUEJnb3ItR3dKQ3Z0X1pibjB3eHI5RjFwb24walI0ZTRZX0p4R1NaTVNlb0JhYW51UGw3MTdtY3dyR0hPWjFwRS1lWGVMNG82bS1SRFQ4OGxhOWluaVVPNEhRU0ZFd3duWW1UQXlZUVN3R2tlN19jNkpTb2tUYTVyQWYtSHpkR1RIVWEzTlVuTUhLREhteWlTRXdkdGMxYVRFQjR1cVY4?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-02T07:58:42.000Z",
+      "snippet": "Zendesk hacked: the customer service giant hit by an AI-assisted cyberattack &nbsp;&nbsp; FrenchBreaches",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

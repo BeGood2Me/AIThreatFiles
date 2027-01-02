@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "spain-sees-signs-use-cyberattack-stalled-car-registrations-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Spain sees signs of AI use in cyberattack that stalled car registrations - Hacked.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWpDM3M0dThSZVVMTmhiWEpXMDBORERoWHRWQW9ENFdRUlpZZUd4S2dlbnJfLWlqUFMtUGNiQklCeGMxM1lMSWRuY0hEbk9JZEZsXzhtNGhvaU5LSThoemNqTEhfdkNyVjhLRGpYT1JrejVVaVE?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2027-01-02T04:17:39.000Z",
+      "snippet": "Spain sees signs of AI use in cyberattack that stalled car registrations &nbsp;&nbsp; Hacked.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

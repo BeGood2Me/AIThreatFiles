@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "trapman-weaponizing-deterministic-deception-mazes-drain-attack-agents-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Trapman: Weaponizing Deterministic Deception Mazes to Drain AI Attack Agents Like ARTEX + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51Sm53SEt6RWhWMkVmeGNfNzM1SG5KVVRLVG9nbllnTXRXTXdOOWJEZUxrSTdIWEVTYkdF?oc=5",
+      "source": "Google News: AI agent hack (US)",
+      "publishedAt": "2027-01-01T20:18:36.000Z",
+      "snippet": "Trapman: Weaponizing Deterministic Deception Mazes to Drain AI Attack Agents Like ARTEX + Video &nbsp;&nbsp; Howl.Link",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

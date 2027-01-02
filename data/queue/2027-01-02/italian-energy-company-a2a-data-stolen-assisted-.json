@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "italian-energy-company-a2a-data-stolen-assisted-cyberattack-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Italian energy company A2A says data stolen in AI-assisted cyberattack — Channel NewsAsia - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2pYWDhuQnFNVmZPN0J5YVM0VEpabDk5RFpLMm1IMUVQODdlT1pCX083MVRRZnVNUkNnUklVWlFOTUNpYUp2SndITkNscWZacWNIbkJLMXdQV3VndmxwY0NXVXVkUzhMRG5mc1ZwTjc3bkFsT09tNVpkekJKN1lYQWh6clM5V2UzbTNzSVJxOV9DNl85eU9EQzM3TVNhT1BqdFJMZG11Q1M2aWtoVUZRM3g3eFVTVWVyT2o1X1VRUWkzckYxaVlKYWZKYw?oc=5",
+      "source": "Google News: AI cyberattack (GB)",
+      "publishedAt": "2027-01-01T15:15:24.000Z",
+      "snippet": "Italian energy company A2A says data stolen in AI-assisted cyberattack — Channel NewsAsia &nbsp;&nbsp; UA.NEWS",
+      "region": "europe",
+      "sourceWeight": 0.8
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

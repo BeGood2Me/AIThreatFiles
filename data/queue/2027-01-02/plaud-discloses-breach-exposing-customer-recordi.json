@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "plaud-discloses-breach-exposing-customer-recordings-transcriptions-summaries-202",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Plaud discloses a breach exposing customer recordings, transcriptions and AI summaries - Online Tech Tips",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVGNoeHBOSS1YOXc2Mzg5Q0ZKOWpxWjF6emZzb2ZRR01hYV80bjdLd0E4OXg3TXRZUURPcEpRYVRwakJJS2lwcXRjMDJrT0Q2RW5pY3VVZHJNVWJwUVFjcnVVQ2gybnR1WXJ2Z3ozZnFGOGxadXdaY3ZUZEJINm8zc2RWcS1ubWh0ZEFVZkVnbVN4eF9G?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2027-01-01T18:34:52.000Z",
+      "snippet": "Plaud discloses a breach exposing customer recordings, transcriptions and AI summaries &nbsp;&nbsp; Online Tech Tips",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "year-assisted-hack-hit-people-european-country-calling-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "New Year’s AI-assisted hack hit 2.7M people in a European country, with PM calling for maximum cyber mobilization - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYml1WHV3T0R6QkJzMEs5MFpERWthRndMRWJsRm1FdjJHTEVNTXhEd1JUb0JIQ25wVE4zUVZBaGcweHdUM2tqczJiNkRoNjFxY1NjX3Rza0Y4Y1NucF9oa19BeWRiWDJvNHltb2RtRWRfVXNhenIzZ1Q1a3oxbEVpTHdR?oc=5",
+      "source": "Google News: AI hackers bank (US)",
+      "publishedAt": "2027-01-02T00:35:10.000Z",
+      "snippet": "New Year’s AI-assisted hack hit 2.7M people in a European country, with PM calling for maximum cyber mobilization &nbsp;&nbsp; Cybernews",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

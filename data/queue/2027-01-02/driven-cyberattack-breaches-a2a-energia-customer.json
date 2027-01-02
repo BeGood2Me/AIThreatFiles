@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "driven-cyberattack-breaches-a2a-energia-customer-data-italy-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-Driven Cyberattack Breaches A2A Energia Customer Data in Italy - OECD AI Policy Observatory",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmc3FBQ2wxbWhWem5LMEE2bzNNUGVlNG5jaUcwYTdDOFFRaDRqdTNFRUVYRVdxZjRHdWdsSmZmYXFTcUZpNk54WlRLQ3JZNlg3bGVIc1lVUQ?oc=5",
+      "source": "Google News: AI cyberattack (CA)",
+      "publishedAt": "2027-01-02T10:28:52.000Z",
+      "snippet": "AI-Driven Cyberattack Breaches A2A Energia Customer Data in Italy &nbsp;&nbsp; OECD AI Policy Observatory",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

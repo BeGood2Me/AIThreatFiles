@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "assisted-cyber-attack-sparks-regional-conversations-around-cybersecurity-2027-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI-assisted cyber attack sparks regional conversations around cybersecurity - Just The News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1IyUzl1TXRvQnZDLXlSeGRiTHdPNlJxYWRQRjJFbmpoaU5HODU3NE9BaUlXb1d3WEEtSGtNdC1mMDBERmNWeFZEZFk0Y3FBekZpUXJ2RXlCdzQzSlZpczhXREMtaVlUQ1hQc1N0ZzJwR1BnOElWR3RaX2p3NUZOMGxiaVFkVHAtSWlYX3VfVXI3MHBXbS1zTTZtcGY2UFl1R1NkUXFPcFZxdkx1U3VmZlFKUQ?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2027-01-01T22:52:40.000Z",
+      "snippet": "AI-assisted cyber attack sparks regional conversations around cybersecurity &nbsp;&nbsp; Just The News",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "four-phishing-predictions-telecom-2027-fast-mode-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Four AI Phishing Predictions for Telecom in 2027 - The Fast Mode",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmRELXdmQ3o0RHVlM3luNmY5eDN3OVpJQmhERnlLaWdYVFR6cFZGcERpNHRtZTdaRjZnWDh2b2ZSbUpQRzBhc05FSEFWZGd6SzNXZFNuZXFrLXNnTnVyeXNpLWoxaXlISUIyYlJ0YnZoTEgxd2VQNDgyekZMdERabmw2anhuSUo5MF9CMlNZcWZ1S0RjbExwQ1Rlanl6dw?oc=5",
+      "source": "Google News: AI phishing (US)",
+      "publishedAt": "2027-01-02T01:40:17.000Z",
+      "snippet": "Four AI Phishing Predictions for Telecom in 2027 &nbsp;&nbsp; The Fast Mode",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

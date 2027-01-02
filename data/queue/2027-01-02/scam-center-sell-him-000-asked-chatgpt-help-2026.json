@@ -1,0 +1,27 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "scam-center-sell-him-000-asked-chatgpt-help-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUnpZQ3BGQkgxUVZ1Qlh4cjVHY1cyclRQQmRxZHVWckFsdXAwcXdaVExINm5ZcUJudjBXVzNQREY4R0VzMFFnSHMwcjdtamRsWjhwajVyLUtxZVp0ZExjNVhNMHVnSnd2d2NhdUZrelhCZHVwLXVJMVVQS3U3SUpVRmZVR0Z3bi1GdERuQmxObFMxaHdfNnFra1Q3YzVqaXVuSjF0dzhpeEZsRVFreVA2QUt2WW9IV00wc3BFRXJmX20wakktWm8xY0NtcU96ZFNpenJ6OURhVVhvb2RtLUVad0tUZnFGenM1MURGR3hRcGIwUnh6cU40Nw?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T20:27:46.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Idaho State Journal",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help - Reading Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XZEllVU1TUVFsdnlkWGl1ek1wMEJNZmFvY3FwekxER2puZG9ENFp6eXFHZVlNQzcyNkZqd2xwMFFFNFpxM01DMW1xNVpGVU9nR0RPalUtQ09uY1VEZ1VXcVZVclFtbXZVVHdMeTlEeTc2YVFMdnM3U2Fn?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2026-12-31T17:56:07.000Z",
+      "snippet": "A scam center was about to sell him for $15,000. He asked ChatGPT for help &nbsp;&nbsp; Reading Eagle",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

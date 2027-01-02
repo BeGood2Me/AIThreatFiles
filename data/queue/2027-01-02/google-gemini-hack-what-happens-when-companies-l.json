@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "google-gemini-hack-what-happens-when-companies-lose-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Google Gemini hack: What happens when AI companies lose control of their most powerful models? - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWI2RGliR19vUFRpNVJwWE1NTEtUczZOZ1FLUDh1TTV5RFZUQ2JIeFdWZjFuajcxMVlFcE1BM291Vnd6c0NVWXZGeHR0Ni12RFdmZnN5S21uUlhva29pNVduV3FxanZHT1FoQmpJT2JJa1FhTENiX09HXzU4NlViX014LWJFTDdFM0dQUmd0cW5PT2lGaloyUTd6dVE0eGdwQW5qU0NvRWIzQ2RSNlVnVVVZWkVrd0NFeDJkcUxn0gHEAUFVX3lxTE13OFphTGV3WXF6WVpqWGtQXy03MnlPUUhaNzVKWU44Y0VhNnRRNmd1ZUlaMVFPS2tGN3piQWxWeDBRNmxTaGxfVzJseFVHQVo4VjhhNUZadkdFUG5tNDh4VXJzNk9kXzk5MVZHZW5CVUU5a3FKVEdONUkzOEVXWkpRZ0ZmY05mVUg2WTdHU2lyQlhOU0hfNUxncURsM2JURjZORE5ndFRkYXZMZ2tYazd4SDQ5R2dobktwcWN5azFfZ1gtelE?oc=5",
+      "source": "Google News: AI agent hack (IN)",
+      "publishedAt": "2027-01-01T00:25:25.000Z",
+      "snippet": "Google Gemini hack: What happens when AI companies lose control of their most powerful models? &nbsp;&nbsp; The Indian Express",
+      "region": "world",
+      "sourceWeight": 0.75
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

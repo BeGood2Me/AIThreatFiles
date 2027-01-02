@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "labs-take-down-russian-military-recruiting-scam-afp-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "AI labs take down Russian military recruiting scam - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bldSV21ROU1ZYXNLc2lYTzdXN05hNE55VF9QdTVDZGg0QnJGYWNqWThkYVRiV0hhTVNHTEpRMXFQVHFpRVZCTjFrUQ?oc=5",
+      "source": "Google News: AI scam (US)",
+      "publishedAt": "2027-01-01T20:31:08.000Z",
+      "snippet": "AI labs take down Russian military recruiting scam &nbsp;&nbsp; AFP.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

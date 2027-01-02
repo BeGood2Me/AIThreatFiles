@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "one-campus-hit-same-week-cites-assisted-attack-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "One campus hit same week as U of A cites 'AI-assisted attack' on systems - Arizona Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ1dQb2t3UHgwbHFFbXVxSWlLUHNJVzlWMklIZXRwTWRsYlBlbEk4T0VFLVg3RWdoNEVDVmNjcU1JX3MxbmQyZnhMSFdLWXRaQ2NPQ0lYZFU1TVNONW14MFBNUFRKTThtN0NfcEU3QW1ZYU1sRFhob3pManRfemR2N252Mi1SQTNVeVlaaXRVa3NFc0JIdW5WVzRzQmdVQQ?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2027-01-01T02:30:38.000Z",
+      "snippet": "One campus hit same week as U of A cites 'AI-assisted attack' on systems &nbsp;&nbsp; Arizona Daily Star",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

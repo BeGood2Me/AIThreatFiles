@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "spain-football-federation-cyberattack-hit-nix-licensing-system-2026-12-31",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Spain's football federation says cyberattack hit its Fénix licensing system - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFBMZmpGb2dKT1lCZGZIdDdsdW1mSTFGU2c4VjlEZlg0cmktbzNndTF3YTZRblhGbzFoM3JwQi1NVWRQNHRCbXFHWkxMT3ZXWTdWNTA2U3hVS0RDZ2hPY2JGbWYyTW9TWDNvRDlmU3pBWXBQczZVZHpadS0wQjZOdUUxVW9mYlY5VU4tcDluTnc4dmhDZDlsdVJJNA?oc=5",
+      "source": "Google News: cyberattack outage AI (US)",
+      "publishedAt": "2026-12-31T14:10:54.000Z",
+      "snippet": "Spain's football federation says cyberattack hit its Fénix licensing system &nbsp;&nbsp; MLQ.ai",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

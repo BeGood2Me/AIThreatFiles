@@ -1,0 +1,45 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "italian-utility-a2a-customer-data-stolen-assisted-cyberattack-2027-01-01",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T14:56:15.000Z",
+      "snippet": "Italian utility A2A says customer data stolen in AI-assisted cyberattack &nbsp;&nbsp; Reuters",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGRzbUNReVhCNEFGMkpoY2tmWXNLT29xaU9reWhTRTZCT3ZHNHExcGRLdVZnTzVjQkppS0x4WWFyVnlrM1FacHFZOHZtSjF4aHlYb2NDYmUyWjY2T003dmtid0VHaVQ0bHlCRjc0N0VRck9WdlpmWE9pa1Y4NTBvblcyZXFZd1Z3RUlHR1RQR1RqM1FZVktqU1Q0aG1xRE5NekRyODUxS2pJS0pHTHB2LTJvYVk5TlpnLWRsdWdXRTBNUmM?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T14:52:16.000Z",
+      "snippet": "Italian utility A2A says customer data stolen in AI-assisted cyberattack &nbsp;&nbsp; www.marketscreener.com",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjl4Vl8yMW50RWRCS2JQUzRmR3JlTXpLSmxkcmZyYTlSeHdmVlNlWml5WGZKY1h1bmdUOWR3X2ZYUFBlU2R4U2Fxb0tqTzFyWEFfcVZVQlNlR3RBaFRZQ0ZHVzlFcGhaNExmNkZKT1BITFZYVHd4bzNMWGRISHZBYTU5dFhDTVRXMmhpRnJ4bE5DUTNyZHJpa3VtaUZoWGZnNzdKWGFBRGpkVmpLUS01UmxXdDRKcFhsa0hOWlg3dw?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-01T15:09:00.000Z",
+      "snippet": "Italian utility company A2A says customer data stolen in AI-assisted cyberattack &nbsp;&nbsp; The Straits Times",
+      "region": "us",
+      "sourceWeight": 0.85
+    },
+    {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORzJpTmpwUHBiakNzNFFDVWhKYzdUczBwU0dwbXRueXpSZWZUNUhCeWRFUTZKbmVUMHUzaG96S3dVc3VlSlo0OEFjeU5JbENDX0I0Z2t2OVpnbnFoTFJ0VEFhV003bFdELVZHVHE4U3RkZmF0NU4xSEZERFpySFFxMVFLUzk0Ym9kR0FmOGpHZm5qeVdJNVRqT3gzUTRnYUhiUkFENnV6WDA4XzFBcWFydUVHb3lRcmdSMHpGLTA5ZFRvRDRyWUE?oc=5",
+      "source": "Google News: AI attack power grid (US)",
+      "publishedAt": "2027-01-01T15:01:15.000Z",
+      "snippet": "Italian utility A2A says customer data stolen in AI-assisted cyberattack &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

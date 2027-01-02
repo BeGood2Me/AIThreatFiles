@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "rbi-asks-banks-prepare-powered-cyberattack-scenarios-beebom-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "RBI Asks Banks to Prepare for 25+ AI-Powered Cyberattack Scenarios - Beebom Gadgets",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd05fODVDa29va3JhLVI4dF9tXzNIM0VrbDZvZENTMTI4QVFUZjROaTNEdjIwNU85dUZqZFFLRV9QcjNpRkpTZFlTbXBGTFJ6alljMEtVNFduTzJhQlNKMzNkbk02dFQ2X2I0bnNUaTNoNEV6bWp4N28tRXQwcGRuS2lUSml3ekZGVGJEQl9LTQ?oc=5",
+      "source": "Google News: AI cyberattack (US)",
+      "publishedAt": "2027-01-02T00:11:33.000Z",
+      "snippet": "RBI Asks Banks to Prepare for 25+ AI-Powered Cyberattack Scenarios &nbsp;&nbsp; Beebom Gadgets",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}

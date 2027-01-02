@@ -1,0 +1,18 @@
+{
+  "status": "pending-review",
+  "queuedAt": "2027-01-02T12:42:06.163Z",
+  "eventKey": "residents-fear-being-surrounded-data-centers-developers-target-2027-01-02",
+  "existingIncidentSlug": null,
+  "items": [
+    {
+      "title": "Residents fear being surrounded by AI data centers as developers target more countryside - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWV3LTNTckkxV1VnNnNOYkR4Qm8xUEhoaXRuZ1hrT3dsVW1naV9sQkwzUF9UbE9mcFZ1NGROeGV4V2paRlB6MjQ5dHR0c3pRR3FrT0EzUXhUdnVEVjc4WW5hdlNWd0lzSXV6N19vdnczblFvQUhFQWVraUhLM0pnTXhzNVh6Ny0y?oc=5",
+      "source": "Google News: AI attack power grid (US)",
+      "publishedAt": "2027-01-02T02:27:00.000Z",
+      "snippet": "Residents fear being surrounded by AI data centers as developers target more countryside &nbsp;&nbsp; The Cool Down",
+      "region": "us",
+      "sourceWeight": 0.85
+    }
+  ],
+  "note": "Not published. Write or approve an incident file manually before it appears on the site."
+}
